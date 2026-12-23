@@ -13,14 +13,17 @@ Dual-OS virtualization prototype running **Windows 11 ARM64** and **Android 13 A
 | Host Networking | USB `AX88179B` (`eth0`, `cdc_ncm` DHCP, `RouteMetric=10`) + shared Wi-Fi settings panel (`10.0.2.2:8765`) |
 | Shared Storage | `osyx-share.service` on `127.0.0.1:8080` -> guests `http://10.0.2.2:8080/` (Web UI + WebDAV; Windows `Z:` drive & Android Material Files) |
 
-See [docs/avocado-kvm-dualos-architecture.md](docs/avocado-kvm-dualos-architecture.md) for the full architecture walkthrough.
+See [docs/avocado-kvm-dualos-architecture.md](docs/avocado-kvm-dualos-architecture.md) for the full architecture walkthrough, and **[docs/BLANK-BOARD-BRINGUP.md](docs/BLANK-BOARD-BRINGUP.md)** for the end-to-end blank-board flashing, button sequences, guardrails, and 4-level rollback handbook.
 
 ## Repository Structure
 
 ```text
 docs/
+  BLANK-BOARD-BRINGUP.md               End-to-end blank-board flashing, EDL/PWR buttons & 4-level rollback guide
   avocado-kvm-dualos-architecture.md   Architecture, display/input pipeline, and key milestones
   superpowers/                         Design specs and autostart plans
+scripts/
+  board-guard.sh                       Dry-run-by-default pre-flight checker, Btrfs snapshot & safe rollback helper
 work/
   avocado-rubikpi3-kvm-20261124-01/    Initial Avocado project, HDMI display & LT9611 0x39 patch
   dualos-network-20261128-01/          Networking notes and OpenSSL provider build scripts
