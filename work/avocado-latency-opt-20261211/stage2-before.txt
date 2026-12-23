@@ -1,0 +1,27 @@
+﻿boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+osyx-dualos-driver NRestarts=0 ActiveState=active
+osyx-seatd NRestarts=0 ActiveState=active
+osyx-native-display NRestarts=0 ActiveState=active
+osyx-native-focus NRestarts=0 ActiveState=active
+osyx-windows NRestarts=0 ActiveState=active
+osyx-android NRestarts=0 ActiveState=active
+osyx-android-adb NRestarts=0 ActiveState=active
+osyx-network-settings NRestarts=0 ActiveState=active
+--- systemd-confext list ---
+NAME                          TYPE      PATH                                        TIME
+00-app-0.1.0                  directory /run/confexts/00-app-0.1.0                  -
+01-avocado-bsp-rubikpi3-0.1.2 directory /run/confexts/01-avocado-bsp-rubikpi3-0.1.2 -
+02-avocado-ext-sshd-dev-0.1.0 directory /run/confexts/02-avocado-ext-sshd-dev-0.1.0 -
+03-avocado-ext-dev-0.2.0      directory /run/confexts/03-avocado-ext-dev-0.2.0      -
+osyx-cpu-partition            directory /var/lib/confexts/osyx-cpu-partition        Thu 1970-01-01 09:38:10 CST
+osyx-gpu-compositor           directory /var/lib/confexts/osyx-gpu-compositor       Thu 1970-01-01 09:32:48 CST
+osyx-qemu-gpu-present         directory /var/lib/confexts/osyx-qemu-gpu-present     Thu 1970-01-01 09:43:23 CST
+osyx-timezone                 directory /var/lib/confexts/osyx-timezone             Thu 2026-11-26 16:06:07 CST
+osyx-wired-ip                 directory /var/lib/confexts/osyx-wired-ip             Thu 1970-01-01 08:42:24 CST
+--- cpuset.cpus.effective ---
+windows=3,6-7
+android=2,4-5
+--- cpufreq ---
+policy0 gov=schedutil min=300000 cur=1958400
+policy4 gov=schedutil min=691200 cur=1516800
+policy7 gov=schedutil min=806400 cur=806400

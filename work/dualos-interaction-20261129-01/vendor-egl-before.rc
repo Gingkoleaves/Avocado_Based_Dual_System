@@ -1,0 +1,7 @@
+# Explicit isolated generic QEMU fallback; verified library bytes are embedded in /vendor.
+# Original normal02 source used eight /data file binds; no old userdata dependency remains.
+on post-fs-data
+    setprop service.sf.prime_shader_cache 0
+    setprop vendor.gralloc.minigbm.backend dmaheaps
+    setprop debug.sf.nobootanimation 1
+    setprop sys.use_memfd true

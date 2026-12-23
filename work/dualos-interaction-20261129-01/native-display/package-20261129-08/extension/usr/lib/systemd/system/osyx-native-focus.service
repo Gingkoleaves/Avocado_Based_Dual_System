@@ -1,0 +1,13 @@
+[Unit]
+Description=Wake focused guests through virtual HID (no frame capture)
+Requires=osyx-native-display.service
+After=osyx-native-display.service
+PartOf=osyx-dualos.target
+
+[Service]
+Type=exec
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/native_focus.py
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=5

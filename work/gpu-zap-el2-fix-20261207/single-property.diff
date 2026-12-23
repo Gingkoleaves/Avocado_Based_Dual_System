@@ -1,0 +1,10 @@
+--- original
++++ kvm-no-zap
+@@ -3545,6 +3545,7 @@
+ 			zap-shader {
+ 				firmware-name = "qcom/qcs6490/a660_zap.mbn";
+ 				memory-region = <0xf2>;
++				status = "disabled";
+ 			};
+ 		};
+ 

@@ -1,0 +1,11 @@
+[Match]
+Name=eth0
+# MACAddress=<optional-your-eth0-mac>
+
+[Network]
+DHCP=yes
+
+[DHCPv4]
+UseMTU=yes
+RouteMetric=10
+ClientIdentifier=mac

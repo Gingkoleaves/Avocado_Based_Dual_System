@@ -1,0 +1,39 @@
+{
+  "source_pin": "173f9586993ecbb9727db8e08ac7432590cea4ce",
+  "baseline_image_sha256": "ba2be5636602434d7e070a0ca870f9d2f139693d8f419ebe62ecc31fa25948de",
+  "image_sha256": "8ca83d60d3b85623bf78a6bd03a717ef45388c469f690c29e36d0b215144b79a",
+  "image_bytes": 32211456,
+  "config_sha256": "e9f296bd4c9fa4d9f110161035f8c62938019cf14ae79706224c0c07e5d5501e",
+  "certificate_sha256": "9e03edb4553def875aded65e28fe7a5a58b29a6c7ec91e5a70ad79a5ddfc1d05",
+  "module_sig_force": true,
+  "builtin_export_crcs_unchanged": true,
+  "kernel_release": "6.6.52-rubik-android-owner04",
+  "build_version": 4,
+  "build_timestamp": "Sun Nov 29 05:02:01 UTC 2026",
+  "patch_sha256": "b4634416f62e07855899a9818bbb76e2854bb63ac2c7287712f7e8de6a819dd4",
+  "scope": "Fixed Android13 pending notification only; existing freeze/queue/failure behavior retained",
+  "build_command": [
+    "make",
+    "-C",
+    "<ANDROID_USERSPACE_ROOT>/stability-kernel-private-20261129-01/source",
+    "O=<ANDROID_USERSPACE_ROOT>/stability-kernel-private-20261129-01/build",
+    "ARCH=arm64",
+    "LLVM=1",
+    "LLVM_IAS=1",
+    "PYTHON3=/usr/bin/python3 -I",
+    "-j12",
+    "Image"
+  ],
+  "modules": [
+    {
+      "file": "zsmalloc.ko",
+      "sha256": "332ed6a44f3350a98ae5fdaf69f8afcd1d48f9c6fd140ebf35aef2e8bed02655"
+    },
+    {
+      "file": "zram.ko",
+      "sha256": "1101296025621dedb2436118bbbd827a3a7737132298efddd95b7517c884dcb4"
+    }
+  ],
+  "private_key_exported": false,
+  "real_private_freeze_probe": "Not run: diagnostic subtask blocked by execution environment; no bypass attempted"
+}

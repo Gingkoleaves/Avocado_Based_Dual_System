@@ -1,0 +1,95 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.vendor.brand=Radxa
+ro.product.vendor.device=dragon_q6a
+ro.product.vendor.manufacturer=Radxa
+ro.product.vendor.model=DragonQ6A
+ro.product.vendor.name=dragon_q6a
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.vendor.build.date=Sun Aug 23 17:11:28 CEST 2026
+ro.vendor.build.date.utc=1787497888
+ro.vendor.build.fingerprint=Radxa/dragon_q6a/dragon_q6a:13/TD1A.220804.031/huber08231711:userdebug/test-keys
+ro.vendor.build.id=TD1A.220804.031
+ro.vendor.build.tags=test-keys
+ro.vendor.build.type=userdebug
+ro.vendor.build.version.incremental=eng.huber.20260823.171137
+ro.vendor.build.version.release=13
+ro.vendor.build.version.release_or_codename=13
+ro.vendor.build.version.sdk=33
+####################################
+# from out/target/product/dragon_q6a/obj/ETC/android_info_prop_intermediates/android_info.prop
+####################################
+####################################
+# from variable ADDITIONAL_VENDOR_PROPERTIES
+####################################
+ro.vndk.version=33
+ro.bionic.arch=arm64
+ro.bionic.cpu_variant=kryo385
+ro.bionic.2nd_arch=arm
+ro.bionic.2nd_cpu_variant=cortex-a55
+persist.sys.dalvik.vm.lib.2=libart.so
+dalvik.vm.isa.arm64.variant=kryo385
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.isa.arm.variant=cortex-a55
+dalvik.vm.isa.arm.features=default
+ro.minui.pixel_format=RGBX_8888
+ro.boot.dynamic_partitions=true
+ro.product.first_api_level=33
+ro.product.debugfs_restrictions.enabled=true
+ro.vendor.build.security_patch=
+ro.product.board=dragon_q6a
+ro.board.platform=
+ro.hwui.use_vulkan=
+ro.build.ab_update=true
+####################################
+# from variable PRODUCT_VENDOR_PROPERTIES
+####################################
+ro.config.ringtone=Ring_Synth_04.ogg
+# Removed by post_process_props.py because overridden by ro.config.notification_sound?=OnTheHunt.ogg
+#ro.config.notification_sound?=pixiedust.ogg
+# Removed by post_process_props.py because overridden by ro.zygote=zygote64_32
+#ro.zygote?=zygote32
+tombstoned.max_tombstone_count=50
+ro.logd.size.stats=64K
+log.tag.stats_log=I
+ro.carrier=unknown
+ro.config.notification_sound=OnTheHunt.ogg
+ro.config.alarm_alert=Alarm_Classic.ogg
+ro.zygote=zygote64_32
+ro.apex.updatable=false
+init.userspace_reboot.is_supported=true
+external_storage.projid.enabled=1
+external_storage.casefold.enabled=1
+external_storage.sdcardfs.enabled=0
+ro.virtual_ab.enabled=true
+ro.virtual_ab.compression.enabled=true
+ro.virtual_ab.userspace.snapshots.enabled=true
+ro.virtual_ab.io_uring.enabled=true
+ro.virtual_ab.compression.xor.enabled=true
+dalvik.vm.heapstartsize=16m
+dalvik.vm.heapgrowthlimit=192m
+dalvik.vm.heapsize=512m
+dalvik.vm.heaptargetutilization=0.75
+dalvik.vm.heapminfree=512k
+dalvik.vm.heapmaxfree=8m
+debug.stagefright.c2inputsurface=-1
+ro.hardware.vulkan=pastel
+ro.opengles.version=196610
+sys.use_memfd=true
+####################################
+# from variable PRODUCT_DEFAULT_PROPERTY_OVERRIDES
+####################################
+####################################
+# from variable PRODUCT_PROPERTY_OVERRIDES
+####################################
+ro.hardware.hwcomposer=drm_gd
+ro.sf.lcd_density=170
+wifi.interface=wlan0
+wifi.supplicant_scan_interval=15
+# end of file
+ro.hardware.egl=angle
+vendor.gralloc.minigbm.backend=dmaheaps

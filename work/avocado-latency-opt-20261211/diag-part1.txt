@@ -1,0 +1,709 @@
+
+===== START_MARKERS =====
+boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+  osyx-android-adb.service              loaded    active   exited  Prepare loopback Android maintenance endpoint (not display or normal input)
+  osyx-android.service                  loaded    active   running OSYX android ARM64 KVM guest
+● osyx-display.service                  not-found inactive dead    osyx-display.service
+  osyx-dualos-driver.service            loaded    active   exited  Load the verified LT9611 Port B driver
+● osyx-hdmi-goal.service                not-found inactive dead    osyx-hdmi-goal.service
+  osyx-native-display.service           loaded    active   running OSYX native Wayland DRM/KMS display and input
+  osyx-native-focus.service             loaded    active   running Wake focused guests through virtual HID (no frame capture)
+  osyx-network-settings-restore.service loaded    inactive dead    Restore the saved shared Wi-Fi network
+  osyx-network-settings.service         loaded    active   running Shared network settings for Android and Windows
+  osyx-seatd.service                    loaded    active   running OSYX native display device broker
+  osyx-windows.service                  loaded    active   running OSYX windows ARM64 KVM guest
+  osyx-dualos.target                    loaded    active   active  OSYX standalone dual KVM guests and HDMI
+osyx-dualos-driver NRestarts=0 ActiveState=active SubState=exited MainPID=0
+osyx-seatd NRestarts=0 ActiveState=active SubState=running MainPID=2714
+osyx-native-display NRestarts=0 ActiveState=active SubState=running MainPID=2720
+osyx-native-focus NRestarts=0 ActiveState=active SubState=running MainPID=2739
+osyx-windows NRestarts=0 ActiveState=active SubState=running MainPID=2741
+osyx-android NRestarts=0 ActiveState=active SubState=running MainPID=2737
+osyx-android-adb NRestarts=0 ActiveState=active SubState=exited MainPID=0
+osyx-network-settings NRestarts=0 ActiveState=active SubState=running MainPID=2675
+
+===== CAT1_HOST_MEM_EXT =====
+ID=avocado
+NAME="Avocado OS"
+VERSION="2026.79 (2026/next)"
+VERSION_ID=2026.79
+VERSION_CODENAME="2026/next"
+PRETTY_NAME="Avocado OS 2026.79 (2026/next)"
+CPE_NAME="cpe:/o:openembedded:avocado:2026.79"
+VENDOR_NAME="Avocado Linux"
+VENDOR_URL="https://avocadolinux.org"
+DOCUMENTATION_URL="https://docs.avocadolinux.org"
+BUILD_ID="79"
+VERSION_CODENAME="2026/next"
+AVOCADO_OS_BUILD_ID=3c785838-bb12-5084-b820-a9b666331fd2
+AVOCADO_RUNTIME_NAME=dev
+AVOCADO_RUNTIME_VERSION=9b980c63
+Linux avocado-rubikpi3 6.18.52-03016-g143c1172c89b-dirty #1 SMP PREEMPT Mon Oct 12 16:08:06 UTC 2026 aarch64 GNU/Linux
+root=/dev/disk/by-partlabel/system_a rw rootwait console=ttyMSM0,115200n8 pcie_pme=nomsi swiotlb=128 mitigations=auto net.ifnames=0
+              total        used        free      shared  buff/cache   available
+Mem:           7365        5585          97         223        1682        1390
+Swap:          1841         595        1246
+532410368 120087906 126050304        0 126050304    33881        0    14366    14399
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        60M   60M     0 100% /
+/dev/sda5        94G   67G   26G  73% /var
+/dev/sda5        94G   67G   26G  73% /var
+NAME                          TYPE      PATH                                          TIME
+00-app-0.1.0                  directory /run/extensions/00-app-0.1.0                  -
+01-avocado-bsp-rubikpi3-0.1.2 directory /run/extensions/01-avocado-bsp-rubikpi3-0.1.2 -
+02-avocado-ext-sshd-dev-0.1.0 directory /run/extensions/02-avocado-ext-sshd-dev-0.1.0 -
+03-avocado-ext-dev-0.2.0      directory /run/extensions/03-avocado-ext-dev-0.2.0      -
+osyx-adreno-firmware          directory /var/lib/extensions/osyx-adreno-firmware      Thu 1970-01-01 09:36:10 CST
+osyx-dualos                   directory /var/lib/extensions/osyx-dualos               Thu 1970-01-01 12:24:31 CST
+osyx-network-settings         directory /var/lib/extensions/osyx-network-settings     Thu 1970-01-01 09:52:50 CST
+osyx-timezone                 directory /var/lib/extensions/osyx-timezone             Thu 2026-11-26 16:06:07 CST
+osyx-wifi-crypto              directory /var/lib/extensions/osyx-wifi-crypto          Sat 2026-11-28 23:39:54 CST
+NAME                          TYPE      PATH                                        TIME
+00-app-0.1.0                  directory /run/confexts/00-app-0.1.0                  -
+01-avocado-bsp-rubikpi3-0.1.2 directory /run/confexts/01-avocado-bsp-rubikpi3-0.1.2 -
+02-avocado-ext-sshd-dev-0.1.0 directory /run/confexts/02-avocado-ext-sshd-dev-0.1.0 -
+03-avocado-ext-dev-0.2.0      directory /run/confexts/03-avocado-ext-dev-0.2.0      -
+osyx-cpu-partition            directory /var/lib/confexts/osyx-cpu-partition        Thu 1970-01-01 09:38:10 CST
+osyx-gpu-compositor           directory /var/lib/confexts/osyx-gpu-compositor       Thu 1970-01-01 09:32:48 CST
+osyx-qemu-gpu-present         directory /var/lib/confexts/osyx-qemu-gpu-present     Thu 1970-01-01 09:43:23 CST
+osyx-timezone                 directory /var/lib/confexts/osyx-timezone             Thu 2026-11-26 16:06:07 CST
+osyx-wired-ip                 directory /var/lib/confexts/osyx-wired-ip             Thu 1970-01-01 08:42:24 CST
+lrwxrwxrwx 1 root root  27 Jan  1  1970 /var/lib/osyx/dualos/current -> releases/20261129-native-04
+
+/var/lib/confexts:
+total 4
+drwxr-xr-x 1 root root 168 Mar 13  2026 .
+drwxr-xr-x 1 root root 142 Nov 29  2026 ..
+drwxr-xr-x 1 root root   6 Jan  1  1970 osyx-cpu-partition
+drwxr-xr-x 1 root root   6 Jan  1  1970 osyx-gpu-compositor
+drwxr-xr-x 1 root root   6 Jan  1  1970 osyx-qemu-gpu-present
+lrwxrwxrwx 1 root root  27 Nov 26  2026 osyx-timezone -> ../extensions/osyx-timezone
+drwxr-xr-x 1 root root   6 Jan  1  1970 osyx-wired-ip
+
+/var/lib/extensions:
+total 4
+drwxr-xr-x 1 root root 162 Mar 13  2026 .
+drwxr-xr-x 1 root root 142 Nov 29  2026 ..
+drwxr-xr-x 1 root root   6 Jan  1  1970 osyx-adreno-firmware
+drwxrwxr-x 1 root root   6 Nov 29  2026 osyx-dualos
+lrwxrwxrwx 1 root root  70 Jan  1  1970 osyx-network-settings -> /var/lib/osyx/network-settings/releases/46b5b143416482c25dd6/extension
+drwxr-xr-x 1 root root  12 Nov 26  2026 osyx-timezone
+drwxr-xr-x 1 root root   6 Nov 28  2026 osyx-wifi-crypto
+/var/lib/osyx/dualos/releases/20261129-native-04
+/sys/firmware/devicetree/base/soc@0/gpu@3d00000:
+total 0
+-r--r--r--   1 root root  4 Jan  1 08:22 #cooling-cells
+drwxr-xr-x   4 root root  0 Jan  1 08:22 .
+drwxr-xr-x 141 root root  0 Jan  1 08:22 ..
+-r--r--r--   1 root root 30 Jan  1 08:22 compatible
+-r--r--r--   1 root root  8 Jan  1 08:22 interconnect-names
+-r--r--r--   1 root root 24 Jan  1 08:22 interconnects
+-r--r--r--   1 root root 12 Jan  1 08:22 interrupts
+-r--r--r--   1 root root 24 Jan  1 08:22 iommus
+-r--r--r--   1 root root  4 Jan  1 08:22 name
+-r--r--r--   1 root root 10 Jan  1 08:22 nvmem-cell-names
+-r--r--r--   1 root root  4 Jan  1 08:22 nvmem-cells
+-r--r--r--   1 root root  4 Jan  1 08:22 operating-points-v2
+drwxr-xr-x  11 root root  0 Jan  1 08:22 opp-table
+-r--r--r--   1 root root  4 Jan  1 08:22 phandle
+-r--r--r--   1 root root  4 Jan  1 08:22 qcom,gmu
+-r--r--r--   1 root root 48 Jan  1 08:22 reg
+-r--r--r--   1 root root 35 Jan  1 08:22 reg-names
+-r--r--r--   1 root root  5 Jan  1 08:22 status
+drwxr-xr-x   2 root root  0 Jan  1 08:22 zap-shader
+ZAP: /sys/firmware/devicetree/base/soc@0/gpu@3d00000/zap-shader=disabled
+_: line 0: can't open /sys/firmware/devicetree/base/reserved-memory/zap@8b71a000/status: no such file
+ZAP: /sys/firmware/devicetree/base/reserved-memory/zap@8b71a000=
+[    0.000000] OF: reserved mem: 0x000000008b71a000..0x000000008b71bfff (8 KiB) nomap non-reusable zap@8b71a000
+[    0.000000] Kernel command line: root=/dev/disk/by-partlabel/system_a rw rootwait console=ttyMSM0,115200n8 pcie_pme=nomsi swiotlb=128 mitigations=auto net.ifnames=0
+[    0.053327] /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[    0.055951] /soc@0/display-subsystem@ae00000/display-controller@ae01000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[    0.056050] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39
+[    0.056192] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/display-controller@ae01000
+[    0.056241] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/phy@ae94400
+[    0.056290] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/clock-controller@af00000
+[    0.056330] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000
+[    0.059152] /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[    0.074005] /soc@0/display-subsystem@ae00000/display-controller@ae01000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[    0.074102] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39
+[    0.074278] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/display-controller@ae01000
+[    0.074348] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/phy@ae94400
+[    0.074400] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/clock-controller@af00000
+[    0.074434] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000
+[    0.729483] kvm [1]: nv: 568 coarse grained trap handlers
+[    0.729698] kvm [1]: IPA Size Limit: 40 bits
+[    0.729718] kvm [1]: GICv3: no GICV resource entry
+[    0.729721] kvm [1]: disabling GICv2 emulation
+[    0.729753] kvm [1]: GIC system register CPU interface enabled
+[    0.729769] kvm [1]: vgic interrupt IRQ9
+[    0.729800] kvm [1]: VHE mode initialized successfully
+[    0.879828] msm_serial: driver initialized
+[    0.970945] 988000.serial: ttyHS1 at MMIO 0x988000 (irq = 117, base_baud = 0) is a MSM
+[    0.972482] 994000.serial: ttyMSM0 at MMIO 0x994000 (irq = 118, base_baud = 0) is a MSM
+[    0.972666] printk: legacy console [ttyMSM0] enabled
+[    1.096732] 99c000.serial: ttyHS2 at MMIO 0x99c000 (irq = 135, base_baud = 0) is a MSM
+[    1.337381] /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[    1.420826] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39
+[    1.446762] /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[   18.348455] systemd[1]: Expecting device /dev/ttyMSM0...
+[   18.903810] systemd[1]: Starting Load Kernel Module drm...
+[   27.664789] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/clock-controller@af00000
+[   28.022343] /soc@0/display-subsystem@ae00000/display-controller@ae01000: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[   28.043270] /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39: Fixed dependency cycle(s) with /soc@0/display-subsystem@ae00000/dsi@ae94000
+[   28.057037] /soc@0/display-subsystem@ae00000/dsi@ae94000: Fixed dependency cycle(s) with /soc@0/geniqup@ac0000/i2c@a84000/hdmi-bridge@39
+[   28.079939] msm_dsi ae94000.dsi: supply refgen not found, using dummy regulator
+[   28.080047] msm-dp-display ae90000.displayport-controller: error -EINVAL: invalid resource (null)
+[   28.080052] msm-dp-display ae90000.displayport-controller: error -EINVAL: invalid resource (null)
+[   28.080053] msm-dp-display ae90000.displayport-controller: error -EINVAL: invalid resource (null)
+[   32.329342] lontium_lt9611: loading out-of-tree module taints kernel.
+[   32.502988] lt9611 9-0039: LT9611 revision: 0xe2
+[   32.522113] msm_dpu ae01000.display-controller: bound ae94000.dsi (ops dsi_ops [msm])
+[   32.532526] msm_dpu ae01000.display-controller: bound ae90000.displayport-controller (ops msm_dp_display_comp_ops [msm])
+[   32.546975] adreno 3d00000.gpu: supply vdd not found, using dummy regulator
+[   32.554495] adreno 3d00000.gpu: supply vddcx not found, using dummy regulator
+[   32.606959] msm_dpu ae01000.display-controller: bound 3d00000.gpu (ops a3xx_ops [msm])
+[   32.625638] [drm:dpu_kms_hw_init:1201] dpu hardware revision:0x70020000
+[   32.640033] [drm] Initialized msm 1.13.0 for ae01000.display-controller on minor 0
+[   32.653755] msm_dpu ae01000.display-controller: [drm:adreno_request_fw [msm]] loaded qcom/a660_sqe.fw from new location
+[   32.666404] msm_dpu ae01000.display-controller: [drm:adreno_request_fw [msm]] loaded qcom/a660_gmu.bin from new location
+[   32.678693] [drm] Loaded GMU firmware v3.1.6
+[   32.686592] msm_dpu ae01000.display-controller: Zap shader not enabled - using SECVID_TRUST_CNTL instead
+[   33.749262] lt9611 9-0039: video check: hactive_a=0, hactive_b=0, vactive=0, v_total=0, h_total_sysclk=0
+[   33.806756] msm_dpu ae01000.display-controller: [drm] fb0: msmdrmfb frame buffer device
+
+===== CAT1_CPU_THERMAL =====
+cpu0 online=1 cap=382 pkg=0 gov=schedutil cur=1958400 min=300000 max=1958400 avail_gov=ondemand userspace performance schedutil 
+cpu1 online=1 cap=382 pkg=1 gov=schedutil cur=1958400 min=300000 max=1958400 avail_gov=ondemand userspace performance schedutil 
+cpu2 online=1 cap=382 pkg=2 gov=schedutil cur=1516800 min=300000 max=1958400 avail_gov=ondemand userspace performance schedutil 
+cpu3 online=1 cap=382 pkg=3 gov=schedutil cur=940800 min=300000 max=1958400 avail_gov=ondemand userspace performance schedutil 
+cpu4 online=1 cap=889 pkg=4 gov=schedutil cur=1651200 min=691200 max=2400000 avail_gov=ondemand userspace performance schedutil 
+cpu5 online=1 cap=889 pkg=5 gov=schedutil cur=1651200 min=691200 max=2400000 avail_gov=ondemand userspace performance schedutil 
+cpu6 online=1 cap=889 pkg=6 gov=schedutil cur=1651200 min=691200 max=2400000 avail_gov=ondemand userspace performance schedutil 
+cpu7 online=1 cap=1024 pkg=7 gov=schedutil cur=1766400 min=806400 max=2707200 avail_gov=ondemand userspace performance schedutil 
+thermal_zone0 type=aoss0-thermal temp=49200
+thermal_zone1 type=cpu0-thermal temp=51900
+thermal_zone10 type=cpu7-thermal temp=49600
+thermal_zone11 type=cpu8-thermal temp=50800
+thermal_zone12 type=cpu9-thermal temp=49600
+thermal_zone13 type=cpu10-thermal temp=50000
+thermal_zone14 type=cpu11-thermal temp=50000
+thermal_zone15 type=aoss1-thermal temp=49400
+thermal_zone16 type=gpuss0-thermal temp=48300
+thermal_zone17 type=gpuss1-thermal temp=47900
+thermal_zone18 type=nspss0-thermal temp=47100
+thermal_zone19 type=nspss1-thermal temp=46300
+thermal_zone2 type=cpu1-thermal temp=51200
+thermal_zone20 type=video-thermal temp=48300
+thermal_zone21 type=ddr-thermal temp=50200
+thermal_zone22 type=mdmss0-thermal temp=47900
+thermal_zone23 type=mdmss1-thermal temp=45500
+thermal_zone24 type=mdmss2-thermal temp=45900
+thermal_zone25 type=mdmss3-thermal temp=47100
+thermal_zone26 type=camera0-thermal temp=49000
+thermal_zone27 type=pm8350c-thermal temp=37000
+thermal_zone28 type=xo-thermal temp=42427
+thermal_zone29 type=quiet-thermal temp=45214
+thermal_zone3 type=cpu2-thermal temp=51200
+thermal_zone30 type=sdm-skin-thermal temp=44401
+thermal_zone31 type=pm7250b-thermal temp=43458
+thermal_zone32 type=pm7325-thermal temp=43778
+thermal_zone33 type=qcom-battmgr-bat temp=
+thermal_zone4 type=cpu3-thermal temp=51500
+thermal_zone5 type=cpuss0-thermal temp=50400
+thermal_zone6 type=cpuss1-thermal temp=51900
+thermal_zone7 type=cpu4-thermal temp=51200
+thermal_zone8 type=cpu5-thermal temp=50000
+thermal_zone9 type=cpu6-thermal temp=50800
+
+===== CAT2_UNITS_AND_CONF =====
+--- systemctl cat osyx-dualos-driver ---
+# /usr/lib/systemd/system/osyx-dualos-driver.service
+[Unit]
+Description=Load the verified LT9611 Port B driver
+After=avocado-extension.service
+RequiresMountsFor=/var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+Environment=HOME=/var/lib/osyx/hdmi-display/adb-home
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py driver
+TimeoutStartSec=45
+--- systemctl show osyx-dualos-driver ---
+ActiveState=active
+SubState=exited
+MainPID=0
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 ; argv[]=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py driver ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:37 CST] ; stop_time=[Thu 1970-01-01 08:00:39 CST] ; pid=2633 ; code=exited ; status=0 }
+MemoryCurrent=[not set]
+EffectiveCPUs=
+TasksCurrent=[not set]
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- systemctl cat osyx-seatd ---
+# /usr/lib/systemd/system/osyx-seatd.service
+[Unit]
+Description=OSYX native display device broker
+Requires=osyx-dualos-driver.service
+After=osyx-dualos-driver.service
+RequiresMountsFor=/var/lib/osyx-native-ui /var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=exec
+ExecStartPre=/usr/bin/systemd-sysusers /var/lib/osyx/dualos/current/native-users.conf
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/seatd -g osyx-ui -l error
+ExecStartPost=/usr/bin/timeout 20 /bin/sh -c 'until [ -S /run/seatd.sock ]; do sleep 0.1; done'
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=30
+TimeoutStopSec=15
+--- systemctl show osyx-seatd ---
+ActiveState=active
+SubState=running
+MainPID=2714
+NRestarts=0
+ExecStart={ path=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 ; argv[]=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/seatd -g osyx-ui -l error ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:39 CST] ; stop_time=[n/a] ; pid=2714 ; code=(null) ; status=0/0 }
+MemoryCurrent=1273856
+EffectiveCPUs=0-7
+TasksCurrent=1
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- systemctl cat osyx-native-display ---
+# /usr/lib/systemd/system/osyx-native-display.service
+[Unit]
+Description=OSYX native Wayland DRM/KMS display and input
+Requires=osyx-seatd.service
+After=osyx-seatd.service
+Conflicts=osyx-display.service osyx-hdmi-goal.service getty@tty1.service
+RequiresMountsFor=/var/lib/osyx-native-ui /var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=notify
+NotifyAccess=all
+User=osyx-ui
+RuntimeDirectory=osyx-wayland
+RuntimeDirectoryMode=0700
+StandardInput=tty
+TTYPath=/dev/tty1
+TTYReset=yes
+StandardOutput=journal
+StandardError=journal
+Environment=XDG_RUNTIME_DIR=/run/osyx-wayland
+Environment=WLR_BACKENDS=drm,libinput
+Environment=WLR_RENDERER=pixman
+Environment=WLR_DRM_DEVICES=/dev/dri/card0
+Environment=LIBSEAT_BACKEND=seatd
+Environment=SEATD_SOCK=/run/seatd.sock
+Environment=XKB_CONFIG_ROOT=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/share/X11/xkb
+Environment=FONTCONFIG_FILE=/var/lib/osyx-native-ui/20261129-01/sway/etc/fonts/fonts.conf
+Environment=FONTCONFIG_PATH=/var/lib/osyx-native-ui/20261129-01/sway/etc/fonts
+Environment=LIBINPUT_QUIRKS_DIR=/var/lib/osyx-native-ui/20261129-01/sway/share/libinput
+Environment=XDG_CONFIG_HOME=/var/lib/osyx-native-ui/20261129-01/sway/etc/xdg
+Environment=XCURSOR_PATH=/var/lib/osyx-native-ui/20261129-01/sway/share/icons
+Environment=XDG_CACHE_HOME=/run/osyx-wayland/cache
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=45
+TimeoutStopSec=15
+
+# /etc/systemd/system/osyx-native-display.service.d/50-gpu-compositor.conf
+[Service]
+Environment=WLR_RENDERER=gles2
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+Environment=__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/share/glvnd/egl_vendor.d/50_mesa.json
+Environment=MESA_SHADER_CACHE_DISABLE=true
+ExecStart=
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf
+Restart=on-failure
+--- systemctl show osyx-native-display ---
+ActiveState=active
+SubState=running
+MainPID=2720
+NRestarts=0
+ExecStart={ path=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 ; argv[]=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:39 CST] ; stop_time=[n/a] ; pid=2720 ; code=(null) ; status=0/0 }
+MemoryCurrent=62033920
+EffectiveCPUs=0-7
+TasksCurrent=9
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- systemctl cat osyx-native-focus ---
+# /usr/lib/systemd/system/osyx-native-focus.service
+[Unit]
+Description=Wake focused guests through virtual HID (no frame capture)
+Requires=osyx-native-display.service
+After=osyx-native-display.service
+PartOf=osyx-dualos.target
+
+[Service]
+Type=exec
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/native_focus.py
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=5
+--- systemctl show osyx-native-focus ---
+ActiveState=active
+SubState=running
+MainPID=2739
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 ; argv[]=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/native_focus.py ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:42 CST] ; stop_time=[n/a] ; pid=2739 ; code=(null) ; status=0/0 }
+MemoryCurrent=5312512
+EffectiveCPUs=0-7
+TasksCurrent=1
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- systemctl cat osyx-windows ---
+# /usr/lib/systemd/system/osyx-windows.service
+[Unit]
+Description=OSYX windows ARM64 KVM guest
+Requires=osyx-dualos-driver.service osyx-native-display.service
+After=osyx-dualos-driver.service osyx-native-display.service
+RequiresMountsFor=/var/lib/osyx/guests/windows
+PartOf=osyx-dualos.target
+StartLimitIntervalSec=120
+StartLimitBurst=3
+
+[Service]
+Type=exec
+EnvironmentFile=/run/osyx-wayland/guest.env
+Environment=QEMU_MODULE_DIR=/var/lib/osyx/qemu-sdl-20261129-01/modules
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 1 -m 3072 -display sdl,gl=off,window-close=off -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/stable-vars.fd -device virtio-gpu-pci,id=wingpu,bus=pcie.0,addr=0x2,disable-legacy=on,xres=1920,yres=1080,romfile= -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/stable-working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-%b.log -vnc 127.0.0.1:11 -full-screen
+ExecStop=/usr/bin/env LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android /var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py stop-windows
+Restart=always
+RestartSec=5
+TimeoutStopSec=330
+KillSignal=SIGTERM
+Environment=SDL_VIDEODRIVER=wayland
+Environment=SDL_RENDER_DRIVER=software
+Environment=SDL_FRAMEBUFFER_ACCELERATION=opengles2
+Environment=SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+Environment=XKB_CONFIG_ROOT=/var/lib/osyx/qemu-sdl-20261129-01/share/X11/xkb
+Environment=__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx/qemu-sdl-20261129-01/share/glvnd/egl_vendor.d/50_mesa.json
+Environment=LIBGL_ALWAYS_SOFTWARE=1
+Environment=GALLIUM_DRIVER=llvmpipe
+Environment=MESA_SHADER_CACHE_DISABLE=true
+
+# /etc/systemd/system/osyx-windows.service.d/50-cpu-partition.conf
+[Service]
+ExecStart=
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 3 -m 3072 -display sdl,gl=off,window-close=off -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/stable-vars.fd -device virtio-gpu-pci,id=wingpu,bus=pcie.0,addr=0x2,disable-legacy=on,xres=1920,yres=1080,romfile= -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/stable-working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-%b.log -vnc 127.0.0.1:11 -full-screen
+CPUAffinity=3 6 7
+AllowedCPUs=3 6 7
+
+# /etc/systemd/system/osyx-windows.service.d/60-gpu-present.conf
+[Service]
+Environment=SDL_RENDER_DRIVER=opengles2
+UnsetEnvironment=LIBGL_ALWAYS_SOFTWARE GALLIUM_DRIVER
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+--- systemctl show osyx-windows ---
+ActiveState=active
+SubState=running
+MainPID=2741
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 ; argv[]=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 3 -m 3072 -display sdl,gl=off,window-close=off -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/stable-vars.fd -device virtio-gpu-pci,id=wingpu,bus=pcie.0,addr=0x2,disable-legacy=on,xres=1920,yres=1080,romfile= -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/stable-working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log -vnc 127.0.0.1:11 -full-screen ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:42 CST] ; stop_time=[n/a] ; pid=2741 ; code=(null) ; status=0/0 }
+MemoryCurrent=4432277504
+EffectiveCPUs=3 6-7
+TasksCurrent=19
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=3 6-7
+--- systemctl cat osyx-android ---
+# /usr/lib/systemd/system/osyx-android.service
+[Unit]
+Description=OSYX android ARM64 KVM guest
+Wants=osyx-android-adb.service
+Requires=osyx-dualos-driver.service osyx-native-display.service
+After=osyx-dualos-driver.service osyx-native-display.service
+RequiresMountsFor=/var/lib/osyx/guests/android
+PartOf=osyx-dualos.target
+StartLimitIntervalSec=120
+StartLimitBurst=3
+
+[Service]
+Type=exec
+EnvironmentFile=/run/osyx-wayland/guest.env
+Environment=QEMU_MODULE_DIR=/var/lib/osyx/dualos/current/qemu-modules
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 1 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append "console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio" -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-%b.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-%b.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11
+ExecStop=/usr/bin/env LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android /var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py stop-android
+Restart=always
+RestartSec=5
+TimeoutStopSec=130
+KillSignal=SIGTERM
+Environment=SDL_VIDEODRIVER=wayland
+Environment=SDL_RENDER_DRIVER=software
+Environment=SDL_FRAMEBUFFER_ACCELERATION=opengles2
+Environment=SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+Environment=XKB_CONFIG_ROOT=/var/lib/osyx/qemu-sdl-20261129-01/share/X11/xkb
+Environment=__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx/qemu-sdl-20261129-01/share/glvnd/egl_vendor.d/50_mesa.json
+Environment=LIBGL_ALWAYS_SOFTWARE=1
+Environment=GALLIUM_DRIVER=llvmpipe
+Environment=MESA_SHADER_CACHE_DISABLE=true
+
+# /etc/systemd/system/osyx-android.service.d/50-cpu-partition.conf
+[Service]
+ExecStart=
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 3 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append "console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio" -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-%b.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-%b.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11
+CPUAffinity=2 4 5
+AllowedCPUs=2 4 5
+
+# /etc/systemd/system/osyx-android.service.d/60-gpu-present.conf
+[Service]
+Environment=SDL_RENDER_DRIVER=opengles2
+UnsetEnvironment=LIBGL_ALWAYS_SOFTWARE GALLIUM_DRIVER
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+--- systemctl show osyx-android ---
+ActiveState=active
+SubState=running
+MainPID=2737
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 ; argv[]=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 3 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-ffd1438e21c347148c32a0a6e1e1674f.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11 ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:42 CST] ; stop_time=[n/a] ; pid=2737 ; code=(null) ; status=0/0 }
+MemoryCurrent=2477842432
+EffectiveCPUs=2 4-5
+TasksCurrent=14
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=2 4-5
+--- systemctl cat osyx-android-adb ---
+# /usr/lib/systemd/system/osyx-android-adb.service
+[Unit]
+Description=Prepare loopback Android maintenance endpoint (not display or normal input)
+Requires=osyx-android.service
+BindsTo=osyx-android.service
+After=osyx-android.service
+PartOf=osyx-dualos.target osyx-android.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+Environment=HOME=/var/lib/osyx/hdmi-display/adb-home
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py android-adb
+TimeoutStartSec=260
+TimeoutStopSec=10
+--- systemctl show osyx-android-adb ---
+ActiveState=active
+SubState=exited
+MainPID=0
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 ; argv[]=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py android-adb ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:42 CST] ; stop_time=[Thu 1970-01-01 08:01:22 CST] ; pid=2743 ; code=exited ; status=0 }
+MemoryCurrent=7962624
+EffectiveCPUs=0-7
+TasksCurrent=6
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- systemctl cat osyx-network-settings ---
+# /usr/lib/systemd/system/osyx-network-settings.service
+[Unit]
+Description=Shared network settings for Android and Windows
+After=avocado-ensure-extensions.service wifi.service systemd-networkd.service osyx-network-settings-restore.service
+Wants=wifi.service systemd-networkd.service osyx-network-settings-restore.service
+RequiresMountsFor=/var/lib/osyx/network-settings
+
+[Service]
+Type=simple
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/network-settings/current/server.py serve
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=150
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+UMask=0077
+RuntimeDirectory=osyx-network-settings
+RuntimeDirectoryMode=0700
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/osyx/network-settings /run/osyx-network-settings
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK
+
+[Install]
+WantedBy=multi-user.target
+--- systemctl show osyx-network-settings ---
+ActiveState=active
+SubState=running
+MainPID=2675
+NRestarts=0
+ExecStart={ path=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 ; argv[]=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/network-settings/current/server.py serve ; ignore_errors=no ; start_time=[Thu 1970-01-01 08:00:37 CST] ; stop_time=[n/a] ; pid=2675 ; code=(null) ; status=0/0 }
+MemoryCurrent=14594048
+EffectiveCPUs=0-7
+TasksCurrent=1
+CPUWeight=[not set]
+CPUQuotaPerSecUSec=infinity
+AllowedCPUs=
+--- drop-ins / confexts ---
+/etc/systemd/system/osyx-android.service.d/50-cpu-partition.conf
+/etc/systemd/system/osyx-android.service.d/60-gpu-present.conf
+/etc/systemd/system/osyx-native-display.service.d/50-gpu-compositor.conf
+/etc/systemd/system/osyx-windows.service.d/50-cpu-partition.conf
+/etc/systemd/system/osyx-windows.service.d/60-gpu-present.conf
+/var/lib/confexts/osyx-cpu-partition/etc/extension-release.d/extension-release.osyx-cpu-partition
+/var/lib/confexts/osyx-gpu-compositor/etc/extension-release.d/extension-release.osyx-gpu-compositor
+/var/lib/confexts/osyx-qemu-gpu-present/etc/extension-release.d/extension-release.osyx-qemu-gpu-present
+/var/lib/confexts/osyx-wired-ip/etc/extension-release.d/extension-release.osyx-wired-ip
+/var/lib/confexts/osyx-wired-ip/etc/systemd/network/10-osyx-wired.network
+>>> FILE: /etc/systemd/system/osyx-android.service.d/50-cpu-partition.conf <<<
+[Service]
+ExecStart=
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 3 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append "console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio" -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-%b.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-%b.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11
+CPUAffinity=2 4 5
+AllowedCPUs=2 4 5
+>>> FILE: /etc/systemd/system/osyx-android.service.d/60-gpu-present.conf <<<
+[Service]
+Environment=SDL_RENDER_DRIVER=opengles2
+UnsetEnvironment=LIBGL_ALWAYS_SOFTWARE GALLIUM_DRIVER
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+>>> FILE: /etc/systemd/system/osyx-native-display.service.d/50-gpu-compositor.conf <<<
+[Service]
+Environment=WLR_RENDERER=gles2
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+Environment=__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/share/glvnd/egl_vendor.d/50_mesa.json
+Environment=MESA_SHADER_CACHE_DISABLE=true
+ExecStart=
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf
+Restart=on-failure
+>>> FILE: /etc/systemd/system/osyx-windows.service.d/50-cpu-partition.conf <<<
+[Service]
+ExecStart=
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 3 -m 3072 -display sdl,gl=off,window-close=off -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/stable-vars.fd -device virtio-gpu-pci,id=wingpu,bus=pcie.0,addr=0x2,disable-legacy=on,xres=1920,yres=1080,romfile= -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/stable-working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-%b.log -vnc 127.0.0.1:11 -full-screen
+CPUAffinity=3 6 7
+AllowedCPUs=3 6 7
+>>> FILE: /etc/systemd/system/osyx-windows.service.d/60-gpu-present.conf <<<
+[Service]
+Environment=SDL_RENDER_DRIVER=opengles2
+UnsetEnvironment=LIBGL_ALWAYS_SOFTWARE GALLIUM_DRIVER
+Environment=GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+Environment=LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+>>> FILE: /var/lib/confexts/osyx-cpu-partition/etc/extension-release.d/extension-release.osyx-cpu-partition <<<
+ID=avocado
+VERSION_ID=2026.79
+ARCHITECTURE=arm64
+CONFEXT_SCOPE=system
+>>> FILE: /var/lib/confexts/osyx-gpu-compositor/etc/extension-release.d/extension-release.osyx-gpu-compositor <<<
+ID=avocado
+VERSION_ID=2026.79
+ARCHITECTURE=arm64
+CONFEXT_SCOPE=system
+>>> FILE: /var/lib/confexts/osyx-qemu-gpu-present/etc/extension-release.d/extension-release.osyx-qemu-gpu-present <<<
+ID=avocado
+VERSION_ID=2026.79
+ARCHITECTURE=arm64
+CONFEXT_SCOPE=system
+>>> FILE: /var/lib/confexts/osyx-wired-ip/etc/extension-release.d/extension-release.osyx-wired-ip <<<
+ID=avocado
+VERSION_ID=2026.79
+ARCHITECTURE=arm64
+CONFEXT_SCOPE=system
+>>> FILE: /var/lib/confexts/osyx-wired-ip/etc/systemd/network/10-osyx-wired.network <<<
+[Match]
+Name=eth0
+MACAddress=<redacted-mac>
+
+[Network]
+Address=192.168.77.2/30
+DHCP=no
+>>> LIVE SWAY CONF <<<
+
+===== CAT3_SWAY_AND_QEMU =====
+Jan 01 08:00:39 avocado-rubikpi3 systemd[1]: Starting OSYX native Wayland DRM/KMS display and input...
+Jan 01 08:00:41 avocado-rubikpi3 ld-linux-aarch64.so.1[2720]: 00:00:01.140 [ERROR] [wlr] [backend/drm/drm.c:2145] Unable to clone DRM fd for client fd: Permission denied
+Jan 01 08:00:42 avocado-rubikpi3 systemd[1]: Started OSYX native Wayland DRM/KMS display and input.
+SWAYSOCK=/run/osyx-wayland/sway-ipc.982.2720.sock
+swaymsg_missing_or_no_sock
+--- pgrep sway ---
+PID=2714 cmdline=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/seatd -g osyx-ui -l error 
+environ=
+maps_gpu=
+PID=2720 cmdline=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf 
+environ=XDG_RUNTIME_DIR=/run/osyx-wayland
+WLR_BACKENDS=drm,libinput
+WLR_RENDERER=gles2
+WLR_DRM_DEVICES=/dev/dri/card0
+XDG_CONFIG_HOME=/var/lib/osyx-native-ui/20261129-01/sway/etc/xdg
+XDG_CACHE_HOME=/run/osyx-wayland/cache
+GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/share/glvnd/egl_vendor.d/50_mesa.json
+MESA_SHADER_CACHE_DISABLE=true
+maps_gpu=/var/lib/osyx-native-ui/20261129-01/core-lib/libpixman-1.so.0.44.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libEGL.so.1.1.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libEGL_mesa.so.0.0.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libGLESv2.so.2.1.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libGLdispatch.so.0.0.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libdrm.so.2.124.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libdrm_amdgpu.so.1.124.0 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libwayland-client.so.0.23.1 /var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libwayland-server.so.0.23.1 
+--- pgrep qemu-system-aarch64 ---
+PID=2737 cmdline=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 3 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-ffd1438e21c347148c32a0a6e1e1674f.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11 
+environ=SDL_VIDEODRIVER=wayland
+SDL_RENDER_DRIVER=opengles2
+SDL_FRAMEBUFFER_ACCELERATION=opengles2
+SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx/qemu-sdl-20261129-01/share/glvnd/egl_vendor.d/50_mesa.json
+MESA_SHADER_CACHE_DISABLE=true
+GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+XDG_RUNTIME_DIR=/run/osyx-wayland
+WAYLAND_DISPLAY=wayland-1
+maps_gpu=/var/lib/osyx/dualos/releases/20261129-native-04/qemu-modules/ui-sdl.so /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpixman-1.so.0.44.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL.so.1.1.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libGLESv2.so.2.1.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libGLdispatch.so.0.0.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm.so.2.124.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm_amdgpu.so.1.124.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-client.so.0.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-cursor.so.0.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-egl.so.1.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-server.so.0.23.1 
+PID=2741 cmdline=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 3 -m 3072 -display sdl,gl=off,window-close=off -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/stable-vars.fd -device virtio-gpu-pci,id=wingpu,bus=pcie.0,addr=0x2,disable-legacy=on,xres=1920,yres=1080,romfile= -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/stable-working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log -vnc 127.0.0.1:11 -full-screen 
+environ=SDL_VIDEODRIVER=wayland
+SDL_RENDER_DRIVER=opengles2
+SDL_FRAMEBUFFER_ACCELERATION=opengles2
+SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx/qemu-sdl-20261129-01/share/glvnd/egl_vendor.d/50_mesa.json
+MESA_SHADER_CACHE_DISABLE=true
+GBM_BACKENDS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm
+LIBGL_DRIVERS_PATH=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri
+XDG_RUNTIME_DIR=/run/osyx-wayland
+WAYLAND_DISPLAY=wayland-1
+maps_gpu=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpixman-1.so.0.44.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL.so.1.1.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libGLESv2.so.2.1.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libGLdispatch.so.0.0.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm.so.2.124.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm_amdgpu.so.1.124.0 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-client.so.0.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-cursor.so.0.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-egl.so.1.23.1 /var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-server.so.0.23.1 /var/lib/osyx/qemu-sdl-20261129-01/modules/ui-sdl.so 
+--- pgrep seatd ---
+PID=2714 cmdline=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/seatd -g osyx-ui -l error 
+environ=
+maps_gpu=
+QEMU_BIN=
+/var/lib/osyx/dualos/current/qemu-modules:
+total 120
+drwxrwxr-x 1 root root   482 Nov 29  2026 .
+drwxrwxr-x 1 root root   230 Jan  1  1970 ..
+lrwxrwxrwx 1 root root    56 Jan  1  1970 audio-alsa.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/audio-alsa.so
+lrwxrwxrwx 1 root root    55 Jan  1  1970 audio-oss.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/audio-oss.so
+lrwxrwxrwx 1 root root    58 Jan  1  1970 chardev-baum.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/chardev-baum.so
+lrwxrwxrwx 1 root root    71 Jan  1  1970 hw-display-virtio-gpu-pci.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu-pci.so
+lrwxrwxrwx 1 root root    67 Jan  1  1970 hw-display-virtio-gpu.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu.so
+lrwxrwxrwx 1 root root    67 Jan  1  1970 hw-display-virtio-vga.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-vga.so
+lrwxrwxrwx 1 root root    69 Jan  1  1970 hw-s390x-virtio-gpu-ccw.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-s390x-virtio-gpu-ccw.so
+lrwxrwxrwx 1 root root    58 Jan  1  1970 hw-uefi-vars.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-uefi-vars.so
+lrwxrwxrwx 1 root root    57 Jan  1  1970 hw-usb-host.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-host.so
+lrwxrwxrwx 1 root root    61 Jan  1  1970 hw-usb-redirect.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-redirect.so
+lrwxrwxrwx 1 root root    62 Jan  1  1970 hw-usb-smartcard.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-smartcard.so
+lrwxrwxrwx 1 root root    55 Jan  1  1970 ui-curses.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/ui-curses.so
+lrwxrwxrwx 1 root root    55 Jan  1  1970 ui-opengl.so -> /var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so
+-rwxrwxr-x 1 root root 67568 Nov 29  2026 ui-sdl.so
+
+/var/lib/osyx/qemu-sdl-20261129-01/modules:
+total 1020
+drwxrwxr-x 1 1000 1000    482 Nov 29  2026 .
+drwxrwxr-x 1 1000 1000     64 Nov 29  2026 ..
+-rw-r--r-- 1 1000 1000  67824 Aug 30  2026 audio-alsa.so
+-rw-r--r-- 1 1000 1000  67824 Aug 30  2026 audio-oss.so
+-rw-r--r-- 1 1000 1000  67680 Aug 30  2026 chardev-baum.so
+-rw-r--r-- 1 1000 1000  67520 Aug 30  2026 hw-display-virtio-gpu-pci.so
+-rw-r--r-- 1 1000 1000 133216 Aug 30  2026 hw-display-virtio-gpu.so
+-rw-r--r-- 1 1000 1000  67608 Aug 30  2026 hw-display-virtio-vga.so
+-rw-r--r-- 1 1000 1000  67520 Aug 30  2026 hw-s390x-virtio-gpu-ccw.so
+-rw-r--r-- 1 1000 1000  71328 Aug 30  2026 hw-uefi-vars.so
+-rw-r--r-- 1 1000 1000  67696 Aug 30  2026 hw-usb-host.so
+-rw-r--r-- 1 1000 1000  67680 Aug 30  2026 hw-usb-redirect.so
+-rw-r--r-- 1 1000 1000  67680 Aug 30  2026 hw-usb-smartcard.so
+-rw-r--r-- 1 1000 1000  67720 Aug 30  2026 ui-curses.so
+-rw-r--r-- 1 1000 1000  68224 Aug 30  2026 ui-opengl.so
+-rw-r--r-- 1 1000 1000  67752 Aug 30  2026 ui-sdl.so

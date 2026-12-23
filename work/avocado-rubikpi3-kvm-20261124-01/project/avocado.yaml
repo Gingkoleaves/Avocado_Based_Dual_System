@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=https://docs.peridio.com/schemas/avocado-config.json
+cli_requirement: "=1.2.0"
+
+default_target: "rubikpi3"
+
+# Add additional supported targets or use "*" for all targets
+supported_targets:
+  - rubikpi3
+
+##
+## Distribution
+##
+
+distro:
+  release: 2026
+  channel: edge
+
+##
+## Runtimes
+##
+
+runtimes:
+  dev:
+    extensions:
+      - avocado-ext-dev
+      - avocado-ext-sshd-dev
+      - avocado-bsp-{{ avocado.target.board }}
+      - app
+    packages:
+      avocado-runtime: "*"
+
+##
+## Extensions
+##
+
+extensions:
+  avocado-ext-dev:
+    source:
+      type: package
+      version: "*"
+
+  avocado-ext-sshd-dev:
+    source:
+      type: package
+      version: "*"
+
+  avocado-bsp-{{ avocado.target.board }}:
+    source:
+      type: package
+      version: "*"
+
+  # Generated default app extension
+  # Use or modify this to install dependencies and or include sdk compiled code
+  app:
+    types:
+      - sysext
+      - confext
+    version: "0.1.0"
+
+    packages:
+      qemu-system-aarch64: "*"
+
+##
+## Images
+##
+
+rootfs:
+  permissions: dev
+
+initramfs:
+  permissions: dev
+
+##
+## Permissions
+##
+
+# NOT FOR PRODUCTION: the `dev` profile sets an empty root password and is
+# referenced by rootfs/initramfs above. Define additional profiles with real
+# users, groups, and hashed passwords, then point rootfs/initramfs at them via
+# `permissions: <name>`.
+permissions:
+  dev:
+    users:
+      root:
+        password: ""
+
+##
+## SDK
+##
+
+sdk:
+  image: "docker.io/avocadolinux/sdk@sha256:d2afa0003b495a9ef5c1d324556ce6c0a44a5a5595ea564a2713ae4db30bbb46"
+
+  container_args: []
+
+  packages:
+    avocado-sdk-toolchain: "*"

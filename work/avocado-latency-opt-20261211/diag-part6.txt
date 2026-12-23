@@ -1,0 +1,140 @@
+﻿=== NRestarts ===
+ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+Id=osyx-dualos-driver.service
+ActiveState=active
+SubState=exited
+NRestarts=0
+
+Id=osyx-seatd.service
+ActiveState=active
+SubState=running
+NRestarts=0
+
+Id=osyx-native-display.service
+ActiveState=active
+SubState=running
+NRestarts=0
+
+Id=osyx-native-focus.service
+ActiveState=active
+SubState=running
+NRestarts=0
+
+Id=osyx-windows.service
+ActiveState=active
+SubState=running
+NRestarts=0
+
+Id=osyx-android.service
+ActiveState=active
+SubState=running
+NRestarts=0
+
+Id=osyx-android-adb.service
+ActiveState=active
+SubState=exited
+NRestarts=0
+
+Id=osyx-network-settings.service
+ActiveState=active
+SubState=running
+NRestarts=0
+=== QEMU LOGS ===
+==> /var/lib/osyx/guests/windows/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log <==
+
+==> /var/lib/osyx/guests/android/run/qemu-autostart-ffd1438e21c347148c32a0a6e1e1674f.log <==
+=== QEMU VIRGL/GL CAPS ===
+virtio-gpu-pci options:
+  acpi-index=<uint32>    -  (default: 0)
+  addr=<str>             - Slot and optional function number, example: 06.0 or 06 (default: -1)
+  aer=<bool>             - on/off (default: off)
+  any_layout=<bool>      - on/off (default: on)
+  ats=<bool>             - on/off (default: off)
+  blob=<bool>            - on/off (default: off)
+  busnr=<busnr>
+  disable-legacy=<OnOffAuto> - on/off/auto (default: auto)
+  disable-modern=<bool>  - on/off (default: off)
+  edid=<bool>            - on/off (default: on)
+  event_idx=<bool>       - on/off (default: on)
+  failover_pair_id=<str>
+  hostmem=<size>         -  (default: 0)
+  in_order=<bool>        - on/off (default: off)
+  indirect_desc=<bool>   - on/off (default: on)
+  ioeventfd=<bool>       - on/off (default: off)
+  iommu_platform=<bool>  - on/off (default: off)
+  max_hostmem=<size>     -  (default: 268435456)
+  max_outputs=<uint32>   -  (default: 1)
+  migrate-extra=<bool>   - on/off (default: on)
+  modern-pio-notify=<bool> - on/off (default: off)
+  multifunction=<bool>   - on/off (default: off)
+  notify_on_empty=<bool> - on/off (default: on)
+  packed=<bool>          - on/off (default: off)
+  page-per-vq=<bool>     - on/off (default: off)
+  queue_reset=<bool>     - on/off (default: on)
+  rombar=<int32>         -  (default: -1)
+  romfile=<str>
+  romsize=<uint32>       -  (default: 4294967295)
+  use-disabled-flag=<bool> - on/off (default: on)
+  use-started=<bool>     - on/off (default: on)
+  vectors=<uint32>       -  (default: 3)
+  virtio-backend=<child<virtio-gpu-device>>
+  virtio-pci-bus-master-bug-migration=<bool> - on/off (default: off)
+  x-ats-page-aligned=<bool> - on/off (default: on)
+  x-disable-legacy-check=<bool> - on/off (default: off)
+  x-disable-pcie=<bool>  - on/off (default: off)
+  x-ignore-backend-features=<bool> - on/off (default: off)
+  x-max-bounce-buffer-size=<size> - Maximum buffer size allocated for bounce buffers used for mapped access to indirect DMA memory (default: 4096)
+  x-pcie-ari-nextfn-1=<bool> - on/off (default: off)
+  x-pcie-deverr-init=<bool> - on/off (default: on)
+  x-pcie-err-unc-mask=<bool> - on/off (default: on)
+  x-pcie-ext-tag=<bool>  - on/off (default: on)
+  x-pcie-extcap-init=<bool> - on/off (default: on)
+  x-pcie-flr-init=<bool> - on/off (default: on)
+  x-pcie-lnkctl-init=<bool> - on/off (default: on)
+  x-pcie-lnksta-dllla=<bool> - on/off (default: on)
+  x-pcie-pm-init=<bool>  - on/off (default: on)
+  x-pcie-pm-no-soft-reset=<bool> - on/off (default: off)
+  x-scanout-vmstate-version=<uint8> -  (default: 2)
+  xres=<uint32>          -  (default: 1280)
+  yres=<uint32>          -  (default: 800)
+=== MEM / INPUT / FOCUS ===
+#!/usr/bin/env python3
+"""Wake the focused guest through virtual HID; never capture or route frame data."""
+import json
+from pathlib import Path
+import socket
+import struct
+
+GUESTS={'windows':(6442,'OSYX-Windows-ARM64','shift'),
+        'android':(6441,'OSYX-Android-ARM64','wake')}
+RUNTIME=Path('/run/osyx-wayland')
+
+def focus_target(event):
+    if event.get('change')!='focus':return None
+    return {1:'windows',2:'android'}.get((event.get('current') or {}).get('num'))
+
+def read_exact(sock,count):
+    result=bytearray()
+    while len(result)<count:
+        data=sock.recv(count-len(result))
+        if not data:raise EOFError('IPC closed')
+        result.extend(data)
+    return bytes(result)
+
+def read_packet(sock):
+    header=read_exact(sock,14)
+    if header[:6]!=b'i3-ipc':raise ValueError('Invalid IPC header')
+    size,kind=struct.unpack('<II',header[6:])
+    if size>1024*1024:raise ValueError('IPC packet too large')
+    return kind,json.loads(read_exact(sock,size))
+
+def wake_guest(port,expected_name,key):
+    with socket.create_connection(('127.0.0.1',port),timeout=2) as sock:
+        stream=sock.makefile('rwb',buffering=0)
+        try:
+            if 'QMP' not in json.loads(stream.readline(65536)):
+                raise ValueError('Invalid QMP greeting')
+            def request(command,arguments=None):
+                stream.write(json.dumps({'execute':command,'arguments':arguments or {}}).encode()+b'\n')
+                while True:
+                    line=stream.readline(65536)

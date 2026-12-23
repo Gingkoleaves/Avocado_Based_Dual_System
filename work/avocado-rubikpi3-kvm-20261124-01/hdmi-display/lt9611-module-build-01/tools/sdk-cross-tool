@@ -1,0 +1,18 @@
+#!/bin/sh
+# Host-side kernel build adapter: only the ARM64 compiler/binutils run in Docker.
+# No board devices, no networking, and the existing SDK volume is read-only.
+set -eu
+tool=${0##*/}
+case "$tool" in
+    aarch64-avocado-linux-gcc|aarch64-avocado-linux-ld|aarch64-avocado-linux-as|aarch64-avocado-linux-ar|aarch64-avocado-linux-nm|aarch64-avocado-linux-objcopy|aarch64-avocado-linux-objdump|aarch64-avocado-linux-readelf|aarch64-avocado-linux-strip) ;;
+    *) printf '%s\n' "Invoke through an aarch64-avocado-linux-* tool symlink" >&2; exit 2 ;;
+esac
+root=$(CDPATH= cd -- "$(dirname -- "$(readlink -f -- "$0")")/.." && pwd)
+case "$PWD/" in "$root/"*) cwd=$PWD ;; *) cwd=$root ;; esac
+exec docker run --rm -i --network none --user "$(id -u):$(id -g)" \
+    --mount type=volume,source=avo-9312bed5-5fd3-4dee-851f-190844f5989d,target=/opt/_avocado,readonly \
+    --mount "type=bind,source=$root,target=$root" \
+    --workdir "$cwd" --env "TMPDIR=$root/tmp" --entrypoint /bin/sh \
+    docker.io/avocadolinux/sdk@sha256:d2afa0003b495a9ef5c1d324556ce6c0a44a5a5595ea564a2713ae4db30bbb46 \
+    -c '. /opt/_avocado/rubikpi3/sdk/x86_64/environment-setup; tool=$1; shift; exec "$tool" "$@"' \
+    sh "$tool" "$@"

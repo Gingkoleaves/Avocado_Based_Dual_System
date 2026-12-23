@@ -1,0 +1,13 @@
+[Unit]
+Description=Load the verified LT9611 Port B driver
+After=avocado-extension.service
+RequiresMountsFor=/var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+Environment=HOME=/var/lib/osyx/hdmi-display/adb-home
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py driver
+TimeoutStartSec=45

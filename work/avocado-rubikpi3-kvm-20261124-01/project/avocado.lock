@@ -1,0 +1,231 @@
+{
+  "distro_release": "2026",
+  "targets": {
+    "rubikpi3": {
+      "extensions": {
+        "avocado-bsp-rubikpi3": {
+          "source": {
+            "package": "avocado-bsp-rubikpi3",
+            "type": "package",
+            "version": "0.1.2-r0"
+          }
+        },
+        "avocado-ext-dev": {
+          "source": {
+            "package": "avocado-ext-dev",
+            "type": "package",
+            "version": "0.2.0-r0"
+          }
+        },
+        "avocado-ext-sshd-dev": {
+          "source": {
+            "package": "avocado-ext-sshd-dev",
+            "type": "package",
+            "version": "0.1.0-r0"
+          }
+        }
+      },
+      "initramfs": {
+        "avocado-pkg-initramfs": {
+          "repo": "rubikpi3-target",
+          "version": "2026.79-r0.0.avocado_rubikpi3"
+        },
+        "packagegroup-avocado-initramfs-modules-6.18.52-03016-g143c1172c89b-dirty": {
+          "repo": "rubikpi3-target",
+          "version": "6.18.52-r0.0.avocado_rubikpi3"
+        }
+      },
+      "kernel-versions": {
+        "initramfs": "6.18.52-03016-g143c1172c89b-dirty",
+        "rootfs": "6.18.52-03016-g143c1172c89b-dirty",
+        "runtimes/dev": "6.18.52-03016-g143c1172c89b-dirty",
+        "runtimes/dev/extensions/app": "6.18.52-03016-g143c1172c89b-dirty",
+        "runtimes/dev/extensions/avocado-bsp-rubikpi3": "6.18.52-03016-g143c1172c89b-dirty",
+        "runtimes/dev/extensions/avocado-ext-dev": "6.18.52-03016-g143c1172c89b-dirty",
+        "runtimes/dev/extensions/avocado-ext-sshd-dev": "6.18.52-03016-g143c1172c89b-dirty"
+      },
+      "kernels": {
+        "6.18.52-03016-g143c1172c89b-dirty": {
+          "kernel-image-6.18.52-03016-g143c1172c89b-dirty": "6.18.52-r0.0.avocado_rubikpi3"
+        }
+      },
+      "repo-snapshot": {
+        "channel": "edge",
+        "created": "2026-11-18T23:03:06Z",
+        "release": "2026",
+        "repo_url": "https://repo.avocadolinux.org",
+        "snapshot": "221"
+      },
+      "rootfs": {
+        "avocado-pkg-rootfs": {
+          "repo": "rubikpi3-target",
+          "version": "2026.79-r0.0.avocado_rubikpi3"
+        },
+        "kernel-image-6.18.52-03016-g143c1172c89b-dirty": {
+          "repo": "rubikpi3-target",
+          "version": "6.18.52-r0.0.avocado_rubikpi3"
+        },
+        "packagegroup-avocado-rootfs-modules-6.18.52-03016-g143c1172c89b-dirty": {
+          "repo": "rubikpi3-target",
+          "version": "6.18.52-r0.0.avocado_rubikpi3"
+        }
+      },
+      "runtimes": {
+        "dev": {
+          "extensions": {
+            "app": {
+              "packages": {
+                "qemu-system-aarch64": {
+                  "repo": "rubikpi3-target",
+                  "version": "10.2.0-r0.4.armv8_2a"
+                }
+              }
+            },
+            "avocado-bsp-rubikpi3": {
+              "packages": {
+                "avocado-bls": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.3.armv8_2a"
+                },
+                "firmware-rubikpi3": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.1.avocado_rubikpi3"
+                },
+                "linux-firmware-qcom-qcm6490-adreno": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcm6490-audio": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcm6490-compute": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcm6490-ipa": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcm6490-qupv3fw": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcm6490-wifi": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "linux-firmware-qcom-qcs6490-thundercomm-rubikpi3-audio": {
+                  "repo": "rubikpi3-target",
+                  "version": "20260910-r0.0.noarch"
+                },
+                "rubikpi-bt-staticdev": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.1.armv8_2a"
+                },
+                "rubikpi-wifi": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.1.avocado_rubikpi3"
+                },
+                "rubikpi3-init-services-bt": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.2.avocado_rubikpi3"
+                },
+                "rubikpi3-init-services-wifi": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.2.avocado_rubikpi3"
+                },
+                "rubikpi3-thermal": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.1.0-r0.1.armv8_2a"
+                },
+                "systemd-rubikpi3-masks": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.1.avocado_rubikpi3"
+                },
+                "wireless-regdb-static": {
+                  "repo": "rubikpi3-target",
+                  "version": "2026.09.03-r0.0.noarch"
+                },
+                "wiringrp": {
+                  "repo": "rubikpi3-target",
+                  "version": "3.12-r0.1.armv8_2a"
+                },
+                "wiringrp-gpio": {
+                  "repo": "rubikpi3-target",
+                  "version": "3.12-r0.1.armv8_2a"
+                },
+                "wiringrp-python": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.3.armv8_2a"
+                },
+                "wpa-supplicant": {
+                  "repo": "rubikpi3-target",
+                  "version": "2.11-r0.4.armv8_2a"
+                }
+              }
+            },
+            "avocado-ext-dev": {
+              "packages": {
+                "avocado-hitl": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0-r0.0.avocado_rubikpi3"
+                },
+                "gptfdisk": {
+                  "repo": "rubikpi3-target",
+                  "version": "1.0.10-r0.1.armv8_2a"
+                },
+                "rsync": {
+                  "repo": "rubikpi3-target",
+                  "version": "3.4.1-r0.1.armv8_2a"
+                },
+                "util-linux-findmnt": {
+                  "repo": "rubikpi3-target",
+                  "version": "2.41.6-r0.0.armv8_2a"
+                },
+                "util-linux-lsblk": {
+                  "repo": "rubikpi3-target",
+                  "version": "2.41.6-r0.0.armv8_2a"
+                },
+                "util-linux-partx": {
+                  "repo": "rubikpi3-target",
+                  "version": "2.41.6-r0.0.armv8_2a"
+                },
+                "util-linux-sfdisk": {
+                  "repo": "rubikpi3-target",
+                  "version": "2.41.6-r0.0.armv8_2a"
+                }
+              }
+            },
+            "avocado-ext-sshd-dev": {
+              "packages": {
+                "openssh": {
+                  "repo": "rubikpi3-target",
+                  "version": "10.3p1-r0.1.armv8_2a"
+                }
+              }
+            }
+          },
+          "packages": {
+            "avocado-runtime": {
+              "repo": "rubikpi3-target",
+              "version": "2026.79-r0.0.avocado_rubikpi3"
+            }
+          }
+        }
+      },
+      "sdk": {
+        "x86_64": {
+          "avocado-sdk-bootstrap": "2026.79-r0.0.x86_64_avocadosdk",
+          "avocado-sdk-rubikpi3": "2026.79-r0.0.all_avocadosdk",
+          "avocado-sdk-toolchain": "2026.79-r0.4.x86_64_avocadosdk",
+          "nativesdk-avocado-hitl": "1.0-r0.25.x86_64_avocadosdk",
+          "nativesdk-openssh-scp": "10.3p1-r0.25.x86_64_avocadosdk",
+          "nativesdk-openssh-ssh": "10.3p1-r0.25.x86_64_avocadosdk",
+          "nativesdk-rsync": "3.4.1-r0.26.x86_64_avocadosdk"
+        }
+      }
+    }
+  },
+  "version": 8
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Lightweight dual-OS shared storage (HTTP Web UI + WebDAV on 127.0.0.1:8080 -> guest 10.0.2.2:8080)
+After=local-fs.target avocado-ensure-extensions.service
+RequiresMountsFor=/var/lib/osyx
+
+[Service]
+Type=simple
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/share/osyx_share_srv.py -b 127.0.0.1 -p 8080 -d /var/lib/osyx/shared
+Restart=on-failure
+RestartSec=2
+UMask=0002
+
+[Install]
+WantedBy=multi-user.target

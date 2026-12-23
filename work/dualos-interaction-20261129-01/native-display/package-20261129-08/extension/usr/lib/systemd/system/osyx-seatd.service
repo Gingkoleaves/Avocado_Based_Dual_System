@@ -1,0 +1,16 @@
+[Unit]
+Description=OSYX native display device broker
+Requires=osyx-dualos-driver.service
+After=osyx-dualos-driver.service
+RequiresMountsFor=/var/lib/osyx-native-ui /var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=exec
+ExecStartPre=/usr/bin/systemd-sysusers /var/lib/osyx/dualos/current/native-users.conf
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/seatd -g osyx-ui -l error
+ExecStartPost=/usr/bin/timeout 20 /bin/sh -c 'until [ -S /run/seatd.sock ]; do sleep 0.1; done'
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=30
+TimeoutStopSec=15

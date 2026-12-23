@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>双系统网络设置</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+    <div><h1>网络设置</h1><p>Android 与 Windows，共用一个连接</p></div>
+    <button id="logout" class="quiet" hidden>退出管理</button>
+  </header>
+  <main>
+    <aside id="demo-banner" class="notice" hidden>演示模式：只操作模拟网络，不会连接真实设备。测试热点密码为 demo-password。</aside>
+    <p id="message" role="status" aria-live="polite" hidden></p>
+    <section id="login-panel" class="login-panel" aria-labelledby="login-heading">
+      <h2 id="login-heading">进入网络管理</h2>
+      <p>输入设备管理员提供的管理口令。它不是 Wi-Fi 密码。</p>
+      <form id="login-form">
+        <label for="admin-token">管理口令</label>
+        <input id="admin-token" type="password" autocomplete="current-password" required maxlength="128">
+        <button type="submit">进入设置</button>
+      </form>
+      <p class="muted">仅在可信的本机客体中使用。管理口令不会保存在浏览器中。</p>
+    </section>
+    <div id="settings" hidden>
+      <aside class="shared-warning"><strong>切换 Wi-Fi 会影响两个系统</strong><p>这里管理板卡的共享无线连接，不是某一个客体的独立 Wi-Fi。切换期间，两边网络都会短暂中断。</p></aside>
+      <section class="connection" aria-labelledby="connection-heading">
+        <div class="section-heading"><h2 id="connection-heading">当前连接</h2><span id="wifi-state" class="state">读取中</span></div>
+        <p id="current-ssid" class="current-network">正在获取网络状态</p>
+        <dl class="details"><div><dt>信号强度</dt><dd id="wifi-signal">—</dd></div><div><dt>Wi-Fi 地址</dt><dd id="wifi-address">—</dd></div><div><dt>默认出口</dt><dd id="default-interface">—</dd></div><div><dt>已记住的热点</dt><dd id="remembered">—</dd></div></dl>
+        <p class="muted">取得 IP 地址不代表互联网或校园网认证已完成。</p>
+        <div class="actions"><button id="reconnect" class="secondary">重新连接</button><button id="disconnect" class="quiet">断开 Wi-Fi</button></div>
+        <p class="muted small">断开仅影响本次运行；已记住的热点仍会在设备启动时尝试连接。</p>
+        <div id="operation" class="operation" role="status" aria-live="polite" hidden></div>
+      </section>
+      <section aria-labelledby="nearby-heading">
+        <div class="section-heading"><div><h2 id="nearby-heading">附近的 Wi-Fi</h2><p class="muted">第一版支持 WPA2-Personal 普通密码热点。</p></div><button id="scan" class="secondary">扫描网络</button></div>
+        <div id="network-list" class="network-list"><p class="empty">点击“扫描网络”获取附近热点。</p></div>
+      </section>
+      <section id="connect-panel" class="connect-panel" aria-labelledby="connect-heading" hidden>
+        <h2 id="connect-heading">连接热点</h2>
+        <p id="selected-ssid" class="selected-network"></p>
+        <form id="connect-form">
+          <label for="wifi-password">Wi-Fi 密码</label>
+          <input id="wifi-password" type="password" autocomplete="off" minlength="8" maxlength="63" required aria-describedby="password-help">
+          <p id="password-help" class="muted small">8–63 个可打印 ASCII 字符。密码不会返回到页面或出现在日志中。</p>
+          <label class="check"><input id="remember" type="checkbox" checked><span>记住此热点，设备重启后自动尝试连接</span></label>
+          <label class="check"><input id="confirm-shared" type="checkbox" required><span>我确认这次切换会影响 Android 和 Windows 的共享网络</span></label>
+          <div class="actions"><button type="submit">连接此热点</button><button id="cancel-connect" type="button" class="quiet">取消</button></div>
+        </form>
+      </section>
+      <section class="ethernet" aria-labelledby="ethernet-heading">
+        <div class="section-heading"><h2 id="ethernet-heading">有线连接</h2><span id="ethernet-state" class="state">读取中</span></div>
+        <dl class="details"><div><dt>接口</dt><dd>eth0</dd></div><div><dt>IPv4 地址</dt><dd id="ethernet-address">—</dd></div></dl>
+        <p class="muted">此处只显示有线状态，不更改维护直连地址、网关或 DNS。网线连接正常不等于可访问互联网。</p>
+      </section>
+    </div>
+  </main>
+  <footer>网络由 Avocado 后台管理，无需进入宿主终端。此页面不支持 TJ-WIFI 企业认证。</footer>
+</body>
+</html>

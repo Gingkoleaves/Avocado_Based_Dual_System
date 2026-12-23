@@ -1,0 +1,133 @@
+{
+  "collected_at_host_time": "2026-12-11T20:25:00+08:00",
+  "board": {
+    "hostname": "avocado-rubikpi3",
+    "os": "Avocado OS 2026.79 (2026/next)",
+    "kernel": "6.18.52-03016-g143c1172c89b-dirty",
+    "kvm_mode": "VHE (IPA Size Limit 40 bits, GICv3)",
+    "dualos_release": "/var/lib/osyx/dualos/releases/20261129-native-04",
+    "boot_id_start": "ffd1438e-21c3-4714-8c32-a0a6e1e1674f",
+    "boot_id_end": "ffd1438e-21c3-4714-8c32-a0a6e1e1674f",
+    "dtb_zap_shader_status": "disabled",
+    "dmesg_adreno_zap": "Zap shader not enabled - using SECVID_TRUST_CNTL instead"
+  },
+  "memory": {
+    "total_mib": 7365,
+    "used_mib": 5585,
+    "free_mib": 97,
+    "buff_cache_mib": 1682,
+    "available_mib": 1390,
+    "zram_swap_total_mib": 1841,
+    "zram_swap_used_mib": 595,
+    "zram_orig_data_bytes": 532410368,
+    "zram_compr_data_bytes": 120087906
+  },
+  "cpu_and_thermals": {
+    "governor_all": "schedutil",
+    "available_governors": ["ondemand", "userspace", "performance", "schedutil"],
+    "cores": [
+      {"cpu": 0, "cap": 382, "min_khz": 300000, "max_khz": 1958400, "cur_khz": 1958400},
+      {"cpu": 1, "cap": 382, "min_khz": 300000, "max_khz": 1958400, "cur_khz": 1958400},
+      {"cpu": 2, "cap": 382, "min_khz": 300000, "max_khz": 1958400, "cur_khz": 1516800},
+      {"cpu": 3, "cap": 382, "min_khz": 300000, "max_khz": 1958400, "cur_khz": 940800},
+      {"cpu": 4, "cap": 889, "min_khz": 691200, "max_khz": 2400000, "cur_khz": 1651200},
+      {"cpu": 5, "cap": 889, "min_khz": 691200, "max_khz": 2400000, "cur_khz": 1651200},
+      {"cpu": 6, "cap": 889, "min_khz": 691200, "max_khz": 2400000, "cur_khz": 1651200},
+      {"cpu": 7, "cap": 1024, "min_khz": 806400, "max_khz": 2707200, "cur_khz": 1766400}
+    ],
+    "thermals_mc": {
+      "cpu0": 51900,
+      "cpu4": 51200,
+      "cpu7": 49600,
+      "gpuss0": 48300
+    }
+  },
+  "confexts_and_sysexts": {
+    "sysexts": ["00-app-0.1.0", "01-avocado-bsp-rubikpi3-0.1.2", "02-avocado-ext-sshd-dev-0.1.0", "03-avocado-ext-dev-0.2.0", "osyx-adreno-firmware", "osyx-dualos", "osyx-network-settings", "osyx-timezone", "osyx-wifi-crypto"],
+    "confexts": ["osyx-cpu-partition", "osyx-gpu-compositor", "osyx-qemu-gpu-present", "osyx-timezone", "osyx-wired-ip"]
+  },
+  "services_nrestarts_zero": true,
+  "render_and_display_pipeline": {
+    "sway": {
+      "pid": 2720,
+      "wlr_renderer": "gles2",
+      "drm_device": "/dev/dri/card0",
+      "output": "HDMI-A-1",
+      "make_model": "HJW HDMI TO USB",
+      "current_mode": "1920x1080@60Hz",
+      "max_render_time": 0,
+      "allow_tearing": false,
+      "mesa_libs": ["libEGL_mesa.so.0.0.0", "libgallium-25.0.7-2+deb13u1.so", "libdril_dri.so (msm_dri.so)", "/dev/dri/renderD128"],
+      "mesa_shader_cache_disable": true,
+      "drm_modifier": "0x500000000000001",
+      "journal_error": "00:00:01.140 [ERROR] [wlr] [backend/drm/drm.c:2145] Unable to clone DRM fd for client fd: Permission denied",
+      "active_workspace": "1 (Windows)"
+    },
+    "qemu_windows": {
+      "pid": 2741,
+      "qemu_version": "10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "smp": 3,
+      "mem_mib": 3072,
+      "memory_current_bytes": 4432277504,
+      "cpuset_allowed": "3,6-7",
+      "display_args": "-display sdl,gl=off,window-close=off -vnc 127.0.0.1:11 -full-screen",
+      "sdl_env": "SDL_VIDEODRIVER=wayland, SDL_RENDER_DRIVER=opengles2, SDL_FRAMEBUFFER_ACCELERATION=opengles2, MESA_SHADER_CACHE_DISABLE=true",
+      "gpu_device": "virtio-gpu-pci (no virgl/gl)",
+      "input_devices": ["usb-kbd on nec-usb-xhci", "usb-tablet on nec-usb-xhci (absolute)"],
+      "threads_total": 19,
+      "vcpu_invol_ctx_switches": {"vcpu0_2751": 25059, "vcpu1_2753": 23994, "vcpu2_2754": 12901, "main_2741": 35690},
+      "2s_delta_busy_cpu": {"tid_2741_main": {"cpu": 3, "du": 10, "dk": 1}, "tid_2751_vcpu0": {"cpu": 3, "du": 1, "dk": 0}}
+    },
+    "qemu_android": {
+      "pid": 2737,
+      "smp": 3,
+      "mem_mib": 2560,
+      "memory_current_bytes": 2477842432,
+      "cpuset_allowed": "2,4-5",
+      "display_args": "-display sdl,gl=off,window-close=off -full-screen",
+      "sdl_env": "SDL_VIDEODRIVER=wayland, SDL_RENDER_DRIVER=opengles2, SDL_FRAMEBUFFER_ACCELERATION=opengles2, MESA_SHADER_CACHE_DISABLE=true",
+      "gpu_device": "virtio-gpu-device (virtio-mmio, no virgl/gl)",
+      "input_devices": ["virtio-keyboard-device", "virtio-mouse-device (relative REL_X/REL_Y)"],
+      "threads_total": 14,
+      "vcpu_invol_ctx_switches": {"vcpu0_2752": 49843, "vcpu1_2755": 45848, "vcpu2_2756": 43187, "main_2737": 81774},
+      "thread_placement_snapshot": "main(2737) and vCPU0/1/2(2752,2755,2756) all simultaneously observed on psr=2 (LITTLE core, cap=382) while cpu4/5 idle",
+      "android_guest": {
+        "ro.hardware": "dragon_q6a",
+        "ro.hardware.egl": "angle",
+        "ro.hardware.vulkan": "pastel",
+        "ro.hardware.hwcomposer": "drm_gd",
+        "surfaceflinger_refresh": "75.00 Hz (VSYNC 13333627 ns)",
+        "surfaceflinger_app_duration_ns": 25667254,
+        "surfaceflinger_gpu_missed_frames": 168,
+        "mem_free_mib": 93
+      }
+    }
+  },
+  "input_hardware": {
+    "mouse": "PixArt USB Optical Mouse (093a:2510, usb-0000:01:00.0-1.1/input0, event3)",
+    "keyboard": "Logitech USB Keyboard (046d:c31c, usb-0000:01:00.0-1.2/input0, event4/5/6)",
+    "libinput_mouse_config": {"accel_speed": 0.0, "accel_profile": "adaptive", "send_events": "enabled"},
+    "host_irq_affinity": "All major interrupts (ufshcd=170171, xhci_hcd=42117, gpu-irq=11355, msm_mdss=599) execute exclusively on CPU0"
+  },
+  "hardware_baseline_for_bao": {
+    "ufs_controller": "1d84000.ufshc (KM8L9001JM-B624: sda=114.4G, sdb=20M, sdc=20M, sdd=32M, sde=2.5G, sdf=200M, sdg=1G, sdh=1G)",
+    "pcie0": "1c00000.pcie -> Gen2 x1 0000:01:00.0 Renesas xhci-pci-renesas [1912:0014], iommu group 12, MEM 0x60300000-0x63ffffff",
+    "pcie1_nvme": "1c08000.pcie -> dmesg: 'qcom-pcie 1c08000.pcie: Device not found' (no /dev/nvme* present; vdda/vddpe-3v3 dummy regulator warnings)",
+    "sdhci": "8804000.mmc -> mmc2 SDR104 SDIO Wi-Fi brcmfmac",
+    "usb_controllers": ["8c00000.usb (dwc3)", "a600000.usb (dwc3)"],
+    "display": "ae00000 mdss / ae01000 dpu (rev 0x70020000) -> ae94000 dsi -> i2c 9-0039 lt9611 (rev 0xe2) -> HDMI-A-1",
+    "gpu": "3d00000.gpu (adreno-635.0, GMU v3.1.6)",
+    "reserved_memory_key_regions": {
+      "hyp": "0x80000000+0x600000",
+      "xbl": "0x80700000+0x100000",
+      "smem": "0x80900000+0x200000",
+      "zap": "0x8b71a000+0x2000",
+      "gpu_microcode": "0x8b31a000+0x2000",
+      "tz_stat": "0xc0000000+0x100000",
+      "tags": "0xc0100000+0x1200000",
+      "qtee": "0xc1300000+0x500000",
+      "trusted_apps": "0xc1800000+0x1c00000",
+      "debug_vm": "0xd0600000+0x100000"
+    }
+  }
+}

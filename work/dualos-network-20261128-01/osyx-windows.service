@@ -1,0 +1,18 @@
+[Unit]
+Description=OSYX windows ARM64 KVM guest
+Requires=osyx-dualos-driver.service
+After=osyx-dualos-driver.service
+RequiresMountsFor=/var/lib/osyx/guests/windows
+PartOf=osyx-dualos.target
+StartLimitIntervalSec=120
+StartLimitBurst=3
+
+[Service]
+Type=exec
+Environment=QEMU_MODULE_DIR=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/qemu
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Windows-ARM64 -machine virt-6.2,gic-version=3,its=on,highmem=on,highmem-ecam=off,highmem-mmio=off,highmem-redists=off -accel kvm -cpu host -smp 1 -m 3072 -display none -netdev user,id=winwifi -device virtio-net-pci,id=winwifi0,netdev=winwifi,bus=pcie.0,addr=0x4,disable-legacy=on,mac=52:54:00:12:34:57,romfile= -serial none -monitor none -no-reboot -rtc base=utc -qmp tcp:127.0.0.1:6442,server=on,wait=off -drive if=pflash,format=raw,unit=0,readonly=on,file=/var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd -drive if=pflash,format=raw,unit=1,file=/var/lib/osyx/guests/windows/vars.fd -device ramfb -device nec-usb-xhci,id=usb,bus=pcie.0,addr=0x1,msi=off,msix=on,intrs=1 -device usb-kbd,bus=usb.0 -device usb-tablet,bus=usb.0 -drive if=none,id=installed,format=qcow2,cache=writeback,file=/var/lib/osyx/guests/windows/working.qcow2 -device virtio-blk-pci,disable-legacy=on,disable-modern=off,num-queues=1,queue-size=128,vectors=2,indirect_desc=off,event_idx=off,packed=off,discard=off,write-zeroes=off,drive=installed,bus=pcie.0,addr=0x3,bootindex=1,serial=C2_PCI302_26300 -D /var/lib/osyx/guests/windows/run/qemu-autostart-%b.log -vnc 127.0.0.1:11
+ExecStop=/usr/bin/env LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android /var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py stop-windows
+Restart=always
+RestartSec=5
+TimeoutStopSec=130
+KillSignal=SIGTERM

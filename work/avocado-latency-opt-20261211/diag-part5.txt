@@ -1,0 +1,758 @@
+=== START ===
+boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+=== MESA DRI LIBS & MAPS ===
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/dri:
+total 136
+drwxr-xr-x 1 root root     48 Jan  1 08:11 .
+drwxr-xr-x 1 root root   3562 Jan  1 08:11 ..
+-rw-r--r-- 1 root root 133304 Jan  1 08:00 libdril_dri.so
+lrwxrwxrwx 1 root root     14 Jan  1 08:11 msm_dri.so -> libdril_dri.so
+
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm:
+total 68
+drwxr-xr-x 1 root root    20 Jan  1 08:11 .
+drwxr-xr-x 1 root root  3562 Jan  1 08:11 ..
+-rw-r--r-- 1 root root 68560 Jan  1 08:00 dri_gbm.so
+PID 2720 all .so/.ko/.bin maps:
+/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1
+/var/lib/osyx-native-ui/20261129-01/core-lib/libatomic.so.1.2.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libblkid.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libbsd.so.0.12.2
+/var/lib/osyx-native-ui/20261129-01/core-lib/libbz2.so.1.0.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/libc.so.6
+/var/lib/osyx-native-ui/20261129-01/core-lib/libcap.so.2.75
+/var/lib/osyx-native-ui/20261129-01/core-lib/libelf-0.192.so
+/var/lib/osyx-native-ui/20261129-01/core-lib/libffi.so.8.1.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/libgcc_s.so.1
+/var/lib/osyx-native-ui/20261129-01/core-lib/libgio-2.0.so.0.8400.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/libglib-2.0.so.0.8400.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/libgmodule-2.0.so.0.8400.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/libgobject-2.0.so.0.8400.4
+/var/lib/osyx-native-ui/20261129-01/core-lib/liblzma.so.5.8.1
+/var/lib/osyx-native-ui/20261129-01/core-lib/libm.so.6
+/var/lib/osyx-native-ui/20261129-01/core-lib/libmd.so.0.1.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libmount.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libpcre2-8.so.0.14.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libpixman-1.so.0.44.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libpng16.so.16.48.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libselinux.so.1
+/var/lib/osyx-native-ui/20261129-01/core-lib/libstdc++.so.6.0.33
+/var/lib/osyx-native-ui/20261129-01/core-lib/libsystemd.so.0.40.0
+/var/lib/osyx-native-ui/20261129-01/core-lib/libtinfo.so.6.5
+/var/lib/osyx-native-ui/20261129-01/core-lib/libudev.so.1.7.10
+/var/lib/osyx-native-ui/20261129-01/core-lib/libz.so.1.3.1
+/var/lib/osyx-native-ui/20261129-01/core-lib/libzstd.so.1.5.7
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm/dri_gbm.so
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libEGL.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libGLESv2.so.2.1.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libGLdispatch.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libLLVM.so.19.1
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libX11-xcb.so.1.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libX11.so.6.4.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libXau.so.6.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libXdmcp.so.6.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libXext.so.6.4.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libXrender.so.1.3.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libdrm.so.2.124.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libdrm_amdgpu.so.1.124.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libedit.so.2.0.75
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libexpat.so.1.13.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libgallium-25.0.7-2+deb13u1.so
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libgbm.so.1.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libsensors.so.5.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libwayland-client.so.0.23.1
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libwayland-server.so.0.23.1
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-dri3.so.0.1.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-present.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-randr.so.0.1.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-shm.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-sync.so.1.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-xfixes.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxkbcommon.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxml2.so.2.9.14
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxshmfence.so.1.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libz3.so.4
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libbrotlicommon.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libbrotlidec.so.1.1.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libcairo.so.2.11804.4
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libdatrie.so.1.4.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libdisplay-info.so.0.2.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libevdev.so.2.3.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libfontconfig.so.1.12.1
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libfreetype.so.6.20.2
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libfribidi.so.0.4.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libgraphite2.so.3.2.1
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libgudev-1.0.so.0.3.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libharfbuzz.so.0.61020.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libinput.so.10.13.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libjson-c.so.5.4.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/liblcms2.so.2.0.16
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libliftoff.so.0.5.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libmtdev.so.1.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libpango-1.0.so.0.5600.3
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libpangocairo-1.0.so.0.5600.3
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libpangoft2-1.0.so.0.5600.3
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libseat.so.1
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libthai.so.0.3.1
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libvulkan.so.1.4.309
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libwacom.so.9.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libwlroots-0.18.so
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-composite.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-errors.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-ewmh.so.2.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-icccm.so.4.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-render-util.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-render.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-res.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/sway/lib/libxcb-xinput.so.0.1.0
+PID 2737 all .so/.ko/.bin maps:
+/var/lib/osyx/dualos/releases/20261129-native-04/qemu-modules/ui-sdl.so
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libaio.so.1t64.0.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libasound.so.2.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libatomic.so.1.2.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libblkid.so.1.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libbpf.so.1.5.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libbsd.so.0.12.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libc.so.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcap.so.2.75
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcapstone.so.5
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcrypto.so.3
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libdaxctl.so.1.1.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libelf-0.192.so
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libfdt.so.1.7.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libffi.so.8.1.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libfuse3.so.3.17.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgio-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libglib-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgmodule-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgmp.so.10.5.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgnutls.so.30.40.3
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgobject-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libhogweed.so.6.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libibverbs.so.1.14.56.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libidn2.so.0.4.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libjpeg.so.62.3.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libkmod.so.2.5.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/liblzma.so.5.8.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libm.so.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libmd.so.0.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libmount.so.1.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libndctl.so.6.4.21
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnettle.so.8.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnl-3.so.200.26.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnl-route-3.so.200.26.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnuma.so.1.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libp11-kit.so.0.4.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.14.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpixman-1.so.0.44.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpmem.so.1.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpng16.so.16.48.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/librdmacm.so.1.3.56.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libseccomp.so.2.6.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libselinux.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libslirp.so.0.4.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libsystemd.so.0.40.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libtinfo.so.6.5
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libudev.so.1.7.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libunistring.so.5.2.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/liburing.so.2.9
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libuuid.so.1.3.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libvdeplug.so.4.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libz.so.1.3.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libzstd.so.1.5.7
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL.so.1.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libFLAC.so.14.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libGLESv2.so.2.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libGLdispatch.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libLLVM.so.19.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libSDL2-2.0.so.0.3200.4
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libX11-xcb.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libX11.so.6.4.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXau.so.6.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXcursor.so.1.0.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXdmcp.so.6.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXext.so.6.4.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXfixes.so.3.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXi.so.6.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXrandr.so.2.2.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXrender.so.1.3.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXss.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libasyncns.so.0.3.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdbus-1.so.3.38.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdecor-0.so.0.200.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm.so.2.124.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm_amdgpu.so.1.124.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libedit.so.2.0.75
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libepoxy.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libexpat.so.1.13.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libgallium-25.0.7-2+deb13u1.so
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libgbm.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libmp3lame.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libmpg123.so.0.48.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libogg.so.0.8.5
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libopus.so.0.10.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libpulse.so.0.24.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libpulsecommon-17.0.so
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsamplerate.so.0.2.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsensors.so.5.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsndfile.so.1.0.37
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libvorbis.so.0.4.9
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libvorbisenc.so.2.0.12
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-client.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-cursor.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-egl.so.1.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-server.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-dri3.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-present.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-randr.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-shm.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-sync.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-xfixes.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb.so.1.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxkbcommon.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxml2.so.2.9.14
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxshmfence.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libz3.so.4
+/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-alsa.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-oss.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so
+PID 2741 all .so/.ko/.bin maps:
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libaio.so.1t64.0.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libasound.so.2.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libatomic.so.1.2.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libblkid.so.1.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libbpf.so.1.5.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libbsd.so.0.12.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libc.so.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcap.so.2.75
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcapstone.so.5
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libcrypto.so.3
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libdaxctl.so.1.1.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libelf-0.192.so
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libfdt.so.1.7.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libffi.so.8.1.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libfuse3.so.3.17.2
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgio-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libglib-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgmodule-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgmp.so.10.5.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgnutls.so.30.40.3
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libgobject-2.0.so.0.8400.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libhogweed.so.6.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libibverbs.so.1.14.56.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libidn2.so.0.4.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libjpeg.so.62.3.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libkmod.so.2.5.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/liblzma.so.5.8.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libm.so.6
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libmd.so.0.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libmount.so.1.1.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libndctl.so.6.4.21
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnettle.so.8.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnl-3.so.200.26.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnl-route-3.so.200.26.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libnuma.so.1.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libp11-kit.so.0.4.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.14.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpixman-1.so.0.44.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpmem.so.1.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libpng16.so.16.48.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/librdmacm.so.1.3.56.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libseccomp.so.2.6.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libselinux.so.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libslirp.so.0.4.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libsystemd.so.0.40.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.4
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libtinfo.so.6.5
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libudev.so.1.7.10
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libunistring.so.5.2.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/liburing.so.2.9
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libuuid.so.1.3.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libvdeplug.so.4.0.0
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libz.so.1.3.1
+/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/libzstd.so.1.5.7
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL.so.1.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libFLAC.so.14.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libGLESv2.so.2.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libGLdispatch.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libLLVM.so.19.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libSDL2-2.0.so.0.3200.4
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libX11-xcb.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libX11.so.6.4.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXau.so.6.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXcursor.so.1.0.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXdmcp.so.6.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXext.so.6.4.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXfixes.so.3.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXi.so.6.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXrandr.so.2.2.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXrender.so.1.3.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libXss.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libasyncns.so.0.3.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdbus-1.so.3.38.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdecor-0.so.0.200.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm.so.2.124.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libdrm_amdgpu.so.1.124.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libedit.so.2.0.75
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libepoxy.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libexpat.so.1.13.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libgallium-25.0.7-2+deb13u1.so
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libgbm.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libmp3lame.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libmpg123.so.0.48.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libogg.so.0.8.5
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libopus.so.0.10.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libpulse.so.0.24.3
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libpulsecommon-17.0.so
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsamplerate.so.0.2.2
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsensors.so.5.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libsndfile.so.1.0.37
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libvorbis.so.0.4.9
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libvorbisenc.so.2.0.12
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-client.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-cursor.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-egl.so.1.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libwayland-server.so.0.23.1
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-dri3.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-present.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-randr.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-shm.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-sync.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-xfixes.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb.so.1.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxkbcommon.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxml2.so.2.9.14
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxshmfence.so.1.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libz3.so.4
+/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-alsa.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-oss.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu-pci.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-sdl.so
+=== DRM STATE ===
+=== /sys/class/drm/card0-HDMI-A-1/status ===
+connected
+=== /sys/class/drm/card0-HDMI-A-1/enabled ===
+enabled
+=== /sys/kernel/debug/dri/0/name ===
+msm dev=ae01000.display-controller unique=ae01000.display-controller
+=== /sys/kernel/debug/dri/0/state ===
+plane[45]: plane-0
+	crtc=crtc-0
+	fb=78
+		allocated by = ld-linux-aarch6
+		refcount=2
+		format=XR24 little-endian (0x34325258)
+		modifier=0x500000000000001
+		size=1920x1080
+		layers:
+			size[0]=1920x1080
+			pitch[0]=7680
+			offset[0]=0
+			obj[0]:
+				name=0
+				refcount=6
+				start=0010f17c
+				size=10485760
+				imported=no
+	crtc-pos=1920x1080+0+0
+	src-pos=1920.000000x1080.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	stage=1
+	sspp[0]=sspp_8
+	multirect_mode[0]=none
+	multirect_index[0]=solo
+	src[0]=1920x1080+0+0
+	dst[0]=1920x1080+0+0
+plane[51]: plane-1
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	stage=0
+plane[57]: plane-2
+	crtc=(null)
+	fb=0
+	crtc-pos=512x512+99+99
+	src-pos=512.000000x512.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=1
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	stage=2
+plane[63]: plane-3
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	stage=0
+crtc[69]: crtc-0
+	enable=1
+	active=1
+	self_refresh_active=0
+	planes_changed=1
+	mode_changed=0
+	active_changed=0
+	connectors_changed=0
+	color_mgmt_changed=0
+	plane_mask=1
+	connector_mask=1
+	encoder_mask=1
+	mode: "1920x1080": 60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5
+	lm[0]=2
+	ctl[0]=0
+	lm[1]=3
+=== ADB CLEAN ENV ===
+List of devices attached
+127.0.0.1:6555         device product:lahaina model:Lahaina_for_arm64 device:lahaina transport_id:1
+
+--- adb shell: nproc; uptime; free -m ---
+3
+ 11:12:48 up 23 min,  0 users,  load average: 0.15, 0.16, 0.10
+		total        used        free      shared     buffers
+Mem:             2410        2317          93          96          14
+-/+ buffers/cache:           2302         107
+Swap:            1023           0        1023
+--- adb shell: getprop ro.hardware; getprop ro.hardware.gralloc; getprop ro.hardware.egl; getprop ro.hardware.vulkan; getprop ro.hardware.hwcomposer; getprop ro.sf.lcd_density; getprop ro.surface_flinger.vsync_event_phase_offset_ns; getprop debug.sf.latch_unsignaled ---
+dragon_q6a
+
+angle
+pastel
+drm_gd
+170
+
+1
+--- adb shell: ls -la /dev/dri /dev/input ---
+/dev/dri:
+total 0
+drwxr-xr-x  2 root root           80 1970-01-01 00:00 .
+drwxr-xr-x 21 root root         3380 1970-01-01 00:01 ..
+crw-rw-rw-  1 root graphics 226,   0 1970-01-01 00:00 card0
+crw-rw-rw-  1 root graphics 226, 128 1970-01-01 00:00 renderD128
+
+/dev/input:
+total 0
+drwxr-xr-x  2 root root      140 1970-01-01 00:00 .
+drwxr-xr-x 21 root root     3380 1970-01-01 00:01 ..
+crw-rw----  1 root input 13,  64 1970-01-01 00:00 event0
+crw-rw----  1 root input 13,  65 1970-01-01 00:00 event1
+crw-rw----  1 root input 13,  66 1970-01-01 00:00 event2
+crw-rw----  1 root input 13,  63 1970-01-01 00:00 mice
+crw-rw----  1 root input 13,  32 1970-01-01 00:00 mouse0
+--- adb shell: getevent -lp ---
+add device 1: /dev/input/event2
+  name:     "gpio-keys"
+  events:
+    KEY (0001): KEY_POWER            
+  input props:
+    <none>
+could not get driver version for /dev/input/mouse0, Inappropriate ioctl for device
+add device 2: /dev/input/event1
+  name:     "QEMU Virtio Mouse"
+  events:
+    KEY (0001): BTN_MOUSE             BTN_RIGHT             BTN_MIDDLE            BTN_SIDE             
+                BTN_EXTRA             BTN_TOUCH             BTN_WHEEL             BTN_GEAR_UP          
+    REL (0002): REL_X                 REL_Y                 REL_WHEEL            
+  input props:
+    <none>
+add device 3: /dev/input/event0
+  name:     "QEMU Virtio Keyboard"
+  events:
+    KEY (0001): KEY_ESC               KEY_1                 KEY_2                 KEY_3                
+                KEY_4                 KEY_5                 KEY_6                 KEY_7                
+                KEY_8                 KEY_9                 KEY_0                 KEY_MINUS            
+                KEY_EQUAL             KEY_BACKSPACE         KEY_TAB               KEY_Q                
+                KEY_W                 KEY_E                 KEY_R                 KEY_T                
+                KEY_Y                 KEY_U                 KEY_I                 KEY_O                
+                KEY_P                 KEY_LEFTBRACE         KEY_RIGHTBRACE        KEY_ENTER            
+                KEY_LEFTCTRL          KEY_A                 KEY_S                 KEY_D                
+                KEY_F                 KEY_G                 KEY_H                 KEY_J                
+                KEY_K                 KEY_L                 KEY_SEMICOLON         KEY_APOSTROPHE       
+                KEY_GRAVE             KEY_LEFTSHIFT         KEY_BACKSLASH         KEY_Z                
+                KEY_X                 KEY_C                 KEY_V                 KEY_B                
+                KEY_N                 KEY_M                 KEY_COMMA             KEY_DOT              
+                KEY_SLASH             KEY_RIGHTSHIFT        KEY_KPASTERISK        KEY_LEFTALT          
+                KEY_SPACE             KEY_CAPSLOCK          KEY_F1                KEY_F2               
+                KEY_F3                KEY_F4                KEY_F5                KEY_F6               
+                KEY_F7                KEY_F8                KEY_F9                KEY_F10              
+                KEY_NUMLOCK           KEY_SCROLLLOCK        KEY_KP7               KEY_KP8              
+                KEY_KP9               KEY_KPMINUS           KEY_KP4               KEY_KP5              
+                KEY_KP6               KEY_KPPLUS            KEY_KP1               KEY_KP2              
+                KEY_KP3               KEY_KP0               KEY_KPDOT             KEY_102ND            
+                KEY_F11               KEY_F12               KEY_RO                KEY_HIRAGANA         
+                KEY_HENKAN            KEY_KATAKANAHIRAGANA  KEY_MUHENKAN          KEY_KPENTER          
+                KEY_RIGHTCTRL         KEY_KPSLASH           KEY_SYSRQ             KEY_RIGHTALT         
+                KEY_LINEFEED          KEY_HOME              KEY_UP                KEY_PAGEUP           
+                KEY_LEFT              KEY_RIGHT             KEY_END               KEY_DOWN             
+                KEY_PAGEDOWN          KEY_INSERT            KEY_DELETE            KEY_MUTE             
+                KEY_VOLUMEDOWN        KEY_VOLUMEUP          KEY_POWER             KEY_KPEQUAL          
+                KEY_PAUSE             KEY_KPCOMMA           KEY_HANGEUL           KEY_HANJA            
+                KEY_YEN               KEY_LEFTMETA          KEY_RIGHTMETA         KEY_COMPOSE          
+                KEY_STOP              KEY_AGAIN             KEY_PROPS             KEY_UNDO             
+                KEY_FRONT             KEY_COPY              KEY_OPEN              KEY_PASTE            
+                KEY_FIND              KEY_CUT               KEY_HELP              KEY_MENU             
+                KEY_CALC              KEY_SLEEP             KEY_WAKEUP            KEY_MAIL             
+                KEY_BOOKMARKS         KEY_COMPUTER          KEY_BACK              KEY_FORWARD          
+                KEY_NEXTSONG          KEY_PLAYPAUSE         KEY_PREVIOUSSONG      KEY_STOPCD           
+                KEY_HOMEPAGE          KEY_REFRESH           KEY_F13               KEY_F14              
+                KEY_F15               KEY_F16               KEY_F17               KEY_F18              
+                KEY_F19               KEY_F20               KEY_F21               KEY_F22              
+                KEY_F23               KEY_F24               KEY_MEDIA            
+    LED (0011): LED_NUML              LED_CAPSL             LED_SCROLLL          
+  input props:
+    <none>
+could not get driver version for /dev/input/mice, Inappropriate ioctl for device
+--- adb shell: dumpsys SurfaceFlinger | head -n 180 ---
+Build configuration: [sf PRESENT_TIME_OFFSET=0 FORCE_HWC_FOR_RBG_TO_YUV=0 MAX_VIRT_DISPLAY_DIM=0 RUNNING_WITHOUT_SYNC_FRAMEWORK=0 NUM_FRAMEBUFFER_SURFACE_BUFFERS=2]
+
+Display identification data:
+Display 4632256312697818880 (HWC display 0): port=0 pnpId=RHT displayName="QEMU Monitor"
+
+Wide-Color information:
+Device has wide color built-in display: 0
+Device uses color management: 1
+DisplayColorSetting: Managed
+Display 4632256312697818880 color modes:
+    ColorMode::NATIVE (0)
+    Current color mode: ColorMode::NATIVE (0)
+
+Sync configuration: [using: EGL_KHR_fence_sync EGL_KHR_wait_sync]
+
+Scheduler:
++  Touch timer: off
++  Content detection: off LayerHistory{size=78, active=1}
+
+Frame Rate Overrides (backdoor): {}
+Frame Rate Overrides (GameManager): {}
+Frame Rate Overrides (setFrameRate): {}
+mScreenAcquired=1 mPrimaryHWVsyncEnabled=0 mHWVsyncAvailable=1
+ScreenOff: 0d00:00:00.205
+75.00 Hz: 0d00:22:56.421
+
+           app phase:      2000000 ns	         SF phase:      1000000 ns
+           app duration:  25667254 ns	         SF duration:  12333627 ns
+     early app phase:      2000000 ns	   early SF phase:      1000000 ns
+     early app duration:  25667254 ns	   early SF duration:  12333627 ns
+  GL early app phase:      2000000 ns	GL early SF phase:      1000000 ns
+  GL early app duration:  25667254 ns	GL early SF duration:  12333627 ns
+       HWC min duration:         0 ns
+      present offset:         0 ns	     VSYNC period:  13333627 ns
+
+(mode override by backdoor: no)
+
+app: state=Idle VSyncState={displayId=4632256312697818880, count=633}
+  pending events (count=0):
+  connections (count=16):
+    Connection{0xb4000079353726d0, VSyncRequest::None}
+    Connection{0xb400007935372cf0, VSyncRequest::None}
+    Connection{0xb400007935372a50, VSyncRequest::None}
+    Connection{0xb400007935371390, VSyncRequest::None}
+    Connection{0xb400007935371470, VSyncRequest::None}
+    Connection{0xb400007935373850, VSyncRequest::None}
+    Connection{0xb4000079353725f0, VSyncRequest::None}
+    Connection{0xb400007935374ff0, VSyncRequest::None}
+    Connection{0xb400007935371e10, VSyncRequest::None}
+    Connection{0xb400007935371a90, VSyncRequest::None}
+    Connection{0xb400007935371010, VSyncRequest::None}
+    Connection{0xb40000793537cd10, VSyncRequest::None}
+    Connection{0xb40000793537a070, VSyncRequest::None}
+    Connection{0xb400007935378d30, VSyncRequest::None}
+    Connection{0xb400007935379cf0, VSyncRequest::None}
+    Connection{0xb400007935383ed0, VSyncRequest::None}
+VsyncController:
+VsyncReactor in use
+Has 0 unfired fences
+mInternalIgnoreFences=0 mExternalIgnoreFences=0
+mMoreSamplesNeeded=0 mPeriodConfirmationInProgress=0
+mPeriodTransitioningTo=nullptr
+No Last HW vsync
+VSyncTracker:
+	mIdealPeriod=13.33
+	Refresh Rate Map:
+		For ideal period 13.33ms: period = 13.33ms, intercept = 0
+		For ideal period 16.67ms: period = 16.67ms, intercept = 0
+VsyncDispatch:
+	Timer:
+		DebugState: Waiting
+	mTimerSlack: 0.50ms mMinVsyncDistance: 3.00ms
+	mIntendedWakeupTime: 9223369916416.00ms from now
+	mLastTimerCallback: 47887.03ms ago mLastTimerSchedule: 47891.14ms ago
+	Callbacks:
+		sf:  
+			workDuration: 12.33ms readyDuration: 0.00ms earliestVsync: -49008.22ms relative to now
+			mLastDispatchTime: 47874.86ms ago
+		appSf:  
+			workDuration: 13.33ms readyDuration: 12.33ms earliestVsync: -1355508.62ms relative to now
+			mLastDispatchTime: 1355508.62ms ago
+		app:  
+			workDuration: 25.67ms readyDuration: 12.33ms earliestVsync: -49014.18ms relative to now
+			mLastDispatchTime: 49014.18ms ago
+mHWCVsyncPendingState=Disable mLastHWCVsyncState=Disable
+
+Static screen stats:
+  < 1 frames: 0.000 s (0.0%)
+  < 2 frames: 0.000 s (0.0%)
+  < 3 frames: 0.000 s (0.0%)
+  < 4 frames: 0.454 s (0.0%)
+  < 5 frames: 0.982 s (0.1%)
+  < 6 frames: 1.151 s (0.1%)
+  < 7 frames: 0.944 s (0.1%)
+  7+ frames: 1316.623 s (99.7%)
+
+Total missed frame count: 168
+HWC missed frame count: 0
+GPU missed frame count: 168
+
+Visible layers (count = 78)
+Composition layers
+* Layer 0xb400007a2544a460 (Wallpaper BBQ wrapper#72)
+      isSecure=false geomUsesSourceCrop=true geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (SCALE TRANSLATE)
+    0.9778  0.0000  -96.0000
+    0.0000  0.9776  -634.0000
+    0.0000  0.0000  1.0000
+
+      geomBufferSize=[0 0 2160 2400] geomContentCrop=[0 0 2160 2400] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb400007985388d60, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 2160.000000 2400.000000]       shadowRadius=0.000000 
+      blend=PREMULTIPLIED (2) alpha=1.000000 backgroundBlurRadius=0 composition type=DEVICE (2) 
+      buffer: slot=62 buffer=0xb4000079453726f0 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=false hasProtectedContent=false isColorspaceAgnostic=false dataspace=V0_SRGB (142671872) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a2537a650 (DefaultTaskDisplayArea#7)
+      isSecure=false geomUsesSourceCrop=false geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+      geomBufferSize=[0 0 -1 -1] geomContentCrop=[0 0 -1 -1] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb4000079853703a0, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 0.000000 0.000000]       shadowRadius=0.000000 
+      blend=INVALID (0) alpha=1.000000 backgroundBlurRadius=0 composition type=INVALID (0) 
+      buffer: slot=-1 buffer=0x0 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=UNKNOWN (0) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a253e69b0 (Task=1#43)
+      isSecure=false geomUsesSourceCrop=false geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+      geomBufferSize=[0 0 -1 -1] geomContentCrop=[0 0 -1 -1] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb400007985372f60, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 0.000000 0.000000]       shadowRadius=0.000000 
+      blend=INVALID (0) alpha=1.000000 backgroundBlurRadius=0 composition type=INVALID (0) 
+      buffer: slot=-1 buffer=0x0 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=UNKNOWN (0) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a25458830 (Task=68#75)
+      isSecure=false geomUsesSourceCrop=false geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+      geomBufferSize=[0 0 -1 -1] geomContentCrop=[0 0 -1 -1] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb40000798538cf00, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 0.000000 0.000000]       shadowRadius=0.000000 
+      blend=INVALID (0) alpha=1.000000 backgroundBlurRadius=0 composition type=INVALID (0) 
+      buffer: slot=-1 buffer=0x0 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=UNKNOWN (0) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a25466c00 (com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher#83)
+      isSecure=false geomUsesSourceCrop=true geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+      geomBufferSize=[0 0 1920 1080] geomContentCrop=[0 0 1920 1080] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb40000798538aca0, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 1920.000000 1080.000000]       shadowRadius=0.000000 
+      blend=PREMULTIPLIED (2) alpha=1.000000 backgroundBlurRadius=0 composition type=DEVICE (2) 
+      buffer: slot=61 buffer=0xb400007945376a70 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=false hasProtectedContent=false isColorspaceAgnostic=false dataspace=V0_SRGB (142671872) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a253f7b10 (Task=3#50)
+      isSecure=false geomUsesSourceCrop=false geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+      geomBufferSize=[0 0 -1 -1] geomContentCrop=[0 0 -1 -1] geomCrop=[0 0 -1 -1] geomBufferTransform=0 
+        Region transparentRegionHint (this=0xb4000079853799a0, count=1)
+    [  0,   0,   0,   0]
+      geomLayerBounds=[0.000000 0.000000 0.000000 0.000000]       shadowRadius=0.000000 
+      blend=INVALID (0) alpha=1.000000 backgroundBlurRadius=0 composition type=INVALID (0) 
+      buffer: slot=-1 buffer=0x0 
+      sideband stream=0x0 
+      color=[0.000000 0.000000 0.000000] 
+      isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=UNKNOWN (0) hdr metadata types=0 dimming enabled=true colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+* Layer 0xb400007a253fa8a0 (Task=4#51)
+      isSecure=false geomUsesSourceCrop=false geomBufferUsesDisplayInverseTransform=false geomLayerTransform (ROT_0) (IDENTITY)
+
+Failed to write while dumping service SurfaceFlinger: Broken pipe
+--- adb shell: top -b -n 1 | head -n 25 ---
+Tasks: 186 total,   1 running, 185 sleeping,   0 stopped,   0 zombie
+  Mem:  2468440K total,  2360072K used,   108368K free,    14732K buffers
+ Swap:  1048572K total,      512K used,  1048060K free,   740028K cached
+300%cpu   4%user   0%nice  12%sys 285%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2588 shell        20   0  12G 4.1M 3.3M R 19.2   0.1   0:00.00 top -b -n 1
+   96 logd         30  10  12G 6.4M 3.6M S  3.8   0.2   0:06.35 logd
+ 2589 shell        20   0  12G 3.9M 3.3M S  0.0   0.1   0:00.00 head -n 25
+ 2586 shell        20   0  12G 2.7M 2.2M S  0.0   0.1   0:00.00 sh -c top -b -n 1 | head -n 25
+ 2223 u0_a94       20   0  16G 102M  55M S  0.0   4.2   0:00.11 org.mozilla.firefox:crashhelper_disable_art_image_
+ 2187 u0_a94       20   0  19G 317M 162M S  0.0  13.1   0:04.09 org.mozilla.firefox
+ 2132 radio        20   0  15G  86M  39M S  0.0   3.5   0:00.11 com.qualcomm.qti.modemtestmode
+ 2116 u0_a134      20   0  15G  90M  42M S  0.0   3.7   0:00.10 com.qualcomm.qct.dlt
+ 2074 shell        20   0  15G  87M  39M S  0.0   3.6   0:00.08 com.android.shell
+ 2053 u0_a102      20   0  16G  95M  47M S  0.0   3.9   0:00.12 com.android.remoteprovisioner
+ 2034 u0_a30       20   0  15G  94M  45M S  0.0   3.8   0:00.13 com.android.providers.calendar
+ 2016 u0_a39       20   0  15G  87M  41M S  0.0   3.6   0:00.07 com.android.packageinstaller
+ 1995 u0_a60       20   0  15G  86M  39M S  0.0   3.5   0:00.06 com.android.onetimeinitializer
+ 1966 u0_a95       20   0  16G  98M  51M S  0.0   4.0   0:00.11 com.android.mms
+ 1950 u0_a33       20   0  15G  90M  42M S  0.0   3.7   0:00.05 com.android.managedprovisioning
+ 1933 u0_a81       20   0  15G  91M  43M S  0.0   3.7   0:00.05 com.android.inputmethod.latin
+ 1900 u0_a63       20   0  15G  90M  43M S  0.0   3.7   0:00.04 com.android.imsserviceentitlement
+ 1899 system       20   0  15G  89M  41M S  0.0   3.6   0:00.05 com.android.dynsystem:dynsystem
+ 1883 system       20   0  15G  85M  38M S  0.0   3.5   0:00.05 com.android.dynsystem
+ 1865 u0_a64       20   0  15G  92M  44M S  0.0   3.8   0:00.07 com.android.contacts
+=== MMC / NVME CHECK ===
+[    0.883334] platform 8804000.mmc: Adding to iommu group 6
+[    0.968957] qcom-pcie 1c08000.pcie: supply vdda not found, using dummy regulator
+[    0.969047] qcom-pcie 1c08000.pcie: supply vddpe-3v3 not found, using dummy regulator
+[    0.969182] qcom-pcie 1c08000.pcie: host bridge /soc@0/pcie@1c08000 ranges:
+[    0.969206] qcom-pcie 1c08000.pcie:       IO 0x0040200000..0x00402fffff -> 0x0000000000
+[    0.969219] qcom-pcie 1c08000.pcie:      MEM 0x0040300000..0x005fffffff -> 0x0040300000
+[    1.082257] qcom-pcie 1c08000.pcie: iATU: unroll T, 8 ob, 8 ib, align 4K, limit 1024G
+[    1.280213] qcom-pcie 1c00000.pcie: PCIe Gen.2 x1 link up
+[    1.520087] mmc2: SDHCI controller on 8804000.mmc [8804000.mmc] using ADMA 64-bit
+[    1.651035] mmc2: new UHS-I speed SDR104 SDIO card at address 0001
+[    2.068399] qcom-pcie 1c08000.pcie: Device not found
+[    2.079120] qcom-pcie 1c08000.pcie: PCI host bridge to bus 0001:00
+[   27.859485] brcmfmac mmc2:0001:1: Direct firmware load for brcm/brcmfmac43456-sdio.thundercomm,rubikpi3.bin failed with error -2
+=== END MARKERS ===
+boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f

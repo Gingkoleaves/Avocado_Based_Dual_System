@@ -1,0 +1,29 @@
+[Unit]
+Description=OSYX android ARM64 KVM guest
+Wants=osyx-android-adb.service
+Requires=osyx-dualos-driver.service osyx-native-display.service
+After=osyx-dualos-driver.service osyx-native-display.service
+RequiresMountsFor=/var/lib/osyx/guests/android
+PartOf=osyx-dualos.target
+StartLimitIntervalSec=120
+StartLimitBurst=3
+
+[Service]
+Type=exec
+EnvironmentFile=/run/osyx-wayland/guest.env
+Environment=QEMU_MODULE_DIR=/var/lib/osyx/dualos/current/qemu-modules
+ExecStart=/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/qemu-sdl-20261129-01/lib /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/bin/qemu-system-aarch64 -L /var/lib/osyx/guest-tools/debian-arm64-runtime/usr/share/qemu -name OSYX-Android-ARM64 -machine virt-6.2,gic-version=3 -accel kvm -cpu host -smp 1 -m 2560 -display sdl,gl=off,window-close=off -monitor none -no-reboot -global virtio-mmio.force-legacy=false -kernel /var/lib/osyx/dualos/current/android-kernel/Image -initrd /var/lib/osyx/guests/android/inputs/initramfs.cpio.gz -append "console=ttyAMA0 earlycon=pl011,0x9000000 rdinit=/init nokaslr panic=1 loglevel=7 initcall_blacklist=qcom_gh_platform_hooks_register androidboot.force_normal_boot=1 androidboot.hardware=dragon_q6a androidboot.fstab_suffix=default androidboot.console=ttyAMA0 androidboot.slot_suffix=_a androidboot.selinux=permissive enforcing=0 lsm=landlock,lockdown,yama,integrity,bpf,selinux androidboot.verifiedbootstate=orange androidboot.flash.locked=0 androidboot.memcg=1 cgroup.memory=nokmem,nosocket psi=1 androidboot.boot_devices=a000000.virtio_mmio" -chardev socket,id=serial0,host=127.0.0.1,port=6451,server=on,wait=off,logfile=/var/lib/osyx/guests/android/run/serial-autostart-%b.log,logappend=on -serial chardev:serial0 -qmp tcp:127.0.0.1:6441,server=on,wait=off -device virtio-gpu-device,bus=virtio-mmio-bus.7,xres=1920,yres=1080 -netdev user,id=net0,hostfwd=tcp:127.0.0.1:6555-:5555 -device virtio-net-device,netdev=net0,bus=virtio-mmio-bus.8 -object rng-random,id=rng0,filename=/dev/urandom -device virtio-rng-device,rng=rng0,bus=virtio-mmio-bus.9 -drive file=/var/lib/osyx/guests/android/stable-working.qcow2,format=qcow2,if=none,id=disk0,cache=writeback -device virtio-blk-device,drive=disk0,bus=virtio-mmio-bus.0,queue-size=128,num-queues=1 -D /var/lib/osyx/guests/android/run/qemu-autostart-%b.log -full-screen -device virtio-keyboard-device,bus=virtio-mmio-bus.10 -device virtio-mouse-device,bus=virtio-mmio-bus.11
+ExecStop=/usr/bin/env LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android /var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/boot.py stop-android
+Restart=always
+RestartSec=5
+TimeoutStopSec=130
+KillSignal=SIGTERM
+Environment=SDL_VIDEODRIVER=wayland
+Environment=SDL_RENDER_DRIVER=software
+Environment=SDL_FRAMEBUFFER_ACCELERATION=opengles2
+Environment=SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+Environment=XKB_CONFIG_ROOT=/var/lib/osyx/qemu-sdl-20261129-01/share/X11/xkb
+Environment=__EGL_VENDOR_LIBRARY_FILENAMES=/var/lib/osyx/qemu-sdl-20261129-01/share/glvnd/egl_vendor.d/50_mesa.json
+Environment=LIBGL_ALWAYS_SOFTWARE=1
+Environment=GALLIUM_DRIVER=llvmpipe
+Environment=MESA_SHADER_CACHE_DISABLE=true

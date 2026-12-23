@@ -1,0 +1,12 @@
+[Unit]
+Description=OSYX give the visible guest the big CPU cores
+Requires=osyx-native-display.service
+After=osyx-native-display.service osyx-windows.service osyx-android.service
+PartOf=osyx-dualos.target
+RequiresMountsFor=/var/lib/osyx
+[Service]
+Type=exec
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/latency-tune/cpu_focus.py
+Restart=always
+RestartSec=3

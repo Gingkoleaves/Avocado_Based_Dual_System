@@ -1,0 +1,303 @@
+
+===== CAT3_QEMU_EXE_AND_CAPS =====
+
+===== CAT4_SCHED_AFFINITY_VMSTAT_QMP =====
+--- top 25 CPU consumers ---
+--- vmstat 1 6 ---
+sh: vmstat: not found
+--- QMP queries (6441, 6442) ---
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'socket'
+
+===== CAT5_ANDROID_ADB_AND_INPUT =====
+I: Bus=0019 Vendor=0001 Product=0001 Version=0100
+N: Name="gpio-keys"
+P: Phys=gpio-keys/input0
+S: Sysfs=/devices/platform/gpio-keys/input/input0
+U: Uniq=
+H: Handlers=kbd event0 
+B: PROP=0
+B: EV=3
+B: KEY=8000000000000 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="pmic_pwrkey"
+P: Phys=pmic_pwrkey/input0
+S: Sysfs=/devices/platform/soc@0/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:pon@1300/c440000.spmi:pmic@0:pon@1300:pwrkey/input/input1
+U: Uniq=
+H: Handlers=kbd event1 
+B: PROP=0
+B: EV=3
+B: KEY=10000000000000 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="pmic_resin"
+P: Phys=pmic_resin/input0
+S: Sysfs=/devices/platform/soc@0/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:pon@1300/c440000.spmi:pmic@0:pon@1300:resin/input/input2
+U: Uniq=
+H: Handlers=kbd event2 
+B: PROP=0
+B: EV=3
+B: KEY=4000000000000 0
+
+I: Bus=0003 Vendor=093a Product=2510 Version=0111
+N: Name="PixA琀 USB Optical Mouse"
+P: Phys=usb-0000:01:00.0-1.1/input0
+S: Sysfs=/devices/platform/soc@0/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.1/1-1.1:1.0/0003:093A:2510.0001/input/input3
+U: Uniq=
+H: Handlers=event3 
+B: PROP=0
+B: EV=17
+B: KEY=70000 0 0 0 0
+B: REL=903
+B: MSC=10
+
+I: Bus=0003 Vendor=046d Product=c31c Version=0110
+N: Name="Logitech USB Keyboard"
+P: Phys=usb-0000:01:00.0-1.2/input0
+S: Sysfs=/devices/platform/soc@0/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.0/0003:046D:C31C.0002/input/input4
+U: Uniq=
+H: Handlers=sysrq kbd leds event4 
+B: PROP=0
+B: EV=120013
+B: KEY=1000000000007 ff9f207ac14057ff febeffdfffefffff fffffffffffffffe
+B: MSC=10
+B: LED=1f
+
+I: Bus=0003 Vendor=046d Product=c31c Version=0110
+N: Name="Logitech USB Keyboard Consumer Control"
+P: Phys=usb-0000:01:00.0-1.2/input1
+S: Sysfs=/devices/platform/soc@0/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C31C.0003/input/input5
+U: Uniq=
+H: Handlers=kbd event5 
+B: PROP=0
+B: EV=1b
+B: KEY=2010000 397ad8011001 e000000000000 0
+B: ABS=100000000
+B: MSC=10
+
+I: Bus=0003 Vendor=046d Product=c31c Version=0110
+N: Name="Logitech USB Keyboard System Control"
+P: Phys=usb-0000:01:00.0-1.2/input1
+S: Sysfs=/devices/platform/soc@0/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C31C.0003/input/input6
+U: Uniq=
+H: Handlers=kbd event6 
+B: PROP=0
+B: EV=13
+B: KEY=c000 10000000000000 0
+B: MSC=10
+
+ADB=
+adb_missing
+
+===== CAT6_HARDWARE_BASELINE =====
+NAME      SIZE TYPE FSTYPE LABEL PARTLABEL       MOUNTPOINT                                         MODEL
+loop0     3.7M loop erofs                        /run/avocado/extensions/avocado-ext-dev-0.2.0      
+loop1     2.4M loop erofs                        /run/avocado/extensions/avocado-ext-sshd-dev-0.1.0 
+loop2   105.2M loop erofs                        /run/avocado/extensions/avocado-bsp-rubikpi3-0.1.2 
+loop3       4K loop erofs                        /run/avocado/extensions/app-0.1.0                  
+sda     114.4G disk                                                                                 KM8L9001JM-B624 
+|-sda1    600M part vfat         efi                                                                
+|-sda2     30M part              persist                                                            
+|-sda3     10G part erofs        system_a        /                                                  
+|-sda4     10G part              system_b                                                           
+`-sda5   93.7G part btrfs        avocado         /var                                               
+sdb        20M disk                                                                                 KM8L9001JM-B624 
+|-sdb1    3.5M part              xbl_a                                                              
+|-sdb2    512K part              xbl_config_a                                                       
+|-sdb3    3.5M part              xbl_b                                                              
+`-sdb4    512K part              xbl_config_b                                                       
+sdc        20M disk                                                                                 KM8L9001JM-B624 
+|-sdc1    3.5M part              xbl_a                                                              
+|-sdc2    512K part              xbl_config_a                                                       
+|-sdc3    3.5M part              xbl_b                                                              
+`-sdc4    512K part              xbl_config_b                                                       
+sdd        32M disk                                                                                 KM8L9001JM-B624 
+|-sdd1    104K part              ALIGN_TO_128K_1                                                    
+|-sdd2    128K part              cdt                                                                
+|-sdd3      1M part              usb_fw                                                             
+|-sdd4      1M part              ddr_a                                                              
+`-sdd5      1M part              ddr_b                                                              
+sde       2.5G disk                                                                                 KM8L9001JM-B624 
+|-sde1    512K part              aop_a                                                              
+|-sde2     64M part vfat         dtb_a                                                              
+|-sde3    256K part              apdp_a                                                             
+|-sde4      2M part              xbl_ramdump_a                                                      
+|-sde5      5M part              uefi_a                                                             
+|-sde6      4M part              tz_a                                                               
+|-sde7      8M part              hyp_a                                                              
+|-sde8      4M part              mdtpsecapp_a                                                       
+|-sde9     32M part              mdtp_a                                                             
+|-sde10   128K part              devcfg_a                                                           
+|-sde11    80K part              qupfw_a                                                            
+|-sde12     2M part              uefisecapp_a                                                       
+|-sde13     2M part              imagefv_a                                                          
+|-sde14   128K part              shrm_a                                                             
+|-sde15    32K part              multiimgoem_a                                                      
+|-sde16     1M part              cpucp_a                                                            
+|-sde17   256K part              qweslicstore_a                                                     
+|-sde18   512K part              aop_b                                                              
+|-sde19   256K part              apdp_b                                                             
+|-sde20    64M part              dtb_b                                                              
+|-sde21     2M part              xbl_ramdump_b                                                      
+|-sde22     5M part              uefi_b                                                             
+|-sde23     4M part              tz_b                                                               
+|-sde24     8M part              hyp_b                                                              
+|-sde25     4M part              mdtpsecapp_b                                                       
+|-sde26    32M part              mdtp_b                                                             
+|-sde27   128K part              devcfg_b                                                           
+|-sde28    80K part              qupfw_b                                                            
+|-sde29     2M part              uefisecapp_b                                                       
+|-sde30     2M part              imagefv_b                                                          
+|-sde31   128K part              shrm_b                                                             
+|-sde32    32K part              multiimgoem_b                                                      
+|-sde33     1M part              cpucp_b                                                            
+|-sde34   256K part              qweslicstore_b                                                     
+|-sde35     4K part              SYSFW_VERSION                                                      
+|-sde36     4K part              recoveryinfo                                                       
+|-sde37     4K part              devinfo                                                            
+|-sde38    16M part              questdatafv                                                        
+|-sde39    30M part              qmcs                                                               
+|-sde40     1M part              dip                                                                
+|-sde41  32.6M part              splash                                                             
+|-sde42     4K part              limits                                                             
+|-sde43     4K part              limits-cdsp                                                        
+|-sde44     1M part              toolsfv                                                            
+|-sde45     8M part              logfs                                                              
+|-sde46    40M part              quantumsdk                                                         
+|-sde47   512M part              logdump                                                            
+|-sde48    28K part              secdata                                                            
+|-sde49   512K part              quantumfv                                                          
+|-sde50     1M part              catecontentfv                                                      
+`-sde51  32.6M part              vm-data                                                            
+sdf       200M disk                                                                                 KM8L9001JM-B624 
+|-sdf1      3M part              modemst1                                                           
+|-sdf2      3M part              modemst2                                                           
+|-sdf3      3M part              fsg                                                                
+`-sdf4    128K part              fsc                                                                
+sdg         1G disk                                                                                 KM8L9001JM-B624 
+|-sdg1      8M part ext4         rubikpi_con                                                        
+|-sdg2    200M part ext4         devcfg_full                                                        
+`-sdg3     68M part ext4         dtb_con                                                            
+sdh         1G disk                                                                                 KM8L9001JM-B624 
+zram0     1.8G disk swap   zram0                 [SWAP]                                             
+--- PCIe / IOMMU ---
+00:00.0 Class 0604: 17cb:010b pcieport
+01:00.0 Class 0c03: 1912:0014 xhci-pci-renesas
+00:00.0 Class 0604: 17cb:010b pcieport
+--- /proc/iomem (top/pcie/ufs/gpu/dpu/memory) ---
+009c0000-009c1fff : 9c0000.geniqup geniqup@9c0000
+00ac0000-00ac1fff : ac0000.geniqup geniqup@ac0000
+01c00000-01c02fff : 1c00000.pcie parf
+01c03000-01c03fff : 1c00000.pcie mhi
+01c08000-01c0afff : 1c08000.pcie parf
+01d84000-01d86fff : 1d84000.ufshc ufshc@1d84000
+08c00000-08c07fff : usb@8c00000
+  08c00000-08c07fff : xhci-hcd.0.auto usb@8c00000
+08c0c100-08cf8800 : 8c00000.usb usb@8c00000
+0a60c100-0a6f8800 : a600000.usb usb@a600000
+0ae00000-0ae00fff : ae00000.display-subsystem mdss
+17a00000-17a0ffff : GICD
+17a60000-17b5ffff : GICR
+40000000-40000f1c : 1c08000.pcie dbi
+40000f20-40000fc7 : 1c08000.pcie elbi
+40001000-40001fff : 1c08000.pcie atu
+40100000-401fffff : 1c08000.pcie config
+40300000-5fffffff : pcie@1c08000
+60000000-60000f1c : 1c00000.pcie dbi
+60000f20-60000fc7 : 1c00000.pcie elbi
+60001000-60001fff : 1c00000.pcie atu
+60100000-601fffff : 1c00000.pcie config
+60300000-63ffffff : pcie@1c00000
+  60300000-603fffff : PCI Bus 0000:01
+80880000-80883fff : System RAM
+808d4000-808fefff : System RAM
+83600000-842fffff : System RAM
+9ae00000-9cf5ffff : System RAM
+9cf72000-9cf98fff : System RAM
+9cf9e000-9cfa2fff : System RAM
+9cfc5000-9cff7fff : System RAM
+9d000000-9e2cdfff : System RAM
+9e2ed000-9e2fffff : System RAM
+9e800000-9e84afff : System RAM
+9e854000-9e883fff : System RAM
+9e89d000-9ed56fff : System RAM
+9edcf000-a00cffff : System RAM
+a00d9000-b96fffff : System RAM
+c3400000-d05fffff : System RAM
+d0700000-dfffffff : System RAM
+e0f00000-e0ffffff : System RAM
+e3400000-27fffffff : System RAM
+--- /proc/interrupts (top 50 non-zero) ---
+           CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       
+  9:          0          0          0          0          0          0          0          0    GICv3  25 Level     vgic
+ 11:          0          0          0          0          0          0          0          0    GICv3  30 Level     kvm guest ptimer
+ 12:          1          0      14904      31150       7419       7995      19766      23431    GICv3  27 Level     kvm guest vtimer
+ 13:      94664     117819     173010     120829      21359      17444      35676      74542    GICv3  26 Level     arch_timer
+ 14:        167          0          0          0          0          0          0          0    GICv3 261 Level     ipcc_0
+ 15:     185930          0          0          0          0          0          0          0    GICv3  37 Level     18200000.rsc
+ 16:        167          0          0          0          0          0          0          0     ipcc   0 Edge      aoss-qmp
+ 17:          0          0          0          0          0          0          0          0     ipcc 196610 Edge      smp2p-adsp
+ 18:          0          0          0          0          0          0          0          0     ipcc 393218 Edge      smp2p-cdsp
+ 19:          0          0          0          0          0          0          0          0     ipcc 131074 Edge      smp2p-mpss
+ 20:          0          0          0          0          0          0          0          0     ipcc 1572866 Edge      smp2p-wpss
+ 21:          0          0          0          0          0          0          0          0    GICv3  97 Level     arm-smmu global fault
+ 22:          0          0          0          0          0          0          0          0    GICv3 128 Level     arm-smmu-context-fault
+ 23:          0          0          0          0          0          0          0          0    GICv3 129 Level     arm-smmu-context-fault
+ 24:          0          0          0          0          0          0          0          0    GICv3 130 Level     arm-smmu-context-fault
+ 25:          0          0          0          0          0          0          0          0    GICv3 131 Level     arm-smmu-context-fault
+ 26:          0          0          0          0          0          0          0          0    GICv3 132 Level     arm-smmu-context-fault
+ 27:          0          0          0          0          0          0          0          0    GICv3 133 Level     arm-smmu-context-fault
+ 28:          0          0          0          0          0          0          0          0    GICv3 134 Level     arm-smmu-context-fault
+ 29:          0          0          0          0          0          0          0          0    GICv3 135 Level     arm-smmu-context-fault
+ 30:          0          0          0          0          0          0          0          0    GICv3 136 Level     arm-smmu-context-fault
+ 31:          0          0          0          0          0          0          0          0    GICv3 137 Level     arm-smmu-context-fault
+ 32:          0          0          0          0          0          0          0          0    GICv3 138 Level     arm-smmu-context-fault
+ 33:          0          0          0          0          0          0          0          0    GICv3 139 Level     arm-smmu-context-fault
+ 34:          0          0          0          0          0          0          0          0    GICv3 140 Level     arm-smmu-context-fault
+ 35:          0          0          0          0          0          0          0          0    GICv3 141 Level     arm-smmu-context-fault
+103:          0          0          0          0          0          0          0          0 pmic_arb 136118444 Edge      max-min
+104:          0          0          0          0          0          0          0          0 pmic_arb 136126636 Edge      critical
+105:          0          0          0          0          0          0          0          0 pmic_arb 38207626 Edge      max-min
+106:          0          0          0          0          0          0          0          0 pmic_arb 38215818 Edge      critical
+107:         15          0          0          0          0          0          0          0    GICv3 538 Level     c263000.thermal-sensor
+108:          0          0          0          0          0          0          0          0    GICv3 540 Level     c263000.thermal-sensor
+109:          0          0          0          0          0          0          0          0    GICv3 539 Level     c265000.thermal-sensor
+110:          0          0          0          0          0          0          0          0    GICv3 541 Level     c265000.thermal-sensor
+112:      29074      30264     112491      58140       3864       2523       5572      17054    GICv3  38 Level     arch_mem_timer
+113:          0          0          0          0          0          0          0          1    GICv3  23 Level     arm-pmu
+115:          0          0          0          0          0          0          0          0    GICv3 304 Level     bam_dma
+116:          0          0          0          0          0          0          0          0    GICv3 634 Level     984000.i2c
+117:          0          0          0          0          0          0          0          0    GICv3 635 Level     qcom_geni_serial_uart1
+118:       1075          0          0          0          0          0          0          0    GICv3 638 Level     qcom_geni_serial_uart0
+135:          0          0          0          0          0          0          0          0    GICv3 640 Level     qcom_geni_serial_uart2
+136:          0          0          0          0          0          0          0          0  msmgpio  31 Edge      99c000.serial:wakeup
+137:      10722          0          0          0          0          0          0          0    GICv3 386 Level     a84000.i2c
+138:     170117          0          0          0          0          0          0          0    GICv3 297 Level     ufshcd
+139:      21615          0          0          0          0          0          0          0    GICv3 239 Level     mmc2
+140:          2          0          0          0          0          0          0          0    GICv3 255 Level     8804000.mmc
+141:          0          0          0          0          0          0          0          0 spmi-gpio   5 Edge      Volume Up
+142:          0          0          0          0          0          0          0          0    GICv3 181 Level     PCIe PME, aerdrv, PCIe bwctrl
+143:          0          0          0          0          0          0          0          0    GICv3 466 Level     PCIe PME, aerdrv, PCIe bwctrl
+144:          0          0          0          0          0          0          0          0    GICv3  62 Level     dcvsh-irq-0
+145:          0          0          0          0          0          0          0          0    GICv3  63 Level     dcvsh-irq-4
+146:          0          0          0          0          0          0          0          0      PDC   6 Edge      q6v5 wdog
+147:          0          0          0          0          0          0          0          0 smp2p-adsp   0 Edge      q6v5 fatal
+148:          0          0          0          0          0          0          0          0 smp2p-adsp   1 Edge      q6v5 ready
+149:          0          0          0          0          0          0          0          0 smp2p-adsp   2 Edge      q6v5 handover
+150:          0          0          0          0          0          0          0          0 smp2p-adsp   3 Edge      q6v5 stop
+151:          0          0          0          0          0          0          0          0 smp2p-adsp   7 Edge      q6v5 shutdown-ack
+152:          0          0          0          0          0          0          0          0    GICv3 610 Edge      q6v5 wdog
+153:          0          0          0          0          0          0          0          0 smp2p-cdsp   0 Edge      q6v5 fatal
+
+===== END_MARKERS =====
+boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+osyx-dualos-driver NRestarts=0 ActiveState=active SubState=exited
+osyx-seatd NRestarts=0 ActiveState=active SubState=running
+osyx-native-display NRestarts=0 ActiveState=active SubState=running
+osyx-native-focus NRestarts=0 ActiveState=active SubState=running
+osyx-windows NRestarts=0 ActiveState=active SubState=running
+osyx-android NRestarts=0 ActiveState=active SubState=running
+osyx-android-adb NRestarts=0 ActiveState=active SubState=exited
+osyx-network-settings NRestarts=0 ActiveState=active SubState=running

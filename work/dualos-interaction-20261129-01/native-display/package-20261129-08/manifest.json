@@ -1,0 +1,42 @@
+{
+  "files": {
+    "extension/usr/lib/extension-release.d/extension-release.osyx-dualos": "64076bd01a2a2867bc7ef2749a4c741b16088f10b28d3f416c987ef3376c4f3f",
+    "extension/usr/lib/modprobe.d/90-osyx-dualos.conf": "a575d918b2d4f7434b76484c2c47d29bc981fb7169e77fdc9948c9a7b72175a2",
+    "extension/usr/lib/systemd/system/osyx-android-adb.service": "6ec86313b73f988dc30b02a2b18ee7ea346aae1442892e0764657b1bf5a9edb9",
+    "extension/usr/lib/systemd/system/osyx-android.service": "3bafac9607d9875e4c0972c9f9b639de5ab1ea36f87dffcb8e86da779363aa72",
+    "extension/usr/lib/systemd/system/osyx-dualos-driver.service": "8af8d3a65aa4aff5eae09d0b29a6acb3c20d02cb8e8ebf78e72ff5e411e12a51",
+    "extension/usr/lib/systemd/system/osyx-dualos.target": "fa022417aa93094cc4523ff829834228630e574748cba65aced543423671c97f",
+    "extension/usr/lib/systemd/system/osyx-native-display.service": "827a1e68fd17b3f2d6a8d752a1cad51e1323825449e2fb5cffddd4ee765ad12e",
+    "extension/usr/lib/systemd/system/osyx-native-focus.service": "3016e95cb6c030d1e7c77782d0321d457a8a726d620276f59de7adbba940f3b6",
+    "extension/usr/lib/systemd/system/osyx-seatd.service": "67dd105d0495463df0a252d52170fc7ed554a2135d10766bffe5909568b4afbc",
+    "extension/usr/lib/systemd/system/osyx-windows.service": "3b9dc905580f232b75883c67b7158ae425317a1034967c308cc5c8b35c78f54b",
+    "release/android-kernel/Image": "8ca83d60d3b85623bf78a6bd03a717ef45388c469f690c29e36d0b215144b79a",
+    "release/android-kernel/receipt.json": "c9e2cd16fbe454e53867be2ce40579c054f790186b85888e37d4f8fbf3205c72",
+    "release/boot.py": "a550b4912528613aac5e3fdf26fa376c7be6b4a36cfb1113aa8ac7379f30ff4f",
+    "release/driver.json": "5379f7d916ce0ad73c984980c44436bd70f02586899a1f7bffb248824171f6f1",
+    "release/lontium-lt9611.ko": "ca272bb858a6fe014909102420f81b346fa53a1cae207d8cd55d1532166ef307",
+    "release/native-users.conf": "a416a6379413a1178b40e7c610404f2b31cedc8100d90d9e28adea8d7725ad7a",
+    "release/native_focus.py": "c35faa4a645fbac849d6a8cf3089d02b921e9f12724d359e9886f319ea0c16f2",
+    "release/qemu-modules/ui-sdl.so": "65d9f6ec53d1f30398f0945abb0038dcbe84b47f32a805b1216ca979a85c7cc8",
+    "release/recipe.json": "af92328badbd2ca6a40c9bf0d0120e59dd59678f9e3ecd60b5e4fcc1e440a773",
+    "ui/sway/bin/double-scrolllock.sh": "2c9c6ddae79c2bae4d4cb5efe733bada83fe00247501d6ba3413b0ead8ef50c2",
+    "ui/sway/bin/notify-ready.sh": "0336fef10d1ff749446c3a34db027e550100229fe4d7f140d7aa7d7cc4ebc46d",
+    "ui/sway/etc/osyx.conf": "79453f11a410068abf7e0994dd43674f491fa01a8342d7ac2bc6a0279b49adab"
+  },
+  "symlinks": {
+    "extension/usr/lib/systemd/system/multi-user.target.wants/osyx-dualos.target": "../osyx-dualos.target",
+    "release/qemu-modules/audio-alsa.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-alsa.so",
+    "release/qemu-modules/audio-oss.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/audio-oss.so",
+    "release/qemu-modules/chardev-baum.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/chardev-baum.so",
+    "release/qemu-modules/hw-display-virtio-gpu-pci.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu-pci.so",
+    "release/qemu-modules/hw-display-virtio-gpu.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-gpu.so",
+    "release/qemu-modules/hw-display-virtio-vga.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-display-virtio-vga.so",
+    "release/qemu-modules/hw-s390x-virtio-gpu-ccw.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-s390x-virtio-gpu-ccw.so",
+    "release/qemu-modules/hw-uefi-vars.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-uefi-vars.so",
+    "release/qemu-modules/hw-usb-host.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-host.so",
+    "release/qemu-modules/hw-usb-redirect.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-redirect.so",
+    "release/qemu-modules/hw-usb-smartcard.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/hw-usb-smartcard.so",
+    "release/qemu-modules/ui-curses.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-curses.so",
+    "release/qemu-modules/ui-opengl.so": "/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so"
+  }
+}

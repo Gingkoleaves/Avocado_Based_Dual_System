@@ -1,0 +1,37 @@
+[Unit]
+Description=OSYX native Wayland DRM/KMS display and input
+Requires=osyx-seatd.service
+After=osyx-seatd.service
+Conflicts=osyx-display.service osyx-hdmi-goal.service getty@tty1.service
+RequiresMountsFor=/var/lib/osyx-native-ui /var/lib/osyx/dualos
+PartOf=osyx-dualos.target
+
+[Service]
+Type=notify
+NotifyAccess=all
+User=osyx-ui
+RuntimeDirectory=osyx-wayland
+RuntimeDirectoryMode=0700
+StandardInput=tty
+TTYPath=/dev/tty1
+TTYReset=yes
+StandardOutput=journal
+StandardError=journal
+Environment=XDG_RUNTIME_DIR=/run/osyx-wayland
+Environment=WLR_BACKENDS=drm,libinput
+Environment=WLR_RENDERER=pixman
+Environment=WLR_DRM_DEVICES=/dev/dri/card0
+Environment=LIBSEAT_BACKEND=seatd
+Environment=SEATD_SOCK=/run/seatd.sock
+Environment=XKB_CONFIG_ROOT=/var/lib/osyx-native-ui/20261129-01/qemu-sdl/share/X11/xkb
+Environment=FONTCONFIG_FILE=/var/lib/osyx-native-ui/20261129-01/sway/etc/fonts/fonts.conf
+Environment=FONTCONFIG_PATH=/var/lib/osyx-native-ui/20261129-01/sway/etc/fonts
+Environment=LIBINPUT_QUIRKS_DIR=/var/lib/osyx-native-ui/20261129-01/sway/share/libinput
+Environment=XDG_CONFIG_HOME=/var/lib/osyx-native-ui/20261129-01/sway/etc/xdg
+Environment=XCURSOR_PATH=/var/lib/osyx-native-ui/20261129-01/sway/share/icons
+Environment=XDG_CACHE_HOME=/run/osyx-wayland/cache
+ExecStart=/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/sway --config /var/lib/osyx-native-ui/20261129-01/sway/etc/osyx.conf
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=45
+TimeoutStopSec=15

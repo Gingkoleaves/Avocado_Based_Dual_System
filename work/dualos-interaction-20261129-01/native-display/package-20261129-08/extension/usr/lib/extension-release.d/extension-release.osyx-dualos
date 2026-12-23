@@ -1,0 +1,4 @@
+ID=avocado
+VERSION_ID=2026.79
+ARCHITECTURE=arm64
+SYSEXT_SCOPE="initrd system"

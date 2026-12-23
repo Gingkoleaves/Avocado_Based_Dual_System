@@ -1,0 +1,71 @@
+--- a/gbm_mesa_driver/gbm_mesa_internals.cpp
++++ b/gbm_mesa_driver/gbm_mesa_internals.cpp
+@@ -45,6 +45,7 @@
+ #include <sys/types.h>
+ #include <unistd.h>
+ #include <vector>
++#include <virtgpu_drm.h>
+ #include <xf86drm.h>
+ #include <xf86drmMode.h>
+ 
+@@ -241,6 +242,29 @@
+ 	return separate_dc;
+ }
+ 
++/* Only an affirmative 2D-only virtio result may change node selection.
++ * Virgl, unknown capabilities and other drivers retain their existing path. */
++static bool is_virtio_gpu_2d(int fd)
++{
++	if (fd < 0)
++		return false;
++
++	auto version = drmGetVersion(fd);
++	if (!version)
++		return false;
++	bool virtio = version->name && strcmp(version->name, "virtio_gpu") == 0;
++	drmFreeVersion(version);
++	if (!virtio)
++		return false;
++
++	int features = -1; /* GETPARAM copies sizeof(int), not uint64_t. */
++	struct drm_virtgpu_getparam param = {
++		.param = VIRTGPU_PARAM_3D_FEATURES,
++		.value = (uint64_t)(uintptr_t)&features,
++	};
++	return drmIoctl(fd, DRM_IOCTL_VIRTGPU_GETPARAM, &param) == 0 && features == 0;
++}
++
+ static std::shared_ptr<GbmMesaDriver> gbm_mesa_get_or_init_driver(struct driver *drv,
+ 								  bool mapper_sphal)
+ {
+@@ -251,7 +275,29 @@
+ 
+ 		bool look_for_kms = is_separate_dc_gpu(&gbm_mesa_drv->gpu_node_fd);
+ 
+-		if (look_for_kms && !mapper_sphal) {
++		if (is_virtio_gpu_2d(gbm_mesa_drv->gpu_node_fd.Get())) {
++			/* kms_swrast needs CREATE_DUMB on the paired real primary node,
++			 * for both allocator and mapper. Never guess card0 or alias a render node. */
++			std::unique_ptr<char, decltype(&free)> primary(
++			    drmGetPrimaryDeviceNameFromFd(gbm_mesa_drv->gpu_node_fd.Get()), free);
++			if (!primary) {
++				drv_loge("Unable to resolve virtio-gpu 2D primary node");
++				return nullptr;
++			}
++			gbm_mesa_drv->gbm_node_fd = UniqueFd(open(primary.get(), O_RDWR | O_CLOEXEC));
++			if (!gbm_mesa_drv->gbm_node_fd) {
++				drv_loge("Unable to open virtio-gpu 2D primary %s", primary.get());
++				return nullptr;
++			}
++			/* Opening an unowned primary can acquire master. GBM must not
++			 * retain it and prevent HWC from becoming DRM master. */
++			int fd = gbm_mesa_drv->gbm_node_fd.Get();
++			if (drmIsMaster(fd) && drmDropMaster(fd) != 0) {
++				drv_loge("Unable to release virtio-gpu 2D primary master");
++				return nullptr;
++			}
++			drv_logi("Using virtio-gpu 2D primary %s", primary.get());
++		} else if (look_for_kms && !mapper_sphal) {
+ 			drv_logi("GPU require KMSRO entry, searching for separate KMS driver...\n");
+ 			open_drm_dev(true, [&](int fd, bool is_kms, std::string drm_name) -> bool {
+ 				if (!is_kms || gbm_mesa_drv->gbm_node_fd)

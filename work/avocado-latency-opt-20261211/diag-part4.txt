@@ -1,0 +1,1531 @@
+
+===== LIVE_SWAY_CONF_AND_IPC =====
+# OSYX two-guest native display: no capture/streaming pipeline.
+xwayland disable
+swaybg_command -
+swaynag_command -
+font monospace 10
+default_border none
+default_floating_border none
+focus_follows_mouse no
+focus_on_window_activation none
+mouse_warping none
+workspace_auto_back_and_forth no
+for_window [title="^QEMU \\(OSYX-Windows-ARM64"] move to workspace number 1, fullscreen enable
+for_window [title="^QEMU \\(OSYX-Android-ARM64"] move to workspace number 2, fullscreen enable
+bindsym --release --inhibited Scroll_Lock exec /var/lib/osyx-native-ui/20261129-01/sway/bin/double-scrolllock.sh /var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/core-lib:/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib:/var/lib/osyx-native-ui/20261129-01/sway/lib /var/lib/osyx-native-ui/20261129-01/sway/bin/swaymsg workspace next
+output * mode 1920x1080@60Hz
+input type:keyboard xkb_layout us
+workspace number 1
+exec /var/lib/osyx-native-ui/20261129-01/sway/bin/notify-ready.sh
+
+# Board control keys are not guest input.
+input "1:1:gpio-keys" events disabled
+input "0:0:pmic_pwrkey" events disabled
+input "0:0:pmic_resin" events disabled
+--- sway binaries ---
+total 788
+drwxr-xr-x 1 root root    102 Nov 29  2026 .
+drwxr-xr-x 1 root root     42 Nov 29  2026 ..
+-rwxr-xr-x 1 root root    660 Nov 29  2026 double-scrolllock.sh
+-rwxr-xr-x 1 root root    314 Nov 29  2026 notify-ready.sh
+-rwxr-xr-x 1 root root  68352 Oct 31  2024 seatd
+-rwxr-xr-x 1 root root 658600 Feb  4  2025 sway
+-rwxr-xr-x 1 root root  67968 Feb  4  2025 swaymsg
+--- swaymsg get_outputs ---
+[
+  {
+    "id": 3,
+    "type": "output",
+    "orientation": "none",
+    "percent": 1.0,
+    "urgent": false,
+    "marks": [],
+    "layout": "output",
+    "border": "none",
+    "current_border_width": 0,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "deco_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "window_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "geometry": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "name": "HDMI-A-1",
+    "window": null,
+    "nodes": [],
+    "floating_nodes": [],
+    "focus": [
+      4,
+      6
+    ],
+    "fullscreen_mode": 0,
+    "sticky": false,
+    "floating": null,
+    "scratchpad_state": null,
+    "primary": false,
+    "make": "HJW",
+    "model": "HDMI TO USB",
+    "serial": "0x00000001",
+    "modes": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 60000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 59940,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 50000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 30000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 29970,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 25000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 24000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 23976,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1600,
+        "height": 1200,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1680,
+        "height": 1050,
+        "refresh": 59954,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1680,
+        "height": 1050,
+        "refresh": 59883,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1400,
+        "height": 1050,
+        "refresh": 59978,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1400,
+        "height": 1050,
+        "refresh": 59948,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1600,
+        "height": 900,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 1024,
+        "refresh": 60020,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "refresh": 59887,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "refresh": 59901,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1360,
+        "height": 768,
+        "refresh": 60015,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 800,
+        "refresh": 59810,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1152,
+        "height": 864,
+        "refresh": 59972,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 768,
+        "refresh": 60352,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 768,
+        "refresh": 59870,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 60000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 59940,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 50000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 30000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 29970,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 25000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 24000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "refresh": 23976,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "refresh": 60004,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "refresh": 60317,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 720,
+        "height": 576,
+        "refresh": 50000,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 720,
+        "height": 576,
+        "refresh": 50000,
+        "picture_aspect_ratio": "4:3"
+      },
+      {
+        "width": 720,
+        "height": 576,
+        "refresh": 50000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "refresh": 60000,
+        "picture_aspect_ratio": "4:3"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "refresh": 60000,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "refresh": 59940,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "refresh": 59940,
+        "picture_aspect_ratio": "4:3"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "refresh": 59940,
+        "picture_aspect_ratio": "16:9"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "refresh": 60000,
+        "picture_aspect_ratio": "4:3"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "refresh": 59940,
+        "picture_aspect_ratio": "none"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "refresh": 59940,
+        "picture_aspect_ratio": "4:3"
+      }
+    ],
+    "non_desktop": false,
+    "active": true,
+    "dpms": true,
+    "power": true,
+    "scale": 1.0,
+    "scale_filter": "nearest",
+    "transform": "normal",
+    "adaptive_sync_status": "disabled",
+    "current_workspace": "1",
+    "current_mode": {
+      "width": 1920,
+      "height": 1080,
+      "refresh": 60000,
+      "picture_aspect_ratio": "none"
+    },
+    "max_render_time": 0,
+    "allow_tearing": false,
+    "focused": true,
+    "subpixel_hinting": "unknown"
+  }
+]
+--- swaymsg get_inputs ---
+[
+  {
+    "identifier": "0:0:pmic_resin",
+    "name": "pmic_resin",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "disabled"
+    },
+    "vendor": 0,
+    "product": 0
+  },
+  {
+    "identifier": "0:0:pmic_pwrkey",
+    "name": "pmic_pwrkey",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "disabled"
+    },
+    "vendor": 0,
+    "product": 0
+  },
+  {
+    "identifier": "1133:49948:Logitech_USB_Keyboard_System_Control",
+    "name": "Logitech USB Keyboard System Control",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "enabled"
+    },
+    "vendor": 1133,
+    "product": 49948
+  },
+  {
+    "identifier": "1133:49948:Logitech_USB_Keyboard_Consumer_Control",
+    "name": "Logitech USB Keyboard Consumer Control",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "enabled"
+    },
+    "vendor": 1133,
+    "product": 49948
+  },
+  {
+    "identifier": "1133:49948:Logitech_USB_Keyboard",
+    "name": "Logitech USB Keyboard",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "enabled"
+    },
+    "vendor": 1133,
+    "product": 49948
+  },
+  {
+    "identifier": "2362:9488:PixA____USB_Optical_Mouse",
+    "name": "PixA琀 USB Optical Mouse",
+    "type": "pointer",
+    "scroll_factor": 1.0,
+    "libinput": {
+      "send_events": "enabled",
+      "accel_speed": 0.0,
+      "accel_profile": "adaptive",
+      "natural_scroll": "disabled",
+      "left_handed": "disabled",
+      "middle_emulation": "disabled",
+      "scroll_method": "none",
+      "scroll_button": 274,
+      "scroll_button_lock": "disabled"
+    },
+    "vendor": 2362,
+    "product": 9488
+  },
+  {
+    "identifier": "1:1:gpio-keys",
+    "name": "gpio-keys",
+    "type": "keyboard",
+    "repeat_delay": 600,
+    "repeat_rate": 25,
+    "xkb_layout_names": [
+      "English (US)"
+    ],
+    "xkb_active_layout_index": 0,
+    "xkb_active_layout_name": "English (US)",
+    "libinput": {
+      "send_events": "disabled"
+    },
+    "vendor": 1,
+    "product": 1
+  }
+]
+--- swaymsg get_workspaces ---
+[
+  {
+    "id": 4,
+    "type": "workspace",
+    "orientation": "horizontal",
+    "percent": null,
+    "urgent": false,
+    "marks": [],
+    "layout": "splith",
+    "border": "none",
+    "current_border_width": 0,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "deco_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "window_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "geometry": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "name": "1",
+    "window": null,
+    "nodes": [],
+    "floating_nodes": [],
+    "focus": [
+      7
+    ],
+    "fullscreen_mode": 1,
+    "sticky": false,
+    "floating": null,
+    "scratchpad_state": null,
+    "num": 1,
+    "output": "HDMI-A-1",
+    "representation": "H[ld-linux-aarch64.so.1]",
+    "focused": true,
+    "visible": true
+  },
+  {
+    "id": 6,
+    "type": "workspace",
+    "orientation": "horizontal",
+    "percent": null,
+    "urgent": false,
+    "marks": [],
+    "layout": "splith",
+    "border": "none",
+    "current_border_width": 0,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "deco_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "window_rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "geometry": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "name": "2",
+    "window": null,
+    "nodes": [],
+    "floating_nodes": [],
+    "focus": [
+      5
+    ],
+    "fullscreen_mode": 1,
+    "sticky": false,
+    "floating": null,
+    "scratchpad_state": null,
+    "num": 2,
+    "output": "HDMI-A-1",
+    "representation": "H[ld-linux-aarch64.so.1]",
+    "focused": false,
+    "visible": false
+  }
+]
+--- swaymsg get_tree ---
+{
+  "id": 1,
+  "type": "root",
+  "orientation": "horizontal",
+  "percent": null,
+  "urgent": false,
+  "marks": [],
+  "focused": false,
+  "layout": "splith",
+  "border": "none",
+  "current_border_width": 0,
+  "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  },
+  "deco_rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  },
+  "window_rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  },
+  "geometry": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  },
+  "name": "root",
+  "window": null,
+  "nodes": [
+    {
+      "id": 2147483647,
+      "type": "output",
+      "orientation": "horizontal",
+      "percent": null,
+      "urgent": false,
+      "marks": [],
+      "focused": false,
+      "layout": "output",
+      "border": "none",
+      "current_border_width": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "deco_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "window_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "name": "__i3",
+      "window": null,
+      "nodes": [
+        {
+          "id": 2147483646,
+          "type": "workspace",
+          "orientation": "horizontal",
+          "percent": null,
+          "urgent": false,
+          "marks": [],
+          "focused": false,
+          "layout": "splith",
+          "border": "none",
+          "current_border_width": 0,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "deco_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "window_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "name": "__i3_scratch",
+          "window": null,
+          "nodes": [],
+          "floating_nodes": [],
+          "focus": [],
+          "fullscreen_mode": 1,
+          "sticky": false,
+          "floating": null,
+          "scratchpad_state": null
+        }
+      ],
+      "floating_nodes": [],
+      "focus": [
+        2147483646
+      ],
+      "fullscreen_mode": 0,
+      "sticky": false,
+      "floating": null,
+      "scratchpad_state": null
+    },
+    {
+      "id": 3,
+      "type": "output",
+      "orientation": "none",
+      "percent": 1.0,
+      "urgent": false,
+      "marks": [],
+      "focused": false,
+      "layout": "output",
+      "border": "none",
+      "current_border_width": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "deco_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "window_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "name": "HDMI-A-1",
+      "window": null,
+      "nodes": [
+        {
+          "id": 4,
+          "type": "workspace",
+          "orientation": "horizontal",
+          "percent": null,
+          "urgent": false,
+          "marks": [],
+          "focused": false,
+          "layout": "splith",
+          "border": "none",
+          "current_border_width": 0,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "deco_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "window_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "name": "1",
+          "window": null,
+          "nodes": [
+            {
+              "id": 7,
+              "type": "con",
+              "orientation": "none",
+              "percent": 1.0,
+              "urgent": false,
+              "marks": [],
+              "focused": true,
+              "layout": "none",
+              "border": "none",
+              "current_border_width": 2,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1920,
+                "height": 1080
+              },
+              "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1920,
+                "height": 1080
+              },
+              "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 480
+              },
+              "name": "QEMU (OSYX-Windows-ARM64-0) - Press Ctrl-Alt-G to exit grab",
+              "window": null,
+              "nodes": [],
+              "floating_nodes": [],
+              "focus": [],
+              "fullscreen_mode": 1,
+              "sticky": false,
+              "floating": "auto_off",
+              "scratchpad_state": "none",
+              "pid": 2741,
+              "app_id": "ld-linux-aarch64.so.1",
+              "visible": true,
+              "max_render_time": 0,
+              "allow_tearing": false,
+              "shell": "xdg_shell",
+              "inhibit_idle": false,
+              "idle_inhibitors": {
+                "user": "none",
+                "application": "none"
+              }
+            }
+          ],
+          "floating_nodes": [],
+          "focus": [
+            7
+          ],
+          "fullscreen_mode": 1,
+          "sticky": false,
+          "floating": null,
+          "scratchpad_state": null,
+          "num": 1,
+          "output": "HDMI-A-1",
+          "representation": "H[ld-linux-aarch64.so.1]"
+        },
+        {
+          "id": 6,
+          "type": "workspace",
+          "orientation": "horizontal",
+          "percent": null,
+          "urgent": false,
+          "marks": [],
+          "focused": false,
+          "layout": "splith",
+          "border": "none",
+          "current_border_width": 0,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "deco_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "window_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "name": "2",
+          "window": null,
+          "nodes": [
+            {
+              "id": 5,
+              "type": "con",
+              "orientation": "none",
+              "percent": 1.0,
+              "urgent": false,
+              "marks": [],
+              "focused": false,
+              "layout": "none",
+              "border": "none",
+              "current_border_width": 2,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1920,
+                "height": 1080
+              },
+              "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1920,
+                "height": 1080
+              },
+              "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 480
+              },
+              "name": "QEMU (OSYX-Android-ARM64-0)",
+              "window": null,
+              "nodes": [],
+              "floating_nodes": [],
+              "focus": [],
+              "fullscreen_mode": 1,
+              "sticky": false,
+              "floating": "auto_off",
+              "scratchpad_state": "none",
+              "pid": 2737,
+              "app_id": "ld-linux-aarch64.so.1",
+              "visible": false,
+              "max_render_time": 0,
+              "allow_tearing": false,
+              "shell": "xdg_shell",
+              "inhibit_idle": false,
+              "idle_inhibitors": {
+                "user": "none",
+                "application": "none"
+              }
+            }
+          ],
+          "floating_nodes": [],
+          "focus": [
+            5
+          ],
+          "fullscreen_mode": 1,
+          "sticky": false,
+          "floating": null,
+          "scratchpad_state": null,
+          "num": 2,
+          "output": "HDMI-A-1",
+          "representation": "H[ld-linux-aarch64.so.1]"
+        }
+      ],
+      "floating_nodes": [],
+      "focus": [
+        4,
+        6
+      ],
+      "fullscreen_mode": 0,
+      "sticky": false,
+      "floating": null,
+      "scratchpad_state": null,
+      "primary": false,
+      "make": "HJW",
+      "model": "HDMI TO USB",
+      "serial": "0x00000001",
+      "modes": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 60000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 60000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 59940,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 50000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 30000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 29970,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 25000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 24000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "refresh": 23976,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "refresh": 60000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1680,
+          "height": 1050,
+          "refresh": 59954,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1680,
+          "height": 1050,
+          "refresh": 59883,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1400,
+          "height": 1050,
+          "refresh": 59978,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1400,
+          "height": 1050,
+          "refresh": 59948,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1600,
+          "height": 900,
+          "refresh": 60000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 1024,
+          "refresh": 60020,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "refresh": 59887,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "refresh": 59901,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 960,
+          "refresh": 60000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1360,
+          "height": 768,
+          "refresh": 60015,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "refresh": 59810,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1152,
+          "height": 864,
+          "refresh": 59972,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 768,
+          "refresh": 60352,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 768,
+          "refresh": 59870,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 60000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 60000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 59940,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 50000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 30000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 29970,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 25000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 24000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "refresh": 23976,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "refresh": 60004,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 800,
+          "height": 600,
+          "refresh": 60317,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 720,
+          "height": 576,
+          "refresh": 50000,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 720,
+          "height": 576,
+          "refresh": 50000,
+          "picture_aspect_ratio": "4:3"
+        },
+        {
+          "width": 720,
+          "height": 576,
+          "refresh": 50000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 720,
+          "height": 480,
+          "refresh": 60000,
+          "picture_aspect_ratio": "4:3"
+        },
+        {
+          "width": 720,
+          "height": 480,
+          "refresh": 60000,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 720,
+          "height": 480,
+          "refresh": 59940,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 720,
+          "height": 480,
+          "refresh": 59940,
+          "picture_aspect_ratio": "4:3"
+        },
+        {
+          "width": 720,
+          "height": 480,
+          "refresh": 59940,
+          "picture_aspect_ratio": "16:9"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "refresh": 60000,
+          "picture_aspect_ratio": "4:3"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "refresh": 59940,
+          "picture_aspect_ratio": "none"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "refresh": 59940,
+          "picture_aspect_ratio": "4:3"
+        }
+      ],
+      "non_desktop": false,
+      "active": true,
+      "dpms": true,
+      "power": true,
+      "scale": 1.0,
+      "scale_filter": "nearest",
+      "transform": "normal",
+      "adaptive_sync_status": "disabled",
+      "current_workspace": "1",
+      "current_mode": {
+        "width": 1920,
+        "height": 1080,
+        "refresh": 60000,
+        "picture_aspect_ratio": "none"
+      },
+      "max_render_time": 0,
+      "allow_tearing": false
+    }
+  ],
+  "floating_nodes": [],
+  "focus": [
+    3
+  ],
+  "fullscreen_mode": 0,
+  "sticky": false,
+  "floating": null,
+  "scratchpad_state": null
+}
+
+===== QEMU_CAPS_AND_MAPS =====
+Available display backend types:
+none
+sdl
+curses
+
+Some display backends support suboptions, which can be set with
+   -display backend,option=value,option=value...
+For a short list of the suboptions for each display, see the top-level -help output; more detail is in the documentation.
+name "usb-mouse", bus usb-bus
+name "usb-tablet", bus usb-bus
+name "virtio-input-host-device", bus virtio-bus
+name "virtio-input-host-pci", bus PCI, alias "virtio-input-host"
+name "virtio-keyboard-device", bus virtio-bus
+name "virtio-keyboard-pci", bus PCI, alias "virtio-keyboard"
+name "virtio-mouse-device", bus virtio-bus
+name "virtio-mouse-pci", bus PCI, alias "virtio-mouse"
+name "virtio-tablet-device", bus virtio-bus
+name "virtio-tablet-pci", bus PCI, alias "virtio-tablet"
+name "virtio-gpu-device", bus virtio-bus
+name "virtio-gpu-pci", bus PCI, alias "virtio-gpu"
+--- DRI maps check for sway(2720), android(2737), windows(2741) ---
+PID 2720:
+/dev/dri/card0
+/dev/dri/renderD128
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/gbm/dri_gbm.so
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx-native-ui/20261129-01/qemu-sdl/lib/libxcb-dri3.so.0.1.0
+PID 2737:
+/dev/dri/renderD128
+/var/lib/osyx/dualos/releases/20261129-native-04/qemu-modules/ui-sdl.so
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libepoxy.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-dri3.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so
+PID 2741:
+/dev/dri/renderD128
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libEGL_mesa.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libepoxy.so.0.0.0
+/var/lib/osyx/qemu-sdl-20261129-01/lib/libxcb-dri3.so.0.1.0
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-opengl.so
+/var/lib/osyx/qemu-sdl-20261129-01/modules/ui-sdl.so
+
+===== THREADS_AND_SCHED =====
+=== PID 2714 (/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/co) ===
+Cpus_allowed:	ff
+Cpus_allowed_list:	0-7
+voluntary_ctxt_switches:	34
+nonvoluntary_ctxt_switches:	6
+cgroup=/system.slice/osyx-seatd.service cpuset=0-7
+  TID=2714 comm=ld-linux-aarch6 psr=2 ut=0 st=1 cpus=0-7 vol=34 invol=6
+=== PID 2720 (/var/lib/osyx-native-ui/20261129-01/core-lib/ld-linux-aarch64.so.1 --library-path /var/lib/osyx-native-ui/20261129-01/co) ===
+Cpus_allowed:	ff
+Cpus_allowed_list:	0-7
+voluntary_ctxt_switches:	3295
+nonvoluntary_ctxt_switches:	411
+cgroup=/system.slice/osyx-native-display.service cpuset=0-7
+  TID=2720 comm=ld-linux-aarch6 psr=0 ut=65 st=82 cpus=0-7 vol=3295 invol=411
+  TID=2725 comm=sway:ir3q0 psr=3 ut=0 st=0 cpus=0-7 vol=12 invol=0
+  TID=2726 comm=sway:ir3q1 psr=7 ut=0 st=0 cpus=0-7 vol=11 invol=2
+  TID=2727 comm=sway:ir3q2 psr=1 ut=0 st=0 cpus=0-7 vol=13 invol=1
+  TID=2728 comm=sway:traceq0 psr=6 ut=0 st=0 cpus=0-7 vol=2 invol=0
+  TID=2729 comm=sway:gdrv0 psr=1 ut=0 st=0 cpus=0-7 vol=1 invol=0
+  TID=2730 comm=sway:ir3q3 psr=5 ut=0 st=0 cpus=0-7 vol=2 invol=0
+  TID=2731 comm=sway:ir3q0 psr=4 ut=0 st=0 cpus=0-7 vol=1 invol=1
+  TID=2732 comm=[pango] fontcon psr=0 ut=1 st=0 cpus=0-7 vol=5 invol=3
+=== PID 2737 (/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/o) ===
+Cpus_allowed:	34
+Cpus_allowed_list:	2,4-5
+voluntary_ctxt_switches:	81771
+nonvoluntary_ctxt_switches:	17523
+cgroup=/system.slice/osyx-android.service cpuset=2,4-5
+  TID=2737 comm=ld-linux-aarch6 psr=2 ut=7147 st=1032 cpus=2,4-5 vol=81774 invol=17523
+  TID=2744 comm=ld-linux-aarch6 psr=4 ut=0 st=0 cpus=2,4-5 vol=19 invol=1
+  TID=2749 comm=ld-linux-aarch6 psr=4 ut=0 st=0 cpus=2,4-5 vol=3 invol=1
+  TID=2752 comm=ld-linux-aarch6 psr=2 ut=3470 st=879 cpus=2,4-5 vol=100808 invol=49843
+  TID=2755 comm=ld-linux-aarch6 psr=2 ut=3618 st=686 cpus=2,4-5 vol=83253 invol=45848
+  TID=2756 comm=ld-linux-aarch6 psr=2 ut=3709 st=705 cpus=2,4-5 vol=95153 invol=43187
+  TID=2758 comm=qemu-sys:ir3q0 psr=5 ut=0 st=0 cpus=2,4-5 vol=7 invol=2
+  TID=2759 comm=qemu-sys:ir3q1 psr=2 ut=0 st=0 cpus=2,4-5 vol=12 invol=1
+  TID=2761 comm=qemu-s:traceq0 psr=4 ut=0 st=0 cpus=2,4-5 vol=1 invol=2
+  TID=2763 comm=qemu-sys:gdrv0 psr=4 ut=1 st=15 cpus=2,4-5 vol=468 invol=49
+  TID=2765 comm=qemu-sys:ir3q2 psr=4 ut=0 st=0 cpus=2,4-5 vol=4 invol=0
+  TID=2766 comm=qemu-sys:ir3q3 psr=2 ut=0 st=0 cpus=2,4-5 vol=1 invol=2
+  TID=2768 comm=qemu-s:traceq0 psr=5 ut=0 st=0 cpus=2,4-5 vol=3 invol=0
+  TID=2769 comm=qemu-sys:gdrv0 psr=4 ut=8 st=14 cpus=2,4-5 vol=681 invol=162
+=== PID 2741 (/var/lib/osyx/guest-tools/debian-arm64-runtime/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1 --library-path /var/lib/o) ===
+Cpus_allowed:	c8
+Cpus_allowed_list:	3,6-7
+voluntary_ctxt_switches:	172304
+nonvoluntary_ctxt_switches:	35690
+cgroup=/system.slice/osyx-windows.service cpuset=3,6-7
+  TID=2741 comm=ld-linux-aarch6 psr=6 ut=7288 st=1472 cpus=3,6-7 vol=172304 invol=35690
+  TID=2745 comm=ld-linux-aarch6 psr=3 ut=8 st=2 cpus=3,6-7 vol=223 invol=15
+  TID=2748 comm=ld-linux-aarch6 psr=6 ut=0 st=0 cpus=3,6-7 vol=3 invol=1
+  TID=2751 comm=ld-linux-aarch6 psr=3 ut=8630 st=2100 cpus=3,6-7 vol=105727 invol=25059
+  TID=2753 comm=ld-linux-aarch6 psr=7 ut=5951 st=1580 cpus=3,6-7 vol=67906 invol=23994
+  TID=2754 comm=ld-linux-aarch6 psr=6 ut=4620 st=792 cpus=3,6-7 vol=35128 invol=12901
+  TID=2757 comm=qemu-sys:ir3q0 psr=6 ut=0 st=0 cpus=3,6-7 vol=12 invol=1
+  TID=2760 comm=qemu-sys:ir3q1 psr=6 ut=0 st=0 cpus=3,6-7 vol=7 invol=4
+  TID=2762 comm=qemu-s:traceq0 psr=6 ut=0 st=0 cpus=3,6-7 vol=1 invol=0
+  TID=2764 comm=qemu-sys:gdrv0 psr=3 ut=0 st=0 cpus=3,6-7 vol=51 invol=4
+  TID=2767 comm=qemu-sys:ir3q2 psr=3 ut=0 st=0 cpus=3,6-7 vol=5 invol=0
+  TID=2770 comm=qemu-sys:ir3q3 psr=3 ut=0 st=0 cpus=3,6-7 vol=3 invol=0
+  TID=2771 comm=qemu-s:traceq0 psr=6 ut=0 st=0 cpus=3,6-7 vol=3 invol=0
+  TID=2772 comm=qemu-sys:gdrv0 psr=3 ut=12 st=10 cpus=3,6-7 vol=665 invol=173
+  TID=2773 comm=ld-linux-aarch6 psr=7 ut=0 st=0 cpus=3,6-7 vol=1 invol=2
+  TID=3951 comm=ld-linux-aarch6 psr=7 ut=0 st=3 cpus=3,6-7 vol=308 invol=41
+  TID=3984 comm=ld-linux-aarch6 psr=6 ut=0 st=13 cpus=3,6-7 vol=911 invol=39
+  TID=3985 comm=ld-linux-aarch6 psr=7 ut=0 st=2 cpus=3,6-7 vol=192 invol=38
+  TID=3986 comm=ld-linux-aarch6 psr=6 ut=0 st=2 cpus=3,6-7 vol=179 invol=35
+  TID=3987 comm=ld-linux-aarch6 psr=7 ut=0 st=2 cpus=3,6-7 vol=278 invol=36
+=== PID 2739 (/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/dualos/current/native_focus.py ) ===
+Cpus_allowed:	ff
+Cpus_allowed_list:	0-7
+voluntary_ctxt_switches:	7
+nonvoluntary_ctxt_switches:	15
+cgroup=/system.slice/osyx-native-focus.service cpuset=0-7
+  TID=2739 comm=python3.13 psr=7 ut=3 st=0 cpus=0-7 vol=7 invol=15
+
+===== PROC_STAT_AND_THREAD_DELTA_2S =====
+cpu  45436 0 20240 1039198 5301 4020 858 0 30008 0
+cpu0 265 0 1952 134935 293 1571 531 0 0 0
+cpu1 330 0 2654 135458 681 384 73 0 0 0
+cpu2 12090 0 3827 119899 704 990 82 0 5846 0
+cpu3 15857 0 5210 114928 1987 627 66 0 9283 0
+cpu4 2711 0 879 135990 249 65 18 0 2330 0
+cpu5 2551 0 858 136233 253 45 16 0 2275 0
+cpu6 5343 0 2242 131489 765 132 36 0 4942 0
+cpu7 6285 0 2616 130263 364 203 33 0 5329 0
+---
+cpu  45469 0 20271 1040711 5316 4025 859 0 30022 0
+cpu0 265 0 1962 135123 293 1573 532 0 0 0
+cpu1 330 0 2665 135637 688 385 74 0 0 0
+cpu2 12104 0 3832 120075 706 991 82 0 5850 0
+cpu3 15874 0 5212 115105 1990 628 66 0 9290 0
+cpu4 2711 0 879 136190 249 65 18 0 2330 0
+cpu5 2551 0 858 136433 253 45 16 0 2275 0
+cpu6 5343 0 2244 131684 769 132 36 0 4943 0
+cpu7 6287 0 2617 130461 364 203 33 0 5330 0
+PID 2720 2s delta (ticks):
+PID 2737 2s delta (ticks):
+  TID=2737 ld-linux-aarch6 cpu=2 du=9 dk=1
+  TID=2752 ld-linux-aarch6 cpu=2 du=2 dk=1
+  TID=2756 ld-linux-aarch6 cpu=2 du=3 dk=0
+  TID=2755 ld-linux-aarch6 cpu=2 du=1 dk=1
+PID 2741 2s delta (ticks):
+  TID=2741 ld-linux-aarch6 cpu=3 du=10 dk=1
+  TID=2751 ld-linux-aarch6 cpu=3 du=1 dk=0
+
+===== QMP_PYTHON313 =====
+=== QMP port 6441 ===
+greeting: {"QMP": {"version": {"qemu": {"micro": 13, "minor": 0, "major": 10}, "package": "Debian 1:10.0.13+ds-0+deb13u1"}, "capabilities": ["oob"]}}
+cap: {"return": {}}
+query-status : {"return": {"status": "running", "running": true}}
+query-kvm : {"return": {"enabled": true, "present": true}}
+query-cpus-fast : {"return": [{"thread-id": 2752, "props": {"core-id": 0, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[0]", "cpu-index": 0, "target": "aarch64"}, {"thread-id": 2755, "props": {"core-id": 1, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[1]", "cpu-index": 1, "target": "aarch64"}, {"thread-id": 2756, "props": {"core-id": 2, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[2]", "cpu-index": 2, "target": "aarch64"}]}
+info vnc : {"return": "None\r\n"}
+info pci : {"return": "  Bus  0, device   0, function 0:\r\n    Host bridge: PCI device 1b36:0008\r\n      PCI subsystem 1af4:1100\r\n      id \"\"\r\n"}
+info usb : {"return": "Error: USB support not enabled\r\n"}
+info mice : {"return": "* Mouse #2: QEMU Virtio Mouse\r\n"}
+info block : {"return": "disk0 (#block148): /var/lib/osyx/guests/android/stable-working.qcow2 (qcow2)\r\n    Attached to:      /machine/peripheral-anon/device[3]\r\n    Cache mode:       writeback\r\n    Backing file:     /var/lib/osyx/guests/android/inputs/android-base.raw (chain depth: 1)\r\n\r\nfloppy0: [not inserted]\r\n    Removable device: not locked, tray closed\r\n"}
+=== QMP port 6442 ===
+greeting: {"QMP": {"version": {"qemu": {"micro": 13, "minor": 0, "major": 10}, "package": "Debian 1:10.0.13+ds-0+deb13u1"}, "capabilities": ["oob"]}}
+cap: {"return": {}}
+query-status : {"return": {"status": "running", "running": true}}
+query-kvm : {"return": {"enabled": true, "present": true}}
+query-cpus-fast : {"return": [{"thread-id": 2751, "props": {"core-id": 0, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[0]", "cpu-index": 0, "target": "aarch64"}, {"thread-id": 2753, "props": {"core-id": 1, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[1]", "cpu-index": 1, "target": "aarch64"}, {"thread-id": 2754, "props": {"core-id": 2, "thread-id": 0, "socket-id": 0, "cluster-id": 0}, "qom-path": "/machine/unattached/device[2]", "cpu-index": 2, "target": "aarch64"}]}
+info vnc : {"return": "default:\r\n  Server: 127.0.0.1:5911 (ipv4)\r\n    Auth: none (Sub: none)\r\n  Display: wingpu\r\n"}
+info pci : {"return": "  Bus  0, device   0, function 0:\r\n    Host bridge: PCI device 1b36:0008\r\n      PCI subsystem 1af4:1100\r\n      id \"\"\r\n  Bus  0, device   1, function 0:\r\n    USB controller: PCI device 1033:0194\r\n      PCI subsystem 1af4:1100\r\n      IRQ 0, pin A\r\n      BAR0: 64 bit memory at 0x3efe8000 [0x3efebfff]\r\n      id \"usb\"\r\n  Bus  0, device   2, function 0:\r\n    Display controller: PCI device 1af4:1050\r\n      PCI subsystem 1af4:1100\r\n      IRQ 0, pin A\r\n      BAR1: 32 bit memory at 0x10012000 [0x10012fff]\r\n      BAR4: 64 bit prefetchable memory at 0x10008000 [0x1000bfff]\r\n      id \"wingpu\"\r\n  Bus  0, device   3, function 0:\r\n    SCSI controller: PCI device 1af4:1042\r\n      PCI subsystem 1af4:1100\r\n      IRQ 0, pin A\r\n      BAR1: 32 bit memory at 0x10011000 [0x10011fff]\r\n      BAR4: 64 bit prefetchable memory at 0x10004000 [0x10007fff]\r\n      id \"\"\r\n  Bus  0, device   4, function 0:\r\n    Ethernet controller: PCI device 1af4:1041\r\n      PCI subsystem 1af4:1100\r\n      IRQ 0, pin A\r\n      BAR1: 32 bit memory at 0x3efef000 [0x3efeffff]\r\n      BAR4: 64 bit prefetchable memory at 0x3efe4000 [0x3efe7fff]\r\n      id \"winwifi0\"\r\n"}
+info usb : {"return": "  Device 0.2, Port 1, Speed 480 Mb/s, Product QEMU USB Keyboard\r\n  Device 0.1, Port 2, Speed 480 Mb/s, Product QEMU USB Tablet\r\n"}
+info mice : {"return": "* Mouse #2: QEMU HID Tablet (absolute)\r\n"}
+info block : {"return": "pflash0 (#block108): /var/lib/osyx/guests/windows/inputs/AAVMF_CODE.fd (raw, read-only)\r\n    Attached to:      /machine/virt.flash0\r\n    Cache mode:       writeback\r\n\r\npflash1 (#block337): /var/lib/osyx/guests/windows/stable-vars.fd (raw)\r\n    Attached to:      /machine/virt.flash1\r\n    Cache mode:       writeback\r\n\r\ninstalled (#block542): /var/lib/osyx/guests/windows/stable-working.qcow2 (qcow2)\r\n    Attached to:      /machine/peripheral-anon/device[2]/virtio-backend\r\n    Cache mode:       writeback\r\n    Backing file:     /var/lib/osyx/guests/windows/inputs/windows-base.raw (chain depth: 1)\r\n\r\nfloppy0: [not inserted]\r\n    Removable device: not locked, tray closed\r\n"}
+
+===== ADB_AND_DRM_AND_PCIE_DMESG =====
+ADB=/var/lib/osyx/hdmi-runtime/usr/bin/adb
+List of devices attached
+127.0.0.1:6555         device product:lahaina model:Lahaina_for_arm64 device:lahaina transport_id:1
+
+--- adb shell: nproc; uptime; free -m ---
+Bus error (core dumped)
+--- adb shell: getprop ro.hardware; getprop ro.hardware.gralloc; getprop ro.hardware.egl; getprop ro.hardware.vulkan; getprop ro.hardware.hwcomposer; getprop ro.sf.lcd_density; getprop ro.surface_flinger.vsync_event_phase_offset_ns; getprop debug.sf.latch_unsignaled ---
+Bus error (core dumped)
+--- adb shell: ls -la /dev/dri /dev/input ---
+Bus error (core dumped)
+--- adb shell: getevent -lp ---
+Bus error (core dumped)
+--- adb shell: dumpsys SurfaceFlinger | head -n 200 ---
+Bus error (core dumped)
+--- adb shell: top -b -n 1 | head -n 30 ---
+Bus error (core dumped)
+--- DRM state / sys/kernel/debug/dri ---
+=== /sys/class/drm/card0-HDMI-A-1/status ===
+Bus error (core dumped)
+=== /sys/class/drm/card0-HDMI-A-1/enabled ===
+Bus error (core dumped)
+=== /sys/kernel/debug/dri/0/state ===
+Bus error (core dumped)
+=== /sys/kernel/debug/dri/0/name ===
+Bus error (core dumped)
+--- PCIe / NVMe dmesg ---
+
+===== END_MARKERS_P4 =====
+boot_id=
+osyx-dualos-driver NRestarts= ActiveState=
+osyx-seatd NRestarts= ActiveState=
+osyx-native-display NRestarts= ActiveState=
+osyx-native-focus NRestarts= ActiveState=
+osyx-windows NRestarts= ActiveState=
+osyx-android NRestarts= ActiveState=
+osyx-android-adb NRestarts= ActiveState=
+osyx-network-settings NRestarts= ActiveState=

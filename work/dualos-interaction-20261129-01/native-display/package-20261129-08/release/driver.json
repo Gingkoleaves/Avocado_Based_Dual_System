@@ -1,0 +1,6 @@
+{
+  "kernel_release": "6.18.52-03016-g143c1172c89b-dirty",
+  "sha256": "ca272bb858a6fe014909102420f81b346fa53a1cae207d8cd55d1532166ef307",
+  "build_id": "4a4f624d42f0cbacfc865b33b0b133d5dd520026",
+  "parameter": "input_port_b=1"
+}

@@ -1,0 +1,3 @@
+# Avocado scratch + state (avocado.lock is tracked)
+.avocado-state
+.avocado/

@@ -1,0 +1,159 @@
+--- a/drm/DrmPlane.h
++++ b/drm/DrmPlane.h
+@@ -46,6 +46,7 @@
+   }
+ 
+   bool HasNonRgbFormat() const;
++  bool IsFormatSupported(uint32_t format) const;
+ 
+   auto AtomicSetState(drmModeAtomicReq &pset, LayerData &layer, uint32_t zpos,
+                       uint32_t crtc_id, bool most_bottom) -> int;
+@@ -69,8 +70,6 @@
+   auto Init() -> int;
+   auto GetPlaneProperty(const char *prop_name, DrmProperty &property,
+                         Presence presence = Presence::kMandatory) -> bool;
+-
+-  bool IsFormatSupported(uint32_t format) const;
+ 
+   uint32_t type_{};
+ 
+--- a/hwc2_device/HwcDisplay.h
++++ b/hwc2_device/HwcDisplay.h
+@@ -85,6 +85,7 @@
+   HWC2::Error SetDisplayBrightness(float);
+ #endif
+ #if __ANDROID_API__ > 29
++  HWC2::Error GetClientTargetProperty(hwc_client_target_property_t *property);
+   HWC2::Error GetDisplayConnectionType(uint32_t *outType);
+ 
+   HWC2::Error SetActiveConfigWithConstraints(
+@@ -152,6 +153,9 @@
+   void Deinit();
+ 
+  private:
++#if __ANDROID_API__ > 29
++  std::optional<int32_t> GetClientTargetFormat() const;
++#endif
+   int TryPresentDisplayInt(int32_t *out_present_fence, bool allow_fail);
+ 
+   constexpr static size_t MATRIX_SIZE = 16;
+--- a/hwc2_device/HwcDisplay.cpp
++++ b/hwc2_device/HwcDisplay.cpp
+@@ -93,6 +93,7 @@
+ }
+ 
+ void HwcDisplay::Deinit() {
++  frame_validated_ = false;
+   if (pipeline_ != nullptr) {
+     AtomicCommitArgs a_args{};
+     a_args.composition = std::make_shared<DrmKmsPlan>();
+@@ -250,7 +251,7 @@
+ }
+ 
+ HWC2::Error HwcDisplay::GetClientTargetSupport(uint32_t width, uint32_t height,
+-                                               int32_t /*format*/,
++                                               int32_t format,
+                                                int32_t dataspace) {
+   if (IsInHeadlessMode()) {
+     return HWC2::Error::None;
+@@ -265,12 +266,56 @@
+   if (width > max.first || height > max.second)
+     return HWC2::Error::Unsupported;
+ 
+-  if (dataspace != HAL_DATASPACE_UNKNOWN)
+-    return HWC2::Error::Unsupported;
+-
+-  // TODO(nobody): Validate format can be handled by either GL or planes
+-  return HWC2::Error::None;
+-}
++  // Preserve the legacy UNKNOWN path, including the mandatory RGBA8888 query.
++  if (dataspace == HAL_DATASPACE_UNKNOWN)
++    return HWC2::Error::None;
++
++#if __ANDROID_API__ > 29
++  if (dataspace == HAL_DATASPACE_V0_SRGB &&
++      (format == HAL_PIXEL_FORMAT_RGBA_8888 ||
++       format == HAL_PIXEL_FORMAT_BGRA_8888) &&
++      pipeline_->primary_plane &&
++      pipeline_->primary_plane->Get()->IsFormatSupported(
++          LegacyBufferInfoGetter::ConvertHalFormatToDrm(format)))
++    return HWC2::Error::None;
++#endif
++  return HWC2::Error::Unsupported;
++}
++
++#if __ANDROID_API__ > 29
++std::optional<int32_t> HwcDisplay::GetClientTargetFormat() const {
++  if (!pipeline_ || !pipeline_->primary_plane)
++    return {};
++
++  // Request the allocation format, never relabel an existing buffer's FourCC.
++  // On little-endian Android, BGRA8888 storage corresponds to DRM ARGB8888.
++  for (int32_t format : {HAL_PIXEL_FORMAT_RGBA_8888,
++                         HAL_PIXEL_FORMAT_BGRA_8888}) {
++    if (pipeline_->primary_plane->Get()->IsFormatSupported(
++            LegacyBufferInfoGetter::ConvertHalFormatToDrm(format)))
++      return format;
++  }
++  return {};
++}
++
++HWC2::Error HwcDisplay::GetClientTargetProperty(
++    hwc_client_target_property_t *property) {
++  *property = {HAL_PIXEL_FORMAT_RGBA_8888, HAL_DATASPACE_UNKNOWN};
++  if (!frame_validated_)
++    return HWC2::Error::NotValidated;
++  if (IsInHeadlessMode() || client_layers_count_ == 0)
++    return HWC2::Error::None;
++
++  auto format = GetClientTargetFormat();
++  if (!format)
++    return HWC2::Error::NotValidated;
++
++  // UNKNOWN makes SurfaceFlinger ignore the entire request, including format.
++  property->pixelFormat = *format;
++  property->dataspace = HAL_DATASPACE_V0_SRGB;
++  return HWC2::Error::None;
++}
++#endif
+ 
+ HWC2::Error HwcDisplay::GetColorModes(uint32_t *num_modes, int32_t *modes) {
+   if (!modes)
+@@ -688,8 +733,10 @@
+ 
+ HWC2::Error HwcDisplay::ValidateDisplay(uint32_t *num_types,
+                                         uint32_t *num_requests) {
++  frame_validated_ = false;
+   if (IsInHeadlessMode()) {
+     *num_types = *num_requests = 0;
++    frame_validated_ = true;
+     return HWC2::Error::None;
+   }
+ 
+@@ -718,6 +765,12 @@
+     l.pi_changed = false;
+   }
+ 
++#if __ANDROID_API__ > 29
++  // A successful validation with client composition must provide a usable,
++  // non-UNKNOWN property. Do not promise a format the primary cannot scan out.
++  if (client_layers_count_ > 0 && !GetClientTargetFormat())
++    return HWC2::Error::NoResources;
++#endif
+   frame_validated_ = true;
+ 
+   return *num_types != 0 ? HWC2::Error::HasChanges : HWC2::Error::None;
+--- a/hwc2_device/hwc2_device.cpp
++++ b/hwc2_device/hwc2_device.cpp
+@@ -277,6 +277,11 @@
+                       &HwcDisplay::SetDisplayBrightness, float>);
+ #endif /* __ANDROID_API__ > 28 */
+ #if __ANDROID_API__ > 29
++    case HWC2::FunctionDescriptor::GetClientTargetProperty:
++      return ToHook<HWC2_PFN_GET_CLIENT_TARGET_PROPERTY>(
++          DisplayHook<decltype(&HwcDisplay::GetClientTargetProperty),
++                      &HwcDisplay::GetClientTargetProperty,
++                      hwc_client_target_property_t *>);
+     case HWC2::FunctionDescriptor::GetDisplayConnectionType:
+       return ToHook<HWC2_PFN_GET_DISPLAY_CONNECTION_TYPE>(
+           DisplayHook<decltype(&HwcDisplay::GetDisplayConnectionType),

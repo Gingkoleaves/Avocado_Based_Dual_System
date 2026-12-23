@@ -1,0 +1,7 @@
+[Unit]
+Description=OSYX standalone dual KVM guests and HDMI
+Wants=osyx-dualos-driver.service osyx-windows.service osyx-android.service osyx-android-adb.service osyx-seatd.service osyx-native-display.service osyx-native-focus.service
+After=avocado-ensure-extensions.service
+
+[Install]
+WantedBy=multi-user.target

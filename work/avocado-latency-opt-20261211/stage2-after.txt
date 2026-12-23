@@ -1,0 +1,42 @@
+=== STAGE2 VERIFY + 60S SOAK ===
+boot_id=ffd1438e-21c3-4714-8c32-a0a6e1e1674f
+ 08:33:14 up 33 min,  load average: 0.50, 0.53, 0.58
+osyx-dualos-driver NRestarts=0 ActiveState=active SubState=exited
+osyx-seatd NRestarts=0 ActiveState=active SubState=running
+osyx-native-display NRestarts=0 ActiveState=active SubState=running
+osyx-native-focus NRestarts=0 ActiveState=active SubState=running
+osyx-windows NRestarts=0 ActiveState=active SubState=running
+osyx-android NRestarts=0 ActiveState=active SubState=running
+osyx-android-adb NRestarts=0 ActiveState=active SubState=exited
+osyx-network-settings NRestarts=0 ActiveState=active SubState=running
+osyx-latency-cpufreq NRestarts=0 ActiveState=active SubState=exited
+osyx-cpu-focus NRestarts=0 ActiveState=active SubState=running
+windows_cpuset=4-7
+android_cpuset=1-3
+osyx-windows MainPID=2741 threads:      17 4-7;
+osyx-android MainPID=2737 threads:      14 1-3;
+    "name": "HDMI-A-1",
+    "current_workspace": "1",
+    "max_render_time": 6,
+cpu0-thermal=52700
+cpu7-thermal=51900
+cpu8-thermal=52700
+cpu9-thermal=51900
+cpu10-thermal=51900
+cpu11-thermal=51500
+gpuss0-thermal=49800
+gpuss1-thermal=49000
+cpu1-thermal=52700
+ddr-thermal=51400
+cpu2-thermal=52700
+cpu3-thermal=51900
+cpuss0-thermal=52700
+cpuss1-thermal=53100
+cpu4-thermal=51900
+cpu5-thermal=51200
+cpu6-thermal=52700
+policy0 gov=schedutil min=1516800 cur=1516800
+policy4 gov=performance min=691200 cur=2400000
+policy7 gov=performance min=806400 cur=2707200
+6441 {"return": {"status": "running", "running": true}}
+6442 {"return": {"status": "running", "running": true}}

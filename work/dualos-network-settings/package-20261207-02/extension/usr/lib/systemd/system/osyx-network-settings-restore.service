@@ -1,0 +1,22 @@
+[Unit]
+Description=Restore the saved shared Wi-Fi network
+After=wifi.service systemd-networkd.service
+Wants=wifi.service systemd-networkd.service
+RequiresMountsFor=/var/lib/osyx/network-settings
+ConditionPathExists=/var/lib/osyx/network-settings/private/network.json
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/var/lib/osyx/hdmi-runtime/usr/bin/python3.13 -I /var/lib/osyx/network-settings/current/server.py restore
+TimeoutStartSec=150
+Environment=LD_LIBRARY_PATH=/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu:/var/lib/osyx/hdmi-runtime/usr/lib/aarch64-linux-gnu/android
+UMask=0077
+RuntimeDirectory=osyx-network-settings
+RuntimeDirectoryMode=0700
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/osyx/network-settings /run/osyx-network-settings
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK

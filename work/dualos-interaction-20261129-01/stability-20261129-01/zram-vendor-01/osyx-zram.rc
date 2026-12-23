@@ -1,0 +1,4 @@
+# Signed modules, loaded before existing late-fs swapon_all.
+on fs
+    insmod /vendor/lib/osyx-modules/zsmalloc.ko
+    insmod /vendor/lib/osyx-modules/zram.ko num_devices=1

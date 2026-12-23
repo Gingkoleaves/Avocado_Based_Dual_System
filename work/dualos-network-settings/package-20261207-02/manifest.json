@@ -1,0 +1,17 @@
+{
+  "files": {
+    "extension/usr/lib/extension-release.d/extension-release.osyx-network-settings": "cfcd9a59e8eabc8ebaa1fc1779f8e97d072f07fbab5da13d253830a15861cd65",
+    "extension/usr/lib/systemd/system/osyx-network-settings-restore.service": "dd4b42cfd3527b4a4bef50d1ca26ad5a1f28b3ed5f9d6564aaa0d3d0a4a870d8",
+    "extension/usr/lib/systemd/system/osyx-network-settings.service": "299d3d4db76aadfa3ab107b37fa2498b57d73c1c04f6e08c541e9f4be2f82a63",
+    "release/app.js": "c8c8d85cbcea94f9c1fd65afcc958ee424afd4481802f0c83dafd35bfe788550",
+    "release/demo_backend.py": "19921984e2862a20f40e8647b440254ced9ed06f1fb9e326e0cfa0c9e35c21b8",
+    "release/index.html": "b3407b406e9c1ec2eca20a7daf47fe93fc425471d95bd51126361e5784be66f7",
+    "release/network.py": "f550e75e15d7625774545d9802ab414387fe4ea290ffbd5c23f2b5d6098c04e4",
+    "release/server.py": "d1339c957c7a3fcc17518e17f0bb05c35df0fe556b4e2626e8078848f73e52b7",
+    "release/style.css": "5e0e0fb90c12de01bb3e0ab7491cf433b89d492d97b1123e455e875af1b44c78"
+  },
+  "links": {
+    "extension/usr/lib/systemd/system/multi-user.target.wants/osyx-network-settings.service": "../osyx-network-settings.service"
+  },
+  "schema": 1
+}
